@@ -50,7 +50,8 @@ thin script, so the script gets a cold read before any voice is recorded.
 ## Hard rules
 
 - Never call a film done from a few sampled frames. Run `factory.py check`, read the motion report
-  and the measurements in `assessment/`, look at every shot strip and every cut strip, read the
+  and the measurements in `assessment/` (`check_scene.txt` measures parts passing through each
+  other, hands on other people, lamp posts behind heads, still figures and changes across cuts), look at every shot strip and every cut strip, read the
   sound report, and get a second opinion from a fresh review agent that has not seen your plan
   (`factory.py review` prints its brief). Say plainly which checks passed and which did not.
 - A doubt about a still picture is a stop sign. Fix the still before animating it.
@@ -94,6 +95,7 @@ thin script, so the script gets a cold read before any voice is recorded.
 | `series/minchu/e01_bus_and_bridge/` | Episode 1, the model for later episodes: `script.json`, `scene.py`, `check_feet.py`, `sound.json` |
 | `tools/factory.py` | One command per step: status, doctor, new, review, voices, look, film, mix, check, thumb, all |
 | `tools/blender/minchu_kit.py` | The kit: characters, the bus, the town and bridge set, sky, cameras, light, walking and trotting |
+| `tools/blender/check_scene.py` | Measures every frame of a scene: pass-through, touches, fast turns, jumps, lamp posts and trees behind heads, still figures, changes across cuts |
 | `tools/voices.py`, `tools/mix_episode.py`, `tools/make_music.py`, `tools/assess_video.py` | Voices and timeline; sound mix; music; motion report and strips |
 | `tools/requirements/` | The exact Python packages of the two environments |
 | `templates/` | `code_episode/script.json` (starter script), `review_brief.md`, `script_review_brief.md` |

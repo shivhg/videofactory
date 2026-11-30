@@ -909,6 +909,31 @@ the owner said: "Awesome, this is great. So basically this is very good." The co
 2 was started twice and stopped by a spending limit both times; a third reviewer on another model
 was running when this was written.
 
+**The cold review of draft 2 (30 Nov 2026).** The third reviewer (on Opus) answered "not fit to
+show yet" with 15 faults, logged as rows 39 to 53 of `series/CORRECTIONS.md`. Measuring each claim
+inside the scene sorted them. Real in 3D: the mirror swings 215 degrees through Chukki's head, Kitti's
+pointing hand rests on her head for 4 seconds, both children stand still, lamp posts and trees grow
+out of heads. Real on screen only: the catch is filmed from beyond the net, so the bus seems to cover
+the net before it touches it; Minchu seems to jump across the net at a cut although he does not move;
+the beam seems to launch twice across a cut. By design: the bus slows from 15 to 8 m/s because it
+coasts without brakes (row 54, for the owner to decide). Its top three fixes: the catch camera, the
+children's scenes, and the bus kept in sight while the friends talk about it.
+
+**What changes next time: a scene check built from the review.** `tools/blender/check_scene.py`
+steps through every frame of any kit-built scene and measures what the reviewer saw by eye, counting
+only what the camera sees: parts inside other parts (on the real surfaces, with the depth), one
+figure touching another, turns over 30 degrees in a frame, jumps, lamp posts and trees crossing a
+head's outline, figures whose body is still for over a second, and one-off changes going on across a
+cut. `factory.py check` runs it (25 seconds for episode 1). On draft 2 it found every lamp post and
+tree the reviewer named, the hand on Chukki's head, the mirror swing, the statue and the beam across
+the cut, and four things the reviewer had missed: hands sunk up to 0.20 m into their own bodies, the
+mirror through Chukki's head a second time at 64.0 s, Kitti still for 4.2 s in the mirror shot, and a
+move that starts one frame before a cut (rows 55 to 57). Its first version had three bugs that the
+pictures exposed: it measured the lamp posts before the scene had placed them, it called a 2-degree
+turn 358 degrees, and it flagged every hand near a head. A tool's findings are checked against frames
+before they are believed. `factory.py check --tall` now uses the Short's own cuts and keeps tall
+pictures tall (row 50).
+
 **The factory made ready for any session (30 Nov 2026).** The owner asked that everything needed
 be written down so "any claude can continue and do it and use the factory and keep improving the
 factory", and that it all be pushed to git. Added: `factory.py doctor` (is everything installed),
@@ -924,3 +949,5 @@ files kept out by `.gitignore`, after a scan of every file for keys, tokens and 
     `CLAUDE.md` in the same session, and run `factory.py doctor` and `status`.
 24. The repository is public. Before every push, scan what is about to go up for keys, tokens and
     private email addresses, and push only when the owner asks.
+25. Every fault a reviewer finds that no tool caught is a gap in the tools. Measure it, so that the
+    next film is checked for it before anyone watches.

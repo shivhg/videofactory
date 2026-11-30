@@ -2,7 +2,7 @@
   "_note": [
     "Starter script for a code-made episode. Replace everything in CAPITALS. Read FACTORY.md 'Writing rules' and the script checklist in series/CORRECTIONS.md first.",
     "A beat is one moment of the story; the voices decide how long it lasts. 'min' is its shortest length in seconds; 'pad' is the quiet after its last line; 'lead' is the quiet before its first line.",
-    "A line: 'id' names its sound file (voice/<id>.wav), 'who' is a name in the series' cast.json, 'text' is what is spoken, 'meaning' is the English for reviewers. 'gap' waits that many seconds after the line before it. 'with' and 'offset' start it together with another line.",
+    "A line: 'id' names its sound file (voice/<id>.wav), 'who' is a name in the series' cast.json, 'text' is what is spoken, 'meaning' is the English for reviewers: translate the sense, not the words (ಅಮ್ಮಾ! as a cry is 'Oh no!', not 'Mummy!'). 'gap' waits that many seconds after the line before it. 'with' and 'offset' start it together with another line.",
     "'shows' on a beat says in a few words what the picture shows. The cold script reader is given it.",
     "The shape the owner approved on 29 Nov 2026 (series/minchu/WORLD.md): the one in danger speaks first, tries, fails and still comforts the others; Kitti sees it and tells Chukki to call; Chukki calls through her mirror; Minchu answers, arrives, uses the friends' light and weaves; thanks; Kitti's boast and Chukki's comeback; the narrator's lesson; the chant.",
     "At most two '!' in a line. No line longer than about three seconds. A line about every three seconds.",

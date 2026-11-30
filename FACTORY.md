@@ -76,7 +76,7 @@ An episode folder:
 | `sound.json` | Claude | Which music and which recorded sound plays at which moment |
 | `sound/music_*/` | `tools/make_music.py` | Music takes from the local music model |
 | `build/` | `factory.py film`, `mix` | The silent picture, the film with sound, the sound report |
-| `assessment/` | `factory.py check` | Motion report, shot strips, cut strips |
+| `assessment/` | `factory.py check` | Motion report, shot strips, cut strips; `check_scene.txt` and the episode's own measurements |
 | `thumbnail/`, `publish.md` | Claude | Thumbnail, title, description, tags |
 | `POSTED.md` | after the owner posts | The links and the date |
 
@@ -106,9 +106,16 @@ An episode folder:
    Use an absolute path for `--out-dir`. Make the chase piece at least as long as the danger lasts.
 8. **Sound.** `factory.py mix ...`. Read `build/sound_report_wide.txt`: every line should be at
    least 8 dB above the rest, and no second should be silent.
-9. **Checks.** `factory.py check ...` (it also runs the episode's own `check_*.py` measurements),
-   then look at every shot strip and every cut strip, then `factory.py review ...` prints the
-   brief for a fresh review agent that has not seen the plan. Say plainly what passed and what did
+9. **Checks.** `factory.py check ...`. Besides the strips and the motion report it runs
+   `tools/blender/check_scene.py` and the episode's own `check_*.py` inside the scene, frame by
+   frame. Read `assessment/check_scene.txt`. Its last line, "ON SCREEN: ...", should say 0 for
+   pass-through (a part inside another, measured on the real surfaces), touching (one figure's
+   hand on another), heads (a lamp post or tree crossing a head's outline) and still (a figure
+   whose body does not move for over a second). Fast turns, jumps and "cuts to look at" need a
+   careful look at those moments in the strips. Then look at every shot strip and every cut strip,
+   then `factory.py review ...` prints the brief for a fresh review agent that has not seen the
+   plan. The reviewer is not given `check_scene.txt`, so that its eyes stay its own. Afterwards,
+   any fault the reviewer found that no tool caught is a gap in the tools: add a measurement. Say plainly what passed and what did
    not. Every fault found goes into `series/CORRECTIONS.md` as a row, with its guard. Fix, build
    again, and review again with a new agent until the verdict is "fit to show".
 
@@ -148,6 +155,10 @@ the frame of it, because the factory relies on it:
   ("PLAN bus starts ... stopped ...") so the numbers can be checked.
 - People walk with `K.walk`, the puppy trots with `K.trot` along `K.path`, mouths move with
   `K.speaking` over the lines in `timeline.json`. `check_feet.py` imports the scene and measures them.
+- `set_frame(f)` poses frame f, sets the camera and returns the shot's name; `FPS` and `NF` (the
+  number of frames) are module globals. Figures come from the kit, so their parts are named
+  `minchu_head`, `kitti_arm-1`, `chukki_hand1` and so on. `check_scene.py` runs the scene this
+  way and finds everyone by those names: keep them.
 - The kit's parts are listed at the top of `tools/blender/minchu_kit.py` and in `EPISODES.md`.
   Arm angles: a Y rotation of `sx * angle` lifts an arm inward and up across the front; the opposite
   sign stretches it outward; a negative X rotation swings it forward.
@@ -198,6 +209,10 @@ So that the next session can carry on from the files alone:
 - Nobody slides. A person who moves uses `walk` from the kit, the puppy uses `trot` along a `path`,
   and the episode's `check_feet.py` measures that a planted foot stays where it is (copy the one in
   episode 1). Nothing turns on the spot in a few frames, and nothing stops dead.
+- A hand stops at the surface it touches: hands on hips, on a head or on a chest rest on it, not
+  in it, and nobody's hand rests on someone else's head unless the story says so.
+- Behind a head there is sky, a wall or a building, never a lamp post or a tree trunk that seems
+  to grow out of it. Move the camera a little, not the town.
 - Nobody on screen stands like a statue for more than about a second. Whoever is working (Minchu
   weaving, Minchu holding the net) shows the work in the body.
 - The danger must be seen, not only told: one picture with the thing in danger and the danger in

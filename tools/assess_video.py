@@ -50,6 +50,16 @@ def arrow(dx, dy, eps):
     return names[int((a + 22.5) // 45) % 8]
 
 
+def tile(im, t):
+    """A small picture stamped with its time. A tall (phone) frame stays tall."""
+    h, w = im.shape[:2]
+    tw = 320 if w >= h else 180
+    im = cv2.resize(im, (tw, int(round(tw * h / w))))
+    cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 0, 0), 3)
+    cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1)
+    return im
+
+
 def analyse(path, cuts, names, out):
     cap = cv2.VideoCapture(path)
     fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
@@ -146,12 +156,7 @@ def analyse(path, cuts, names, out):
         summary.append(line)
         # dense strip
         if sh["strip"]:
-            tiles = []
-            for t, im in sh["strip"]:
-                im = cv2.resize(im, (320, 180))
-                cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 0, 0), 3)
-                cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1)
-                tiles.append(im)
+            tiles = [tile(im, t) for t, im in sh["strip"]]
             cols = 6
             while len(tiles) % cols:
                 tiles.append(np.zeros_like(tiles[0]))
@@ -179,12 +184,7 @@ def analyse(path, cuts, names, out):
         report.append(msg)
         fr = cut_frames[i]["before"] + cut_frames[i]["after"]
         if fr:
-            tiles = []
-            for t, im in fr:
-                im = cv2.resize(im, (320, 180))
-                cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 0, 0), 3)
-                cv2.putText(im, f"{t:.2f}s", (6, 20), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1)
-                tiles.append(im)
+            tiles = [tile(im, t) for t, im in fr]
             cv2.imwrite(os.path.join(out, f"cut_{i+1}_{a['shot']}_to_{b['shot']}.jpg"), np.hstack(tiles), [cv2.IMWRITE_JPEG_QUALITY, 85])
     for s in summary:
         s.pop("first", None); s.pop("last", None)

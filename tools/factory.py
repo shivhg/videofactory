@@ -118,23 +118,28 @@ elif step == "mix":
     ep = episode()
     run([PY, os.path.join(ROOT, "tools/mix_episode.py"), ep, shape()] + [a for a in args[2:] if a != "--tall"], cwd=ROOT)
 elif step == "check":
-    ep = episode(); ev = json.load(open(os.path.join(ep, "events.json")))
+    ep = episode(); ev = json.load(open(os.path.join(ep, "events.json"))); cuts, names = ev["cuts"], ev["shots"]
+    if shape() == "tall":                                   # the Short has its own end: the shots up to its cut, then the card
+        end = json.load(open(os.path.join(ep, "timeline.json")))["short"]["cut"]
+        keep = [c for c in cuts if c < end - 0.05]; cuts, names = keep + [end], names[:len(keep) + 1] + ["card"]
     films = sorted(glob.glob(os.path.join(ep, "build", f"*_{shape()}_*_sound.mp4")) or glob.glob(os.path.join(ep, "build", f"*_{shape()}_*_sound*.mp4"))
                    or glob.glob(os.path.join(ep, "build", f"*_{shape()}_*_silent.mp4")), key=os.path.getmtime)
     out = os.path.join(ep, "assessment", shape())
-    run([PY, os.path.join(ROOT, "tools/assess_video.py"), films[-1], out, "--cuts", ",".join(f"{c:.3f}" for c in ev["cuts"]),
-         "--names", ",".join(ev["shots"])], cwd=ROOT)
+    for old in glob.glob(os.path.join(out, "*.jpg")) + glob.glob(os.path.join(out, "report.txt")): os.remove(old)   # no stale strips
+    run([PY, os.path.join(ROOT, "tools/assess_video.py"), films[-1], out, "--cuts", ",".join(f"{c:.3f}" for c in cuts),
+         "--names", ",".join(names)], cwd=ROOT)
     print("checked:", films[-1], "->", out)
     if shape() == "tall":                                   # the whole Short on one page, two pictures a second
         n = int(json.load(open(os.path.join(ep, "timeline.json")))["short"]["seconds"] * 2) + 1
         sheet = os.path.join(out, "sheet_2fps.jpg")
         run([FF, "-loglevel", "error", "-y", "-i", films[-1], "-vf", f"fps=2,scale=144:256,tile=14x{-(-n // 14)}:padding=2:color=white",
              "-frames:v", "1", sheet]); print("sheet:", sheet)
-    for m in sorted(glob.glob(os.path.join(ep, "check_*.py"))) if shape() == "wide" else []:     # the episode's own measurements, made inside the scene
+    shared = [os.path.join(ROOT, "tools/blender/check_scene.py")]                               # pass-through, touches, turns, heads, statues, cuts
+    for m in shared + sorted(glob.glob(os.path.join(ep, "check_*.py"))) if shape() == "wide" else []:   # measurements made inside the scene
         got = subprocess.run([BLENDER, "-b", "-P", m, "--", os.path.join(ep, "scene.py")], capture_output=True, text=True).stdout
         keep = [l for l in got.splitlines() if not re.match(r"\d\d:\d\d\.\d+ |Blender |Read |Fra:|$", l)]
         name = os.path.join(ep, "assessment", os.path.basename(m)[:-3] + ".txt"); open(name, "w").write("\n".join(keep) + "\n")
-        print("measured:", name); print("\n".join("  " + l for l in keep if "WORST" in l or "top speed" in l))
+        print("measured:", name); print("\n".join("  " + l for l in keep if "WORST" in l or "top speed" in l or l.startswith("ON SCREEN")))
 elif step == "thumb":
     ep = episode(); sc = json.load(open(os.path.join(ep, "script.json"), encoding="utf-8")); tl = json.load(open(os.path.join(ep, "timeline.json")))
     a, b = next((x["start"], x["end"]) for x in tl["beats"] if x["id"] == sc["thumb_beat"]); t = a + (b - a) * sc.get("thumb_part", 0.5)
