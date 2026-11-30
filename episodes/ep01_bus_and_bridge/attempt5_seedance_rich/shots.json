@@ -1,0 +1,78 @@
+{
+ "film_name": "Loop_ep01_rich_draft.mp4",
+ "output_size": "720p",
+ "shots": [
+  {
+   "name": "S1",
+   "seconds": 3.54,
+   "lines": "kids: Help! Help!",
+   "from_segment": "seg1",
+   "from": 0.0,
+   "to": 3.54
+  },
+  {
+   "name": "S2",
+   "seconds": 3.0,
+   "lines": "boy: Uh-oh!",
+   "from_segment": "seg1",
+   "from": 3.54,
+   "to": 6.54
+  },
+  {
+   "name": "S3",
+   "seconds": 1.36,
+   "lines": "(no speech)",
+   "from_segment": "seg1",
+   "from": 6.54,
+   "to": 7.9
+  },
+  {
+   "name": "S4",
+   "seconds": 1.5,
+   "lines": "(screams only)",
+   "from_segment": "seg2",
+   "from": 0.8,
+   "to": 2.3
+  },
+  {
+   "name": "S5",
+   "seconds": 1.5,
+   "lines": "(no speech)",
+   "from_segment": "seg2",
+   "from": 3.2,
+   "to": 4.7
+  },
+  {
+   "name": "S6",
+   "seconds": 8.0,
+   "lines": "boy: Time to weave some magic!",
+   "from_segment": "seg2b",
+   "from": 0.0,
+   "to": 8.0
+  },
+  {
+   "name": "S7",
+   "seconds": 3.16,
+   "lines": "(cheering)",
+   "from_segment": "seg3",
+   "from": 0.0,
+   "to": 3.16
+  },
+  {
+   "name": "S8",
+   "seconds": 2.91,
+   "lines": "kids: Thank you, Loop!",
+   "from_segment": "seg3",
+   "from": 3.17,
+   "to": 6.08
+  },
+  {
+   "name": "S9",
+   "seconds": 3.83,
+   "lines": "boy: Not today, gravity!",
+   "from_segment": "seg3",
+   "from": 6.17,
+   "to": 10.0
+  }
+ ]
+}

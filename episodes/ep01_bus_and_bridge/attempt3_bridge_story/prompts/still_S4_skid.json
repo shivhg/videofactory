@@ -1,0 +1,9 @@
+{
+ "prompt": "Edit @image_1. Keep the same side view of the same yellow school bus with the same children at the windows, pointing to the right and moving fast to the right. Change the place: the bus is now on the flat stone deck of the bridge from @image_2, and behind it, instead of buildings, we see the wide blue river, the far bank with trees and the sky, with motion blur. The bus is braking as hard as it can but still sliding forward: all four wheels are locked, thick white smoke pours from the tyres, black skid marks trail behind on the stone, a few sparks fly, and the front of the bus dips down. The children at the windows are terrified, mouths wide open screaming, hands pressed on the glass. No text, no lettering, no logos, no watermark.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a22130-2fa6-7c23-b2b4-e563361fbdc0/53d7f72d-0d20-4705-a51c-0948a4632442.png",
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a22130-2f62-7640-8460-c71987955bc8/5c3093cd-6b2b-4c84-a878-a9a692e60357.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

@@ -1,0 +1,85 @@
+{
+  "_note": "One voice per character. engine 'indicf5' copies the voice in ref (with its transcript ref_text); engine 'edge' is a Microsoft voice with pitch and rate. A list means several voices layered together. 'everyone' is the chorus for the closing chant: the friends' own fixed voices together. '_about' describes each character in one line; `factory.py review --script` gives it to the cold script reader.",
+  "_about": {
+    "narrator": "a warm woman's voice; she only opens, joins and closes the story",
+    "minchu": "the hero, a cheerful boy of eleven who flies and weaves things out of light; he needs his friends' light to do it",
+    "chukki": "a clever girl of about nine with a magic hand mirror; she calls Minchu through it and sends him sunlight",
+    "kitti": "a boy of about nine, quick to panic and quick to boast, with a good heart",
+    "driver": "the school bus driver, a kind grown man with a moustache",
+    "kids": "the small children in the school bus, speaking together",
+    "everyone": "the friends and the children together, for the closing chant",
+    "biscuit": "Kitti's puppy; he does not speak, he barks"
+  },
+  "narrator": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "chukki": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "minchu": {
+    "engine": "edge",
+    "voice": "kn-IN-GaganNeural",
+    "pitch": "+18Hz",
+    "rate": "+4%"
+  },
+  "kitti": {
+    "engine": "edge",
+    "voice": "kn-IN-GaganNeural",
+    "pitch": "+45Hz",
+    "rate": "+10%"
+  },
+  "driver": {
+    "engine": "edge",
+    "voice": "kn-IN-GaganNeural",
+    "pitch": "-12Hz",
+    "rate": "+0%"
+  },
+  "kids": [
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    },
+    {
+      "engine": "edge",
+      "voice": "kn-IN-SapnaNeural",
+      "pitch": "+55Hz",
+      "rate": "+6%"
+    },
+    {
+      "engine": "edge",
+      "voice": "kn-IN-GaganNeural",
+      "pitch": "+70Hz",
+      "rate": "+8%"
+    }
+  ],
+  "everyone": [
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    },
+    {
+      "engine": "edge",
+      "voice": "kn-IN-GaganNeural",
+      "pitch": "+45Hz",
+      "rate": "+10%"
+    },
+    {
+      "engine": "edge",
+      "voice": "kn-IN-GaganNeural",
+      "pitch": "+18Hz",
+      "rate": "+4%"
+    },
+    {
+      "engine": "edge",
+      "voice": "kn-IN-SapnaNeural",
+      "pitch": "+55Hz",
+      "rate": "+6%"
+    }
+  ]
+}

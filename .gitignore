@@ -1,0 +1,32 @@
+# What stays out of git, and why. The repository on GitHub is PUBLIC: never commit a secret.
+
+# Secrets. key.txt is the Higgsfield API key (see CLAUDE.md). Keep any other key or token out too.
+key.txt
+*.key
+.env
+.env.*
+.claude/settings.local.json
+
+# Mac clutter
+.DS_Store
+
+# Python environments and caches. Recreate them from tools/requirements/ (FACTORY.md, "Setting up a Mac").
+tools/.venv/
+tools/.venv-indicf5/
+__pycache__/
+*.pyc
+
+# Third-party code and model weights (about 11 GB). Clone and download them again (FACTORY.md).
+tools/ext/
+
+# Remade by a factory command in minutes, so never committed.
+**/build/frames_*/
+**/build/_mix.wav
+**/build/*_silent.mp4
+**/build/short_card.png
+**/build/short_card.html
+**/assessment/
+
+# Mixkit's licence lets us use these sounds in our films, not pass the raw files on.
+# Download them again from the list in assets/sounds/mixkit/SOURCES.md.
+assets/sounds/mixkit/*.wav

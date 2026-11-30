@@ -1,0 +1,5 @@
+# Kannada narration v2: everyday spoken Kannada mixed with English, for children. start_seconds | line | meaning
+0.1 | ಅಯ್ಯಯ್ಯೋ! ಸ್ಕೂಲ್ ಬಸ್ ಬ್ರೇಕ್ ಫೇಲ್ ಆಗಿದೆ! | Oh no! The school bus's brakes have failed!
+3.6 | ಮುಂದೆ ಬ್ರಿಡ್ಜ್ ಮುರಿದು ಹೋಗಿದೆ! | The bridge ahead is broken!
+5.75 | ಆಗ್ಲೇ ಬಂದ ನಮ್ಮ ಲೂಪ್! ಲೈಟ್‌ನಿಂದ ಮ್ಯಾಜಿಕ್ ಬ್ರಿಡ್ಜ್ ಮಾಡಿಬಿಟ್ಟ! | Just then our Loop came! He made a magic bridge out of light!
+10.65 | ಬಸ್ ಸೇಫ್ ಆಗಿ ದಾಟಿಬಿಡ್ತು! ಥ್ಯಾಂಕ್ ಯೂ ಲೂಪ್! | The bus crossed safely! Thank you Loop!

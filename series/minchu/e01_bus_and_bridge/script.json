@@ -1,0 +1,276 @@
+{
+ "title_kn": "ಬ್ರೇಕ್ ಫೇಲ್! ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ!",
+ "title_en": "Brakes failed! No bridge!",
+ "title_lines": [
+  "ಬ್ರೇಕ್ ಫೇಲ್!",
+  "ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ!"
+ ],
+ "badge": "ಮಿಂಚು ಬಂದ!",
+ "thumb_beat": "weave",
+ "thumb_part": 0.93,
+ "short": {
+  "cut_after": "mirror",
+  "card": [
+   "ಮುಂದೆ ಏನಾಯ್ತು?",
+   "ಫುಲ್ ವಿಡಿಯೋ ನೋಡಿ!"
+  ],
+  "outro": {
+   "who": "narrator",
+   "text": "ಮುಂದೆ ಏನಾಯ್ತು? ಫುಲ್ ವಿಡಿಯೋ ನೋಡಿ!",
+   "meaning": "What happened next? Watch the full video!"
+  },
+  "extra": 3.6
+ },
+ "beats": [
+  {
+   "id": "bus_races",
+   "min": 3.0,
+   "pad": 0.35,
+   "lines": [
+    {
+     "id": "L1",
+     "who": "narrator",
+     "text": "ಹೊನ್ನೂರಿನ ಸ್ಕೂಲ್ ಬಸ್ ಇವತ್ತು ಫುಲ್ ಸ್ಪೀಡ್‌ನಲ್ಲಿ ಬರ್ತಿದೆ!",
+     "meaning": "Honnooru's school bus is coming at full speed today!"
+    }
+   ]
+  },
+  {
+   "id": "driver",
+   "min": 2.4,
+   "pad": 0.45,
+   "lines": [
+    {
+     "id": "L2a",
+     "who": "driver",
+     "text": "ಅಯ್ಯೋ! ಬ್ರಿಡ್ಜ್ ಮುರಿದುಹೋಗಿದೆ!",
+     "meaning": "Oh no! The bridge is broken!"
+    }
+   ]
+  },
+  {
+   "id": "brake",
+   "min": 2.4,
+   "pad": 0.3,
+   "lines": [
+    {
+     "id": "L2",
+     "who": "driver",
+     "text": "ಅಯ್ಯಯ್ಯೋ! ಬ್ರೇಕ್ ಫೇಲ್ ಆಗಿದೆ!",
+     "meaning": "Oh no! The brakes have failed!"
+    }
+   ]
+  },
+  {
+   "id": "bus_kids",
+   "min": 2.2,
+   "pad": 0.3,
+   "lines": [
+    {
+     "id": "L5c",
+     "who": "kids",
+     "text": "ಅಂಕಲ್! ಭಯ ಆಗ್ತಿದೆ!",
+     "meaning": "Uncle! We are scared!"
+    }
+   ]
+  },
+  {
+   "id": "driver_brave",
+   "min": 2.2,
+   "pad": 0.35,
+   "lines": [
+    {
+     "id": "L5d",
+     "who": "driver",
+     "text": "ಹೆದರಬೇಡಿ ಮಕ್ಕಳೇ! ಗಟ್ಟಿಯಾಗಿ ಹಿಡ್ಕೊಳ್ಳಿ!",
+     "meaning": "Do not be afraid, children! Hold on tight!"
+    }
+   ]
+  },
+  {
+   "id": "kitti_sees",
+   "min": 2.4,
+   "pad": 0.3,
+   "lines": [
+    {
+     "id": "L3",
+     "who": "kitti",
+     "text": "ಚುಕ್ಕಿ, ಅಲ್ಲಿ ನೋಡು! ಬಸ್ ಬರ್ತಿದೆ, ಬ್ರಿಡ್ಜ್ ಮುರಿದುಹೋಗಿದೆ!",
+     "meaning": "Chukki, look there! The bus is coming, and the bridge is broken!"
+    }
+   ]
+  },
+  {
+   "id": "kitti_runs",
+   "min": 3.25,
+   "pad": 0.3,
+   "lines": [
+    {
+     "id": "L4",
+     "who": "kitti",
+     "text": "ಅಮ್ಮಾ! ಬಸ್ ನದಿಗೆ ಬೀಳುತ್ತೆ!",
+     "meaning": "Mummy! The bus will fall into the river!"
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "min": 2.0,
+   "pad": 0.45,
+   "lines": [
+    {
+     "id": "L5k",
+     "who": "kitti",
+     "text": "ಚುಕ್ಕಿ, ಬೇಗ ಮಿಂಚುನ ಕರಿ!",
+     "meaning": "Chukki, quick, call Minchu!"
+    },
+    {
+     "id": "L5a",
+     "who": "chukki",
+     "text": "ಮಿಂಚೂ! ಬೇಗ ಬಾ! ಸ್ಕೂಲ್ ಬಸ್ ಡೇಂಜರ್‌ನಲ್ಲಿದೆ!",
+     "meaning": "Minchu! Come quickly! The school bus is in danger!",
+     "gap": 0.35
+    },
+    {
+     "id": "L5b",
+     "who": "kitti",
+     "text": "ಮಿಂಚೂ, ಕಾಪಾಡು!",
+     "meaning": "Minchu, save them!",
+     "gap": 0.1
+    },
+    {
+     "id": "L5m",
+     "who": "minchu",
+     "text": "ಬಂದೆ ಚುಕ್ಕಿ!",
+     "meaning": "Coming, Chukki!",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "arrive",
+   "min": 2.2,
+   "pad": 0.5,
+   "lead": 1.0,
+   "lines": [
+    {
+     "id": "L6",
+     "who": "minchu",
+     "text": "ಮಿಂಚು ಬಂದ!",
+     "meaning": "Minchu is here!"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "min": 3.2,
+   "pad": 0.45,
+   "lines": [
+    {
+     "id": "L6b",
+     "who": "chukki",
+     "text": "ಮಿಂಚು, ನನ್ನ ಮಿರರ್ ಲೈಟ್ ಹಿಡ್ಕೋ!",
+     "meaning": "Minchu, catch the light from my mirror!"
+    },
+    {
+     "id": "L6c",
+     "who": "minchu",
+     "text": "ಸೂಪರ್ ಚುಕ್ಕಿ! ಈಗ ನೋಡಿ ಮ್ಯಾಜಿಕ್!",
+     "meaning": "Super, Chukki! Now watch the magic!",
+     "gap": 0.75
+    }
+   ],
+   "lead": 0.35
+  },
+  {
+   "id": "weave",
+   "min": 4.6,
+   "pad": 0.4,
+   "lines": [
+    {
+     "id": "L7",
+     "who": "narrator",
+     "text": "ಮಿಂಚು ಲೈಟ್‌ನಿಂದ ಮ್ಯಾಜಿಕ್ ಬ್ರಿಡ್ಜ್ ಮಾಡಿಬಿಟ್ಟ!",
+     "meaning": "Minchu made a magic bridge out of light!"
+    }
+   ]
+  },
+  {
+   "id": "cross",
+   "min": 7.3,
+   "pad": 0.3,
+   "lead": 1.3,
+   "lines": [
+    {
+     "id": "L8a",
+     "who": "narrator",
+     "text": "ಬಸ್ ಸೇಫ್ ಆಗಿ ದಾಟಿಬಿಡ್ತು!",
+     "meaning": "The bus crossed safely!"
+    },
+    {
+     "id": "L8b",
+     "who": "narrator",
+     "text": "ಮಿಂಚು ಲೈಟ್ ನೆಟ್ ಹಾಕಿ ಬಸ್ ನಿಲ್ಲಿಸಿಬಿಟ್ಟ!",
+     "meaning": "Minchu threw a net of light and stopped the bus!",
+     "gap": 0.9
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "min": 2.8,
+   "pad": 0.5,
+   "lead": 0.3,
+   "lines": [
+    {
+     "id": "L9",
+     "who": "kids",
+     "text": "ಥ್ಯಾಂಕ್ ಯೂ ಮಿಂಚು! ನೀನು ಸೂಪರ್!",
+     "meaning": "Thank you, Minchu! You are super!"
+    }
+   ]
+  },
+  {
+   "id": "kitti_hero",
+   "min": 2.6,
+   "pad": 0.4,
+   "lines": [
+    {
+     "id": "L10",
+     "who": "kitti",
+     "text": "ಮಿಂಚುನ ಕರಿ ಅಂತ ಹೇಳಿದ್ದು ನಾನೇ! ನಾನೂ ಹೀರೋ!",
+     "meaning": "I was the one who said call Minchu! I am a hero too!"
+    },
+    {
+     "id": "L10b",
+     "who": "chukki",
+     "text": "ಹೌದು ಹೌದು! ಓಡಿದ್ದೂ ನೀನೇ!",
+     "meaning": "Yes, yes! And the one who ran was you too!",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "min": 4.0,
+   "pad": 1.3,
+   "lead": 0.4,
+   "lines": [
+    {
+     "id": "L11",
+     "who": "narrator",
+     "text": "ಫ್ರೆಂಡ್ಸ್ ಜೊತೆ ಇದ್ರೆ, ಯಾವ ಕಷ್ಟನೂ ದೊಡ್ಡದಲ್ಲ!",
+     "meaning": "With friends beside you, no trouble is too big!"
+    },
+    {
+     "id": "L12",
+     "who": "everyone",
+     "text": "ಮಿಂಚು ಬಂದ! ಖುಷಿ ತಂದ!",
+     "meaning": "Minchu came! He brought joy!",
+     "gap": 0.45
+    }
+   ]
+  }
+ ],
+ "title_size": 84
+}

@@ -1,0 +1,10 @@
+{
+ "prompt": "Recreate the photograph @image_1 exactly: same camera position, same stone bridge with the collapsed middle, same road, same houses, trees, lamp posts and sky, same daylight, same framing. Change only one thing: replace the small flying figure with the real boy from @image_2 (his face is shown close up in @image_3), at the same place and the same small size, hovering in the air above the middle of the gap, facing the camera, arms slightly out from his sides with open palms facing down, golden goggles pulled down over his eyes. Same deep purple suit with gold shoulder pads, gold forearm guards and the turquoise knot emblem on the chest. No light beams, no glow, no magic effects anywhere. Photorealistic live-action film still, real photograph. No text, no lettering, no watermark.",
+ "image_urls": [
+  "https://d3snorpfx4xhv8.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/78ec39f3-9753-4c48-b74c-63b7ec1480e7.png",
+  "https://d3snorpfx4xhv8.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/4dfb35ab-860d-4a2b-b5d5-539aaf8ff80f.png",
+  "https://d3snorpfx4xhv8.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/aa9ecbc3-610a-492e-aba2-07663aea0ccc.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

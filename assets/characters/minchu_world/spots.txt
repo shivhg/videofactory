@@ -1,0 +1,4 @@
+SPOT chukki 0.1654 0.1902
+SPOT minchu 0.3980 0.1120
+SPOT kitti 0.6310 0.1511
+SPOT biscuit 0.8395 0.4768

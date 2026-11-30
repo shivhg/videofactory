@@ -1,0 +1,7 @@
+{
+ "note": "Seedance 2.5 draft request IDs. A draft can be finalised to 1080p with bytedance/seedance-2.5/finalize-draft (keeps the same scene and motion) within seven days of 28 Nov 2026, at $0.6518 per second of the whole segment.",
+ "seg1": {"request_id": "01a22169-e1b5-792b-bbcf-7fe7e1075ee1", "seconds": 10},
+ "seg2": {"request_id": "01a22175-00f7-7350-964f-7a6ef5e6aaa4", "seconds": 12},
+ "seg2b": {"request_id": "01a22178-e264-7788-8d5a-32f01c55a7dc", "seconds": 8},
+ "seg3": {"request_id": "01a22174-ffaa-77bb-9e44-88c73f885ff2", "seconds": 10}
+}

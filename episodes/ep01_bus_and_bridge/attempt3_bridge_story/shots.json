@@ -1,0 +1,77 @@
+{
+ "film_name": "Loop_ep01_bridge_draft.mp4",
+ "model": "alibaba/wan-3.0/image-to-video",
+ "resolution": "480p",
+ "output_size": "720p",
+ "shots": [
+  {
+   "name": "S1",
+   "seconds": 4,
+   "start": "A_bus_kids",
+   "lines": "kids: Help! Help!",
+   "prompt": "3D animated children's film. Generate single shot. Real-time motion, no slow motion. The bus travels from screen-left to screen-right for the whole shot and never reverses or stops. Side tracking shot: the camera travels alongside the yellow school bus at the same speed and the same distance, so the bus stays centred and the same size in the frame for the whole shot. The bus races downhill along the street at a constant high speed, wheels spinning fast, bouncing slightly on its springs, dust trailing behind the rear wheels. Pastel buildings and teal lamp posts rush past behind it from right to left at the same fast rate from the first frame to the last. The frightened schoolchildren at the windows shout together, loudly and clearly, in high children's voices: \"Help! Help! Help!\" One bangs on the glass, one waves both arms, one covers her eyes. Sound: children shouting \"Help! Help! Help!\", a rattling engine, tyres rumbling. No music.",
+   "extra_seconds": 1
+  },
+  {
+   "name": "S2",
+   "seconds": 3.5,
+   "start": "S2a2_rooftop_kids",
+   "end": "S2b_bus_passed",
+   "lines": "boy: Uh-oh!",
+   "prompt": "3D animated children's film. The camera stays fixed. The boy sits on the low wall, takes a bite of his chocolate bar and chews happily. The yellow school bus full of shouting children is already moving fast in the first frame: it races along the street behind him from left to right at a constant high speed, never slowing, passes behind him and speeds on toward the stone bridge on the right, getting smaller. Dust swirls on the street where it passed. The boy's eyes follow the bus. He twists round to look over his shoulder toward the bridge, his eyes go wide, he lowers the chocolate bar and says in a bright, playful 11-year-old boy's voice, in English: \"Uh-oh!\" Sound: munching, the bus roaring past with children shouting \"Help!\", a horn fading into the distance, the boy's voice. No music.",
+   "skip_start": 1.5
+  },
+  {
+   "name": "S3",
+   "seconds": 1.8,
+   "start": "S3_empty_road",
+   "end": "S3e_wide_bus_near_gap",
+   "lines": "(screams only)",
+   "prompt": "3D animated children's film. Generate single shot. Real-time motion, no slow motion. The bus travels from screen-left to screen-right for the whole shot and never reverses. High wide view, the camera stays fixed. The yellow school bus drives into the picture from the left edge in the very first moment and keeps a steady high speed along the road onto the left part of the stone bridge, straight toward the open gap in the middle of the bridge, all four wheels on the deck, dust trailing behind it. It covers the distance evenly over the whole shot, without speeding up or slowing down. The gap in the bridge stays open, with only water in it. No dialogue. Sound: a bus engine racing, a horn blaring, children screaming. No music.",
+   "extra_seconds": 2,
+   "skip_start": 0.1
+  },
+  {
+   "name": "S4",
+   "seconds": 2.75,
+   "start": "S4_skid",
+   "lines": "(screams only)",
+   "prompt": "3D animated children's film. Generate single shot. Real-time motion, no slow motion. The bus travels from screen-left to screen-right for the whole shot and never reverses or stops. Side tracking shot: the camera travels alongside the yellow school bus at the same speed and the same distance, so the bus stays centred and the same size in the frame for the whole shot. The bus is braking as hard as it can but cannot stop: for the whole shot its wheels are locked and not turning, thick white smoke keeps pouring from the tyres, sparks keep flying, and it slides fast along the stone bridge deck. Behind the bus there is only the open river and the far bank with its distant line of trees, for the whole shot. Do not let any other bridge, wall, tower, building or balustrade appear behind the bus. The low stone edge of the deck and its lamp posts streak past from right to left quickly from the first frame to the last. The children at the windows scream, each doing something different: one hides his face, one bangs on the glass, one hugs the child beside her. No dialogue. Sound: brakes screeching loudly, tyres squealing, children screaming. No music.",
+   "extra_seconds": 2,
+   "skip_start": 0.5
+  },
+  {
+   "name": "S5",
+   "seconds": 6,
+   "start": "S5a_edge_open",
+   "end": "S5b_deck_woven",
+   "lines": "boy: Time to weave some magic!",
+   "prompt": "3D animated children's film. Wide side view, the camera stays fixed. Time suddenly slows almost to a stop: a soft ripple of turquoise light spreads across the whole scene, and the bus at the broken edge, the tyre smoke and the falling stones all hang almost frozen, moving only in extreme slow motion. Only the boy superhero moves at normal speed. He swoops in from the upper left, stops in the air above the middle of the gap and says in a bright, playful 11-year-old boy's voice, in English: \"Time to weave some magic!\" He points both palms down. Thick ribbons of turquoise and gold light shoot from his palms to the two broken edges and quickly weave together, strand by strand, into a flat glowing bridge deck that fills the gap, exactly level with the stone deck, reaching from under the front wheels of the bus to the far broken edge. The bus stays where it is at the broken edge for the whole shot. Sound: all noise drops to a deep slow-motion hum, a magical chime, the boy's clear voice, shimmering weaving sounds. No music."
+  },
+  {
+   "name": "S6",
+   "seconds": 3,
+   "start": "S5b_deck_woven",
+   "end": "S6b_bus_exits",
+   "lines": "kids: Yaaay!",
+   "prompt": "3D animated children's film. Wide side view, the camera stays fixed. Time snaps back to normal speed. The yellow school bus shoots forward from left to right at high speed, drives straight across the flat glowing woven deck, which holds firm and glows brighter under its wheels, rolls onto the right stone part of the bridge and races out of the right side of the picture. All its wheels stay on the deck the whole way. The boy superhero hovering above the glowing deck watches it pass and punches one fist into the air. Sound: the bus engine roaring past, tyres humming on the glowing deck, children cheering \"Yaaay!\". No music."
+  },
+  {
+   "name": "S7",
+   "seconds": 3,
+   "extra_seconds": 1,
+   "start": "S7k_kids_wave",
+   "lines": "kids: Thank you, Loop!",
+   "prompt": "3D animated children's film. Generate single shot. Real-time motion, no slow motion. The bus travels from screen-left to screen-right for the whole shot and never reverses or stops. Side tracking shot: the camera travels alongside the yellow school bus at the same speed and the same distance, so the bus stays centred and the same size in the frame for the whole shot. The bus drives along the stone road at a steady, safe speed, wheels turning smoothly. The trees and the low stone wall pass behind it from right to left at an even rate from the first frame to the last. The happy children lean out of the windows and wave, each in a different way, and shout together, loudly and clearly, in high children's voices: \"Thank you, Loop!\" Sound: children shouting \"Thank you, Loop!\" and laughing, a bus engine humming. No music.",
+   "skip_start": 0.5
+  },
+  {
+   "name": "S8",
+   "seconds": 4,
+   "extra_seconds": 0,
+   "start": "S8_hero_no_bus",
+   "lines": "boy: Not today, gravity!",
+   "prompt": "3D animated children's film. Generate single shot. Real-time motion, no slow motion. Medium close-up, the camera pushes in slowly on the boy. The boy hovers in place in front of the glowing woven bridge deck, which shimmers gently. He pushes his golden goggles up onto his forehead with one hand so his amber eyes are uncovered, grins at the camera and says in a bright, playful 11-year-old boy's voice, in English: \"Not today, gravity!\" Then he winks. No vehicle appears anywhere in the shot. Sound: soft shimmering magic, the boy's voice, children cheering far away. No music."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "prompt": "Edit @image_1. Keep the exact same camera angle and keep every part of the background exactly where it is. Keep the boy and everything else exactly as it is. Change only the yellow school bus on the right: remove all numbers, letters and signs from it, so that its back and side are plain yellow with no writing at all. The children still lean out of its windows waving. No text, no lettering, no numbers, no logos, no watermark.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213c-600b-7609-a097-c472dc4b262b/5807a479-5e16-4499-b888-810ab3b7da59.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

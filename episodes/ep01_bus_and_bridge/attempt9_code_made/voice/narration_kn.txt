@@ -1,0 +1,5 @@
+# Kannada narration for the 15-second code-made scene. start_seconds | Kannada line | meaning
+0.1 | ಅಯ್ಯೋ! ಶಾಲಾ ಬಸ್ಸಿನ ಬ್ರೇಕ್ ಹಿಡಿಯುತ್ತಿಲ್ಲ! | Oh no! The school bus's brakes are not holding!
+3.75 | ಮುಂದೆ ಸೇತುವೆ ಮುರಿದಿದೆ! | The bridge ahead is broken!
+5.5 | ಅಷ್ಟರಲ್ಲಿ ಬಂದ ನಮ್ಮ ಲೂಪ್! ಬೆಳಕಿನ ಸೇತುವೆ ಹೆಣೆದ. | Just then our Loop arrived! He wove a bridge of light.
+10.4 | ಬಸ್ಸು ಸುರಕ್ಷಿತವಾಗಿ ದಾಟಿತು. ಧನ್ಯವಾದ, ಲೂಪ್! | The bus crossed safely. Thank you, Loop!

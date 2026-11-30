@@ -1,0 +1,13 @@
+{
+ "resolution": "480p",
+ "draft": true,
+ "aspect_ratio": "16:9",
+ "generate_audio": true,
+ "prompt": "3D animated family film in the same cartoon style as the reference images, with rich cinematic lighting, lively and full of movement in every part of the frame. @Image 1 is the boy hero: use his face, hair, purple suit and golden goggles; do not use that image's background. @Image 2 is the yellow school bus full of children: use the bus and the children; do not use its background. @Image 3 is the scene at the start of this video: a wide side view of a stone bridge over a river whose missing middle is now filled by a flat glowing woven deck of turquoise and gold light, the bus waiting on the left part of the bridge, the boy hovering above, the city on the left bank and a park on the right bank. The bus always travels from screen-left to screen-right and never reverses. Real-time motion.\nShot 1 (0-3s): Wide side view exactly as in @Image 3. Time snaps back to normal speed. The bus drives forward across the glowing woven deck from left to right, all its wheels on the deck, which holds firm and glows brighter under it, then rolls onto the right stone part of the bridge and on toward the park. The boy hovering above punches a fist into the air. People on the riverbank jump and cheer, small boats bob on the river, birds wheel overhead.\nShot 2 (3-6s): Cut to a side tracking shot beside the bus as it drives along the park road at a calm, safe speed. The happy children lean out of the windows waving, each differently, and shout together: \"Thank you, Loop!\" People in the park wave back, a small dog runs alongside, balloons drift up between the trees.\nShot 3 (6-10s): Cut to a medium close-up of the boy hovering in front of the glowing woven deck, the camera pushing in slowly, with a cheering crowd on the riverbank behind him. He pushes his golden goggles up onto his forehead with one hand, grins at the camera and says in a bright, playful boy's voice: \"Not today, gravity!\" Then he winks. There is no bus in this shot.\nSound: engine, tyres humming on the glowing deck, a cheering crowd, children shouting \"Thank you, Loop!\", the boy's voice. No music.",
+ "image_urls": [
+  "https://d3snorpfx4xhv8.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/121d7d8d-c89b-446d-9c42-ea31021af7a0.png",
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a22130-2fa6-7c23-b2b4-e563361fbdc0/53d7f72d-0d20-4705-a51c-0948a4632442.png",
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213f-f1ab-7857-8121-1d8738ecd060/e2cb7c9f-3816-4d10-a894-6ad61ca89246.png"
+ ],
+ "duration": 10
+}

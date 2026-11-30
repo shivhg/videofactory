@@ -1,0 +1,8 @@
+{
+ "prompt": "Edit @image_1. Keep the exact same camera angle, street, buildings, lamp posts, river, broken bridge and lighting. Change only the position of the yellow school bus: it is now much closer to the camera, at the very bottom of the picture at the near end of the street, larger, still seen from behind, still in the middle of the road pointing away from the camera toward the river, all four wheels on the asphalt. The rest of the street ahead of it is empty. No text, no lettering, no watermark.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a22115-73a5-78df-9d91-149fc2fe6d47/976d7e44-8d09-45a4-9ec2-2d9e98015559.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

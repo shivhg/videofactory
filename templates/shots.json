@@ -1,0 +1,16 @@
+{
+ "film_name": "Loop_epNN_draft.mp4",
+ "model": "alibaba/wan-3.0/image-to-video",
+ "resolution": "480p",
+ "output_size": "720p",
+ "shots": [
+  {
+   "name": "S1",
+   "seconds": 4,
+   "start": "NAME_OF_START_STILL",
+   "end": "NAME_OF_END_STILL_or_delete_this_line",
+   "lines": "who: exact words",
+   "prompt": "3D animated children's film. CAMERA. WHAT MOVES, WHICH WAY, HOW FAST, already moving in the first frame. WHAT STAYS PUT. DIALOGUE word for word. A different action for each background character. Sound: ... No music."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{"t": "12:50:55", "model": "bytedance/seedream/v5.0/pro/edit", "request_id": "01a22107-478d-7b0e-a3a9-5d074d9f6b01", "out": "kf/k3.png", "duration": null, "resolution": "2k"}
+{"t": "12:51:28", "model": "kling-image/v4.0/edit", "request_id": "01a22107-c8d4-771e-9164-ff17b338cb6d", "out": "kf/k3_kling.png", "duration": null, "resolution": "2k"}
+{"t": "12:51:28", "model": "alibaba/qwen-image-3/edit", "request_id": "01a22107-c8ba-7dce-86ed-3380aba83367", "out": "kf/k3_qwen.png", "duration": null, "resolution": "2k"}
+{"t": "12:53:53", "model": "kling-image/v4.0/edit", "request_id": "01a2210a-0202-75b7-bed3-34df327b9fec", "out": "kf/k4.png", "duration": null, "resolution": "2k"}
+{"t": "12:55:46", "model": "kling-image/v4.0/edit", "request_id": "01a2210b-b846-7fb7-b223-13209cb575c4", "out": "kf/k4b.png", "duration": null, "resolution": "2k"}
+{"t": "12:55:46", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2210b-b863-7ed8-b22c-663d23ffd29b", "out": "clips/t1_wan_k3only.mp4", "duration": 5, "resolution": "480p"}
+{"t": "13:02:00", "model": "kling-image/v4.0/edit", "request_id": "01a22111-6ec5-75f7-b470-4cb9a63c8d1c", "out": "kf/k3f.png", "duration": null, "resolution": "2k"}
+{"t": "13:03:32", "model": "kling-image/v4.0/edit", "request_id": "01a22112-d615-7b64-9448-c452dde62b75", "out": "kf/k4f.png", "duration": null, "resolution": "2k"}
+{"t": "13:05:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22114-e54f-7804-a5be-5859714eff3f", "out": "clips/E_v1.mp4", "duration": 5, "resolution": "720p"}
+{"t": "13:06:23", "model": "kling-image/v4.0/edit", "request_id": "01a22115-7392-7bca-ae30-019f19884d4c", "out": "kf/kf.png", "duration": null, "resolution": "2k"}
+{"t": "13:06:23", "model": "kling-image/v4.0/edit", "request_id": "01a22115-73a5-78df-9d91-149fc2fe6d47", "out": "kf/kb.png", "duration": null, "resolution": "2k"}
+{"t": "13:06:24", "model": "kling-image/v4.0/edit", "request_id": "01a22115-74ef-7135-96bb-ef9e240fa2ea", "out": "kf/ka.png", "duration": null, "resolution": "2k"}
+{"t": "13:06:24", "model": "kling-image/v4.0/edit", "request_id": "01a22115-74f9-7e96-8ee9-1675b0f39f2f", "out": "kf/kc.png", "duration": null, "resolution": "2k"}
+{"t": "13:06:24", "model": "kling-image/v4.0/edit", "request_id": "01a22115-7502-799c-b3de-de0d561eb67c", "out": "kf/kd.png", "duration": null, "resolution": "2k"}
+{"t": "13:09:04", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22117-e712-7b34-8c2a-4a6836fc4612", "out": "clips/D_v1.mp4", "duration": 5, "resolution": "720p"}
+{"t": "13:09:04", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22117-e8ba-7b63-a114-b7051a42e2e2", "out": "clips/C_v1.mp4", "duration": 7, "resolution": "720p"}
+{"t": "13:09:05", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22117-ead8-7474-861b-78dc0689bc5f", "out": "clips/F_v1.mp4", "duration": 5, "resolution": "720p"}
+{"t": "13:09:05", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22117-ec88-7265-84f4-8ab95d662078", "out": "clips/B_v1.mp4", "duration": 4, "resolution": "720p"}
+{"t": "13:09:06", "model": "kling-image/v4.0/edit", "request_id": "01a22117-ee90-7d46-91a1-41167bc54bf5", "out": "kf/ka2.png", "duration": null, "resolution": "2k"}
+{"t": "13:10:43", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22119-6a5f-76b7-bf35-32c23f08c8d1", "out": "clips/A_v1.mp4", "duration": 4, "resolution": "720p"}
+{"t": "13:11:44", "model": "kling-image/v4.0/edit", "request_id": "01a2211a-5736-7bcd-923a-c2ead7fa11d6", "out": "kf/kb0.png", "duration": null, "resolution": "2k"}
+{"t": "13:13:15", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2211b-bb40-791e-8a95-7db9b960c44c", "out": "clips/B_v2.mp4", "duration": 4, "resolution": "720p"}
+{"t": "13:35:35", "model": "kling-image/v4.0/edit", "request_id": "01a22130-2f62-7640-8460-c71987955bc8", "out": "stills/W0_bridge_master.png", "duration": null, "resolution": "2k"}
+{"t": "13:35:35", "model": "kling-image/v4.0/edit", "request_id": "01a22130-2fa6-7c23-b2b4-e563361fbdc0", "out": "stills/A_bus_kids.png", "duration": null, "resolution": "2k"}
+{"t": "13:39:22", "model": "kling-video/v4.0/image-to-video", "request_id": "01a22133-a5ff-719d-87a4-560a43aa0580", "out": "shots/B_kling_v1.mp4", "duration": 3, "resolution": "720p"}
+{"t": "13:39:23", "model": "kling-image/v4.0/edit", "request_id": "01a22133-a76a-7256-8c5c-97b3cd99bde9", "out": "stills/T2_deck_done.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:54", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-5ffb-75a0-aa93-daf3f4436116", "out": "stills/S3a_wide_start.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:54", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-600b-7609-a097-c472dc4b262b", "out": "stills/S7_hero.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:54", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-601e-79f3-82a3-c77bb4d7be76", "out": "stills/S4_skid.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:55", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-6137-7b18-a707-120cbd562ff6", "out": "stills/T5_bus_across.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:55", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-613f-7bfa-9fa6-f431089b6bdf", "out": "stills/S5a_edge_open.png", "duration": null, "resolution": "2k"}
+{"t": "13:48:55", "model": "kling-image/v4.0/edit", "request_id": "01a2213c-6164-7084-952b-513ce1d52acc", "out": "stills/S2a_rooftop_start.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f054-7f53-ab8b-017bb89aaca0", "out": "stills/S6b_bus_exits.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f18a-7118-87de-8b2f37c17cc3", "out": "stills/S7b_hero_clean.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f195-7475-b930-d907b58b7718", "out": "stills/S3s_wide_bus_enters.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f19b-74f1-a4f5-5476dec0c136", "out": "stills/S3e_wide_bus_near_gap.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f194-7e22-980b-2009372acba7", "out": "stills/S2a2_rooftop_kids.png", "duration": null, "resolution": "2k"}
+{"t": "13:52:48", "model": "kling-image/v4.0/edit", "request_id": "01a2213f-f1ab-7857-8121-1d8738ecd060", "out": "stills/S5b_deck_woven.png", "duration": null, "resolution": "2k"}
+{"t": "13:56:15", "model": "kling-image/v4.0/edit", "request_id": "01a22143-1a62-794d-9fc9-1e8761d42dc6", "out": "stills/S2b_bus_passed.png", "duration": null, "resolution": "2k"}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-40bb-7da9-b954-6e4c55361422", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S3", "duration": 2, "resolution": "480p", "est_usd": 0.075}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-41d9-7e5b-ab91-cd9443719694", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S1", "duration": 4, "resolution": "480p", "est_usd": 0.15}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-41ef-7ded-bb12-420d8913c66d", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S2", "duration": 5, "resolution": "480p", "est_usd": 0.188}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-4200-787c-be58-4ecabbc94ccd", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S4", "duration": 4, "resolution": "480p", "est_usd": 0.15}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-41ef-7d86-a8d0-7c513da533ab", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S7", "duration": 6, "resolution": "480p", "est_usd": 0.225}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-41f7-71db-8bec-c68bbfc64bff", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S6", "duration": 3, "resolution": "480p", "est_usd": 0.112}
+{"t": "2026-11-28 14:00:47", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22147-41ff-7df6-adea-957b35175df6", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S5", "duration": 6, "resolution": "480p", "est_usd": 0.225}
+{"t": "14:06:43", "model": "kling-image/v4.0/edit", "request_id": "01a2214c-ae74-7f75-9906-0d5e82a0bf7e", "out": "stills/S7k_kids_wave.png", "duration": null, "resolution": "2k"}
+{"t": "14:06:43", "model": "kling-image/v4.0/edit", "request_id": "01a2214c-afb4-79ea-ad81-c222e9ba8235", "out": "stills/S8_hero_no_bus.png", "duration": null, "resolution": "2k"}
+{"t": "2026-11-28 14:08:07", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2214d-f6a5-799d-b3a9-26133dc7c05a", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S3", "duration": 4, "resolution": "480p", "est_usd": 0.15}
+{"t": "2026-11-28 14:08:07", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2214d-f6ad-7e32-8c67-d961ba84fc75", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S1", "duration": 5, "resolution": "480p", "est_usd": 0.188}
+{"t": "2026-11-28 14:08:07", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2214d-f6b8-723c-a304-9af1cf32dc40", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S8", "duration": 4, "resolution": "480p", "est_usd": 0.15}
+{"t": "2026-11-28 14:08:07", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2214d-f816-7b37-8554-9550d5a4c060", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S7", "duration": 4, "resolution": "480p", "est_usd": 0.15}
+{"t": "2026-11-28 14:08:07", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2214d-f85d-72ed-937a-2c4d372e3156", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S4", "duration": 6, "resolution": "480p", "est_usd": 0.225}
+{"t": "14:12:39", "model": "kling-image/v4.0/edit", "request_id": "01a22152-1c9a-7b79-88af-ae6864aa27d8", "out": "stills/S4e_edge_in_view.png", "duration": null, "resolution": "2k"}
+{"t": "2026-11-28 14:15:25", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22154-a538-7769-ae88-4cd2250cb54f", "attempt": "episodes/ep01_bus_and_bridge/attempt3_bridge_story", "shot": "S4", "duration": 6, "resolution": "480p", "est_usd": 0.225}
+{"t": "14:38:37", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a22169-e1b5-792b-bbcf-7fe7e1075ee1", "out": "shots/B_seedance_rich_10s.mp4", "duration": 10, "resolution": "480p"}
+{"t": "14:38:37", "model": "kling-image/v4.0/edit", "request_id": "01a22169-e1bd-7737-9442-1e64aa2e980c", "out": "stills/R1_busy_street.png", "duration": null, "resolution": "2k"}
+{"t": "14:41:07", "model": "kling-image/v4.0/edit", "request_id": "01a2216c-2efe-7e4e-85f3-4925413bb32a", "out": "stills/real_kids_closeup.png", "duration": null, "resolution": "2k"}
+{"t": "14:41:07", "model": "kling-image/v4.0/edit", "request_id": "01a2216c-2f0a-722b-8efb-dcda45d52240", "out": "stills/real_bridge_high.png", "duration": null, "resolution": "2k"}
+{"t": "14:41:07", "model": "kling-image/v4.0/edit", "request_id": "01a2216c-2f0f-7a1c-a695-cee3dc2d2a0f", "out": "stills/real_bus_bridge_side.png", "duration": null, "resolution": "2k"}
+{"t": "14:41:07", "model": "kling-image/v4.0/edit", "request_id": "01a2216c-2f11-7543-93fc-1fba1a0418b5", "out": "stills/real_street_bus.png", "duration": null, "resolution": "2k"}
+{"t": "14:41:10", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2216c-39ab-77b3-aefc-a7a989856feb", "out": "shots/A_wan_rich_5s.mp4", "duration": 5, "resolution": "480p"}
+{"t": "14:44:18", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2216f-17ad-77a5-9e18-e18298f0a661", "out": "shots/C_wan_real_street_bus.mp4", "duration": 5, "resolution": "480p"}
+{"t": "14:44:18", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a2216f-17de-7c85-869a-a882943e125f", "out": "shots/C_wan_real_kids_closeup.mp4", "duration": 4, "resolution": "480p"}
+{"t": "14:50:45", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a22174-ffaa-77bb-9e44-88c73f885ff2", "out": "segments/seg3.mp4", "duration": 10, "resolution": "480p"}
+{"t": "14:50:46", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a22175-00f7-7350-964f-7a6ef5e6aaa4", "out": "segments/seg2.mp4", "duration": 12, "resolution": "480p"}
+{"t": "14:55:00", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a22178-e264-7788-8d5a-32f01c55a7dc", "out": "segments/seg2b.mp4", "duration": 8, "resolution": "480p"}
+{"t": "16:26:41", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a221cc-d4ea-7294-85ed-0aa421297ede", "out": "segments/scene_from_blockout.mp4", "duration": 14, "resolution": "480p"}
+{"t": "16:38:14", "model": "bytedance/seedance-2.5/reference-to-video", "request_id": "01a221d7-6562-75e1-8d9c-bd786cfbbd0f", "out": "segments/scene_from_blockout.mp4", "duration": 14, "resolution": "480p"}
+{"t": "16:49:57", "model": "alibaba/wan-3.0/text-to-video", "request_id": "01a221e2-226b-75a3-9a39-e6fd3eee4b69", "out": "shots/scene_wan_text_only.mp4", "duration": 15, "resolution": "720p"}
+{"t": "17:04:17", "model": "kling-image/v4.0/edit", "request_id": "01a221ef-3f3e-71ef-add4-4c8ca88d0361", "out": "candidates/A2_from_cartoon.png", "duration": null, "resolution": "2k"}
+{"t": "17:04:17", "model": "kling-image/v4.0/text-to-image", "request_id": "01a221ef-3f45-7fe1-b85c-8aed428ab0bf", "out": "candidates/B1_text_only.png", "duration": null, "resolution": "2k"}
+{"t": "17:04:17", "model": "kling-image/v4.0/text-to-image", "request_id": "01a221ef-3f48-7750-a908-d03511c138c5", "out": "candidates/B2_text_only.png", "duration": null, "resolution": "2k"}
+{"t": "17:04:17", "model": "kling-image/v4.0/edit", "request_id": "01a221ef-3f48-7cbf-85f5-025217368479", "out": "candidates/A1_from_cartoon.png", "duration": null, "resolution": "2k"}
+{"t": "2026-11-28 17:30:37", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22207-5b3d-7e60-b53f-e399655c705a", "attempt": "episodes/ep01_bus_and_bridge/attempt8_real_repair", "shot": "S2", "duration": 4.0, "resolution": "720p", "est_usd": 0.3}
+{"t": "2026-11-28 17:30:37", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22207-5b3f-7940-8ceb-c791cfb786d6", "attempt": "episodes/ep01_bus_and_bridge/attempt8_real_repair", "shot": "S8", "duration": 5.0, "resolution": "720p", "est_usd": 0.375}
+{"t": "17:52:39", "model": "kling-image/v4.0/edit", "request_id": "01a2221b-8686-74cb-a604-c315ed270db5", "out": "stills/W_start.png", "duration": null, "resolution": "2k"}
+{"t": "17:52:39", "model": "kling-image/v4.0/edit", "request_id": "01a2221b-8673-7599-8635-9254ba93d093", "out": "stills/X_start.png", "duration": null, "resolution": "2k"}
+{"t": "17:56:35", "model": "kling-image/v4.0/edit", "request_id": "01a2221f-2050-7683-8037-adb0da7af24c", "out": "stills/W_end.png", "duration": null, "resolution": "2k"}
+{"t": "17:56:35", "model": "kling-image/v4.0/edit", "request_id": "01a2221f-21af-7909-9c40-4fce635532e5", "out": "stills/X_end.png", "duration": null, "resolution": "2k"}
+{"t": "2026-11-28 17:59:29", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22221-c9a9-7b2f-890a-d2b0fe60ccdc", "attempt": "episodes/ep01_bus_and_bridge/attempt8_real_repair", "shot": "S7", "duration": 5.0, "resolution": "720p", "est_usd": 0.375}
+{"t": "2026-11-28 17:59:29", "model": "alibaba/wan-3.0/image-to-video", "request_id": "01a22221-c9ce-7240-a0fd-46b9fd0fdf6f", "attempt": "episodes/ep01_bus_and_bridge/attempt8_real_repair", "shot": "S5", "duration": 6.0, "resolution": "720p", "est_usd": 0.45}

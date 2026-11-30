@@ -1,0 +1,69 @@
+{
+ "film_name": "Loop_ep01_real_draft.mp4",
+ "model": "alibaba/wan-3.0/image-to-video",
+ "resolution": "720p",
+ "output_size": "720p",
+ "shots": [
+  {
+   "name": "S1",
+   "seconds": 1.95,
+   "lines": "(no speech)",
+   "note": "kept from attempt 7, 0-2.0 s"
+  },
+  {
+   "name": "S2",
+   "seconds": 3.0,
+   "extra_seconds": 1,
+   "start": "D_start_driver",
+   "lines": "driver: The brakes won't hold!",
+   "prompt": "Realistic live-action movie scene, filmed with a real cinema camera, natural daylight, real-time motion. Inside a speeding school bus. The driver wrestles the steering wheel, stamps on the brake pedal, and shouts in a frightened man's voice: \"The brakes won't hold!\" Behind him the children scream. Trees rush past the windows. Sound: exciting orchestral adventure film music, clear and loud, with realistic sound effects."
+  },
+  {
+   "name": "S3",
+   "seconds": 1.2,
+   "lines": "(no speech)",
+   "note": "kept from attempt 7, 3.47-4.70 s, cut before the bus reaches the gap"
+  },
+  {
+   "name": "S4",
+   "seconds": 1.95,
+   "lines": "(no speech)",
+   "note": "kept from attempt 7, 5.47-7.46 s"
+  },
+  {
+   "name": "S5",
+   "seconds": 5.6,
+   "extra_seconds": 1,
+   "start": "W_start",
+   "end": "W_end",
+   "lines": "boy: Time to weave some magic!",
+   "prompt": "Realistic live-action movie scene, filmed with a real cinema camera, natural daylight, real-time motion. The camera does not move. The boy superhero hovers in the air above the gap in the broken bridge. He calls out in a bright, confident boy's voice: \"Time to weave some magic!\" Then streams of turquoise and gold light pour from his open palms down into the gap and weave together, strand by strand, into a flat glowing bridge of light that fills the whole gap and stays there, solid and bright. Sound: exciting orchestral adventure film music, clear and loud, with realistic sound effects. A magical shimmering sound as the light weaves."
+  },
+  {
+   "name": "S7",
+   "seconds": 3.5,
+   "extra_seconds": 1,
+   "start": "X_start",
+   "end": "X_end",
+   "lines": "(cheering)",
+   "prompt": "Realistic live-action movie scene, filmed with a real cinema camera, natural daylight, real-time motion. The camera does not move. The yellow school bus drives steadily to the left across the glowing bridge of light and onto the stone half of the bridge on the left. The bridge of light stays complete, solid and bright the whole time and does not fade. The boy superhero keeps hovering above it. The river flows below. Sound: exciting orchestral adventure film music, clear and loud, with realistic sound effects. The bus engine, and children cheering inside the bus.",
+   "skip_start": 1.2,
+   "note": "cut at 4.7 s of the clip: in the last few frames the bus snaps back toward the end picture"
+  },
+  {
+   "name": "S8",
+   "seconds": 4.0,
+   "extra_seconds": 1,
+   "start": "C_start_kids",
+   "lines": "kids: Thank you, Loop!",
+   "prompt": "Realistic live-action movie scene, filmed with a real cinema camera, natural daylight, real-time motion. Side view of the school bus driving along. The children at the windows wave, laugh and cheer, each differently, and shout together happily: \"Thank you, Loop!\" Sound: exciting orchestral adventure film music, clear and loud, with realistic sound effects.",
+   "note": "mirrored left-to-right after rendering so the bus keeps travelling to screen-left"
+  }
+ ],
+ "removed": [
+  {
+   "name": "S6",
+   "why": "kept part of attempt 7 (bus driving onto the light, 10.97-12.0 s): it travels the opposite way on screen and puts the bus on the light before S7 shows it starting to cross"
+  }
+ ]
+}

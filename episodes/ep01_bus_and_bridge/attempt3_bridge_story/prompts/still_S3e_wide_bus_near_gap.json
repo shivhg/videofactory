@@ -1,0 +1,8 @@
+{
+ "prompt": "Edit @image_1. Keep the exact same camera angle and keep every part of the background exactly where it is. The bridge and its open gap stay exactly the same; the gap is still open with only water in it. Change only the position of the yellow school bus: it has driven one bus length further to the right along the bridge. It is still on the left part of the bridge, seen from the side, pointing to the right, all wheels on the deck, and its front bumper is now a short distance before the left broken edge. A little dust trails behind it. Children at the windows. No text, no lettering, no numbers, no logos, no watermark.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213c-5ffb-75a0-aa93-daf3f4436116/1d48c9ff-3031-4e8a-9991-dac2b1b91a55.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

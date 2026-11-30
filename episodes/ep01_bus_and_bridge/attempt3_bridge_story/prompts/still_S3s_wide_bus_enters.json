@@ -1,0 +1,8 @@
+{
+ "prompt": "Edit @image_1. Keep the exact same camera angle and keep every part of the background exactly where it is. The bridge and its open gap stay exactly the same. Change only the position of the yellow school bus: move it to the left, so that it is only just entering the picture. Only the front half of the bus is visible at the far left edge of the picture; its rear half is cut off by the left edge. It is still on the same road, seen from the side, pointing to the right, driving fast, with children at the windows. No text, no lettering, no numbers, no logos, no watermark.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213c-5ffb-75a0-aa93-daf3f4436116/1d48c9ff-3031-4e8a-9991-dac2b1b91a55.png"
+ ],
+ "resolution": "2k",
+ "aspect_ratio": "16:9"
+}

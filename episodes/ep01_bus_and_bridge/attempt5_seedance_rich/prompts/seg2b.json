@@ -1,0 +1,13 @@
+{
+ "prompt": "3D animated family film in the same cartoon style as the reference images, with rich cinematic lighting. One continuous shot, no cuts, the camera stays fixed on a wide side view. @Image 1 is the first frame of the video: the yellow school bus has skidded to the broken edge of the stone bridge with its front wheel over the edge, tyre smoke behind it, stones falling, the gap open, and the boy hero flying in at the top. @Image 2 is the last frame of the video: the gap is filled by a flat glowing woven deck of turquoise and gold light and the boy hovers above it with ribbons of light streaming from his palms. @Image 3 is the boy hero in his flying pose with his golden goggles down over his eyes: use it for how he looks. 0-2s: Time suddenly slows almost to a stop. A bright ripple of turquoise light spreads out across the whole scene. The bus at the broken edge, the tyre smoke, the falling stones, the birds in the sky and the ripples on the water all hang nearly frozen in extreme slow motion. Only the boy moves at normal speed: he swoops down from the upper left and stops in the air above the middle of the gap. 2-4s: He thrusts both palms downward and says in a bright, playful boy's voice: \"Time to weave some magic!\" At the same moment thick ribbons of turquoise and gold light shoot from his palms down to both broken edges of the bridge. 4-8s: The ribbons whip back and forth across the gap and weave together quickly, strand by strand, from both edges toward the middle, until they form one flat, solid, glowing deck that completely fills the gap, level with the stone road, exactly as in @Image 2. Sparkles drift up from it. The bus stays where it is at the broken edge for the whole video and does not cross. Sound: all noise drops to a deep slow-motion hum, a magical chime, the boy's clear voice, fast shimmering weaving sounds. No music.",
+ "image_urls": [
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213c-613f-7bfa-9fa6-f431089b6bdf/f837b342-2b9b-4cde-b5c1-0e748c29dcc9.png",
+  "https://d3u0tzju9qaucj.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/01a2213f-f1ab-7857-8121-1d8738ecd060/e2cb7c9f-3816-4d10-a894-6ad61ca89246.png",
+  "https://d3snorpfx4xhv8.cloudfront.net/562f50d3-3a82-465c-8620-19c02a8e5127/4a01c52e-4199-431b-8415-e256231513af.png"
+ ],
+ "duration": 8,
+ "resolution": "480p",
+ "draft": true,
+ "aspect_ratio": "16:9",
+ "generate_audio": true
+}

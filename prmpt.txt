@@ -1,0 +1,381 @@
+It's a solid base, but as written it will probably fumble the middle. The structure, time-codes, audio direction and consistency block are all good; the problem is that there are too many actions per second, plus a few ambiguities the model will have to guess at.
+
+**What I'd fix, in order of impact**
+
+1. **Scene 2 is overloaded.** Eating, noticing, eyes widening, pulling goggles down and a seven-word line won't fit in 4 seconds, since the line alone takes about 3. Merge the actions into one motion.
+2. **Scene 3 asks for the hardest thing vaguely.** "Weaves them together in mid-air" is abstract, and models do better with a physical action: ribbons shoot across the gap and knit into a net. It also needs the most time.
+3. **The geography is undefined.** Nothing says the rooftop overlooks the bridge, or what "broken" means, so say the middle section is missing and where he's standing.
+4. **"Loop" is a risky word in a video prompt.** Models can read it as "make a looping video". Name him once, tied to the reference image, then call him "the boy".
+5. **The school bus conflicts with "no on-screen text".** Buses come with lettering, which models garble, so ask for a plain bus.
+6. **The camera direction is generic.** "Cinematic camera angles" does little; one specific shot type per scene does a lot.
+7. **The goggles hide his eyes for the final hero shot.** I've had him push them back up at the end. Also check that the reference image shows them on his forehead, or Scene 2 contradicts it.
+
+**Tightened version**
+
+```
+A 15-second cinematic 3D animated superhero short starring the boy in the
+attached reference image: an 11-year-old superhero named Loop.
+
+Shot 1 (0–3s): Bright sunny morning in a colourful modern city. Tracking
+shot alongside a plain yellow school bus with no lettering, rolling out of
+control down a steep street, horn blaring. Ahead is a bridge with its middle
+section missing.
+
+Shot 2 (3–7s): Medium close-up on a rooftop overlooking the bridge. The boy
+is mid-bite on a chocolate bar. He spots the bus, freezes, then snaps his
+golden goggles down over his eyes and grins.
+He says, in a playful, energetic 11-year-old boy's voice: "Uh-oh! Time to
+weave some magic!"
+
+Shot 3 (7–11s): Wide shot, slight slow motion. He leaps from the rooftop and
+thrusts both palms forward. Glowing turquoise and golden energy ribbons shoot
+across the gap in the bridge and knit together into a huge glowing net.
+
+Shot 4 (11–15s): The bus rolls into the net, which stretches, springs back
+and brings it to a soft stop. Low-angle hero shot: the boy lands in the
+foreground with the bus safe behind him, pushes his goggles up and grins.
+He says: "Not today, gravity!"
+
+Style: Premium theatrical 3D animation, vibrant colours, expressive facial
+animation, fluid movement, bright glowing energy effects.
+
+Audio: Upbeat orchestral superhero music, city ambience, bus horn, shimmering
+magical energy sounds, accurate lip-sync.
+
+Consistency: Keep the boy's face, messy dark brown hair, golden goggles,
+midnight-purple suit, turquoise glowing accents, golden armour, silk-knot
+chest emblem and body proportions identical to the reference in every shot.
+
+Family-friendly and playful, everyone safe. No subtitles or on-screen text.
+Landscape 16:9.
+```
+
+Which tool are you generating this in? Maximum clip length and multi-shot handling differ between them. If yours caps below 15 seconds, split it into two generations after Shot 2.
+
+
+
+
+
+
+which is best chinese model low cost less animation is finie the google ones are too animated but ver coslty
+
+Go with MiniMax H3-Lite (the model behind Hailuo). It's the cheapest Chinese model I found that still covers what your Loop prompt needs: a 15-second clip, a character reference image and spoken dialogue.
+
+Price: MiniMax's own price list puts H3-Lite at $0.04 per second at 768P and $0.025 at 480P, so your 15-second clip costs about $0.60, or $0.38 as a 480P draft. 
+minimax
+Features: clips run 4 to 15 seconds with built-in stereo audio, the prompt can script dialogue, and reference mode takes up to 9 images. 
+empiriolabs
+Versus Google: one reseller charges $0.40 per second for Veo 3.1 with audio, in clips of 4, 6 or 8 seconds. That is about $6 and two generations for the same 15 seconds. 
+wavespeed
+Model	Price per second	15s clip	Pick it when
+MiniMax H3-Lite	$0.04 (768P)	$0.60	Lowest cost matters most
+MiniMax H3	$0.08 (768P)	$1.20	Lite looks too rough
+Wan 3.0 (Alibaba)	$0.05 (480p), $0.10 (720p)	$0.75 / $1.50	You want the model that currently tops one text-to-video ranking
+Kling 3.0	$0.126 (720p, with audio)	$1.89	Dialogue and shot cuts matter most 
+Chinese AI video models (Nov 2026): Kling, Seedance, Wan
+ +3
+
+Skip Seedance 2.5: its official 720p rate is $0.231 per second, which is close to Google pricing. 
+revid
+
+What you give up and what to watch
+
+Resolution and dialogue: H3-Lite tops out at 768P. Reviews also disagree on H3's lip-sync and on whether it cuts between shots within one clip. One hands-on reviewer points to Kling 3.0 for lines that need exact lip-sync. 
+advenboost
+Fallback: if Loop's two lines come out badly, switch to Kling 3.0. It can plan up to six shots inside a single 15-second clip, and a recent roundup rates it best for free daily credits. 
+heygen
+heygen
+API is cheaper than the app: the rates above are API prices, available from MiniMax directly or through hosts such as Runware and Replicate. The Hailuo app's Standard plan lists at $14.99 a month for 1,000 credits, roughly 143 seconds of H3 at 768P, which works out to about $0.10 per second. 
+csuite
+zemith
+Retries: expect three to five attempts per usable clip, so multiply the per-clip cost accordingly.
+Price accuracy: apart from MiniMax's own page, these figures come from comparison blogs and resellers, and prices in this market change monthly. Confirm at checkout.
+
+Next step: run the Loop prompt once on H3-Lite at 480P and once on Kling 3.0 with free credits, then pay for a higher-resolution render on whichever handles the dialogue better.
+
+https://open.higgsfield.ai/models/minimax/h3-lite/reference-to-video/playground?utm_source=chatgpt.com again its struggling with physics Create a 15-second 3D animated superhero short featuring Loop, the young superhero in the attached reference image.
+[00:00–00:03]
+A yellow school bus rolls uncontrollably downhill through a colourful modern city. Its horn blares. Ahead is a broken bridge with a large missing section. The bus remains on the intact road. Side tracking camera shot.
+[00:03–00:05]
+Cut to Loop sitting on a nearby rooftop, eating a chocolate bar. He hears the horn, looks down at the approaching bus and reacts with surprise.
+[00:05–00:07]
+Loop puts down his chocolate, stands up and pulls his golden goggles over his eyes. With a playful, youthful voice, he says, "Time to weave some magic!"
+[00:07–00:09]
+Loop leaps from the rooftop towards the road. Glowing turquoise and golden energy ribbons emerge from both open palms.
+[00:09–00:11]
+The energy ribbons weave together into a large vertical elastic safety net stretched between two pillars across the intact road, before the broken bridge. The approaching bus has not yet reached the net.
+[00:11–00:13]
+The bus reaches the vertical net. The net stretches under the pressure and gently brings the bus to a complete stop. All four wheels remain on the road.
+[00:13–00:15]
+Loop lands beside the stationary bus, pushes his goggles onto his forehead, grins and says, "Not today, gravity!"
+Visual style: Colourful, expressive 3D children's superhero animation, smooth movements, clear facial expressions, playful action and glowing magical energy effects.
+Audio: Playful superhero music, bus horn, city ambience, magical shimmering sounds and synchronized English dialogue. Loop speaks with a youthful, energetic boy's voice.
+Character consistency: Preserve the exact face, hairstyle, golden goggles, purple costume, turquoise accents, golden armour, chest emblem and body proportions from the attached reference image.
+Physical continuity: The bus always remains on the road. The rescue net is a vertical barrier, not a horizontal bridge. The bus stops before reaching the missing bridge section. The bridge remains broken. All events occur in chronological order.
+No subtitles, lettering or on-screen text. Family-friendly adventure. Everyone remains safe. gave this prompt how is magi 2.0
+
+Magi-2 is worth trying, and it's on Higgsfield, but it probably won't fix the physics on its own. The net-stops-bus beat is hard for every model, and your prompt is making it harder.
+
+Magi-2 in brief
+What it is: Sand AI launched it on November 24, 2026, so it's four days old; clips run 4 to 30 seconds at 1080p with lip-synced dialogue. 
+morphic
+Price: Higgsfield and Sand.ai both charge $0.08 per second at 1080p, sound included on Higgsfield. Your 15 seconds costs $1.20, against $0.60 on H3-Lite at 768P. 
+maverickframe
+Quality: Artificial Analysis has it tied for first in image-to-video with Seedance 2.5, and seventh in text-to-video. 
+x
+Fit for your script: one tester ran a four-shot script with two lines of dialogue. Every scripted cut arrived within 0.44 seconds of its mark, and the right character delivered each line word for word. 
+seeddance
+Weak spots: physics wasn't tested directly, and the same review caught a ladle drawn nearly as wide as its bowl. A second review warns that very fast, chaotic action can still glitch limbs and trajectories. There's no cheap draft tier, and a 30-second job sat about 85 minutes in a reseller's queue the day after launch. 
+seeddance
+techbullion
+
+So timing, dialogue and resolution should improve, but there's no evidence either way on a bus hitting an elastic net.
+
+Why the prompt fights the model
+Seven two-second blocks is too many. That's more cuts than the version before, and each block gets too little time to resolve an action.
+The "Physical continuity" paragraph backfires. Video models don't process "not" well, so "not a horizontal bridge" puts a horizontal bridge in the model's head. Describe only what should appear.
+The gap stays in frame. While the broken bridge is visible, the model keeps wanting to use it. Show it once, then keep it out of shot.
+You're asking it to simulate the collision. Films cheat this with a close-up: bumper presses into net, net stretches, bus is stopped.
+Restructured prompt
+A 15-second 3D animated children's superhero short starring Loop, the boy
+superhero in the attached reference image.
+
+[00:00–00:03] Side tracking shot. A plain yellow school bus rolls downhill
+along a straight city road, horn blaring. Far ahead, the road ends at a gap
+where a bridge section is missing.
+
+[00:03–00:07] Cut to a rooftop beside the road. Loop sits eating a chocolate
+bar, hears the horn and looks down. He jumps to his feet, pulls his golden
+goggles down over his eyes and says in a playful young boy's voice:
+"Time to weave some magic!"
+
+[00:07–00:10] Cut to a wide shot of the empty road ahead of the bus. Loop is
+in mid-air above it, both palms out. Turquoise and golden ribbons of light
+stream from his hands and knit into a tall glowing net standing upright
+across the road like a giant volleyball net, tied to a lamp post on each side.
+
+[00:10–00:15] Cut to a close side shot at road level. The front of the bus
+presses into the glowing net, the net stretches like elastic, and the bus
+slows to a stop with its wheels on the road. Loop lands in front of the bus,
+pushes his goggles up onto his forehead, grins and says: "Not today, gravity!"
+
+Style: Colourful, expressive 3D children's superhero animation, smooth
+movement, clear facial expressions, glowing magical energy effects.
+
+Audio: Playful superhero music, bus horn, city ambience, shimmering magic
+sounds, synchronized English dialogue.
+
+Consistency: Keep Loop's face, hairstyle, golden goggles, purple costume,
+turquoise accents, golden armour, chest emblem and body proportions identical
+to the reference image in every shot.
+
+Family-friendly, everyone safe. No subtitles or on-screen text. 16:9.
+What I'd do next
+Run this on H3-Lite at 480P first; Higgsfield charges $0.025 per second there, so a test costs about $0.38. 
+open.higgsfield.ai
+If the staging holds, render the final on Magi-2 for $1.20.
+If the last shot still breaks, generate it as its own 5-second clip and stitch the two together, so retries only cost you that shot.
+
+What exactly went wrong in the H3-Lite output: did the bus drive through the net, onto the gap, or did the net form flat?
+
+find best model to use this prompt with i have the images generted wtih  gemini so i need the flow to work
+
+Use MAGI-2 on Higgsfield, in References mode. For this prompt with your Gemini images, it's the best quality you can get without paying Google-level prices.
+
+Quality for the price: a November 26 check of the Artificial Analysis image-to-video table had MAGI-2 on top at 1163 Elo, with Seedance 2.5 at 1158 and Kling 4.0 at 1139. The per-minute costs listed there were $4.80, $34.12 and $12.60. Your 15 seconds costs $1.20.
+Fits your script: it handled timed cuts and word-for-word dialogue in the tests I cited earlier. Its maker's own listed weak spot is 2D animation in medium and wide shots, which Loop's 3D style avoids.
+Known risk: contact physics. One tester got clean driving shots, yet all three attempts at opening a car door warped the door's shape. Expect the bus-meets-net moment to need retries. 
+promptowy
+Making your Gemini images work
+Pick References, not Frames. Higgsfield gives MAGI-2 two modes: References, which accepts up to 10 images, and Frames, which starts from a start frame. In Frames the video would open on your grey studio background. 
+higgsfield
+Upload only one of these two images. They are the same pose and angle, so the second adds nothing.
+Generate three or four more views in Gemini from that image. The video shows Loop from the side, from behind and with goggles down, none of which your reference covers. I'd add:
+a face close-up with goggles on the forehead
+the same close-up with goggles over the eyes
+a full-body side view
+a full-body back view
+Crop out the Gemini sparkle in the bottom-right corner, or it can show up in the video.
+Name the images in the prompt. Higgsfield's prompt guide has you call each upload Image 1, Image 2 and so on. Add this at the top of the restructured prompt from my last message: 
+higgsfield
+References:
+Image 1: Loop, full body, front view. Use for face, costume and proportions.
+Image 2: Loop's face, goggles on forehead.
+Image 3: Loop's face, goggles over his eyes.
+Image 4: Loop, side view.
+Image 5: Loop, back view.
+Loop matches these images exactly in every shot.
+
+Your reference already has the goggles on his forehead, so the "pulls goggles down" beat is consistent with it.
+
+Run it in this order
+Test the hard shot alone first. Higgsfield suggests trying ideas at 4 to 6 seconds, because every MAGI-2 take is 1080p and billed at 2.5 credits per second. Run only the bus-meets-net shot at 5 seconds, about $0.40. 
+higgsfield
+Split the film into two clips. Higgsfield's release note says results are most consistent with one or two actions and a single camera move per clip. Make 0–7s (bus and rooftop) and 7–15s (net, stop and landing), with the same references and the same wording for Loop in both. 
+higgsfield
+Stitch the two clips in any editor.
+
+If MAGI-2 drifts on his face or costume, Seedance 2.5 is the stronger but much pricier fallback. H3-Lite with the same reference set is the budget option at $0.60.
+
+I've read "flow" as your Gemini-image-to-video workflow. If you meant Google's Flow app, tell me and I'll adjust.
+
+magi 2 is contact sales not working
+
+That gate is most likely on the API side: you were on open.higgsfield.ai, which is Higgsfield's developer platform, and Sand.ai's own API can't be funded self-serve yet either. I can't see your screen, so this is my best reading. There are three ways around it.
+
+Higgsfield web app (try this first). Go to higgsfield.ai, not open.higgsfield.ai. The path given in Higgsfield's release note is Video → MAGI-2 → Generate. Billing in the web app is 2.5 credits per second, so it runs on a credit plan and not the API balance you may have loaded. Choose References mode and upload your Loop images there. 
+higgsfield
+higgsfield
+WaveSpeedAI, if you want to stay on an API. A five-platform pricing comparison puts its MAGI-2 rate at $0.08 per second. WaveSpeed's own listing says keys are self-serve with no waitlist or contact-sales gate. 
+beatapi
+github
+BeatAPI as a backup. It bills pay-as-you-go at $0.088 per second and accepts reference images. That claim comes from BeatAPI's own blog, so treat it as unverified until you've signed up. 
+beatapi
+
+Skip Sand.ai direct: that same comparison says a direct Sand.ai account cannot be funded self-serve. 
+beatapi
+
+MAGI-2 launched four days ago, so access is still patchy. If none of these lets you in today, run the restructured prompt and the reference set on full MiniMax H3 at 768P ($0.08 per second, the same price) or on the H3-Lite playground you already have working. The prompt fixes and extra reference views carry over unchanged.
+
+Where exactly did "contact sales" appear: on the Higgsfield playground page, at checkout, or on Sand.ai's site?
+
+
+
+
+Loading older messages…
+So I think maybe we should give it like every second what to do, so instead of the way we gave it as a short, can we try this instead? Let's give the same one and let's tell it like what to do every second, or maybe every two second, whatever feels relevant if whenever we are switching, let's tell it at a second level, and now we have a continuous flow, maybe we can set it at a two second or three second level
+Yes. Before abandoning 15-second generation, we should test whether explicit temporal sequencing and physical continuity constraints improve the output.
+
+Our previous prompt described four shots, but it didn't sufficiently define where objects must be at each transition. This time, we'll specify the bus position, Loop's actions, camera perspective and cause-and-effect relationships every 1–2 seconds.
+
+Experiment 2 — Time-controlled generation
+Generate a single 15-second cinematic 3D animated superhero video starring Loop, using the attached character reference.
+
+Follow the timeline precisely. Every action must occur in chronological order. Maintain physical and spatial continuity throughout the video.
+
+ENVIRONMENT
+
+A colourful modern city on a sunny morning. A steep downhill road leads towards a bridge with a missing middle section. A yellow school bus is travelling downhill towards the broken bridge. Loop is sitting on a nearby rooftop overlooking the road.
+
+EXACT TIMELINE
+
+0–2 seconds:
+Side tracking shot of the yellow school bus rolling uncontrollably downhill. Its wheels remain firmly on the road. The horn is blaring. The broken bridge is visible far ahead.
+
+2–3 seconds:
+Camera switches to a wide view showing the bus approaching the broken bridge. The bus is still on the intact road, approximately 40 metres before the missing section.
+
+3–4 seconds:
+Cut to Loop sitting casually on the rooftop, holding a partially eaten chocolate bar. He takes a bite.
+
+4–5 seconds:
+Loop hears the bus horn, turns his head towards the road and notices the danger. His eyes widen in surprise.
+
+5–7 seconds:
+Loop puts the chocolate bar aside, stands up and pulls his golden goggles over his eyes.
+
+He exclaims playfully: "Uh-oh! Time to weave some magic!"
+
+7–8 seconds:
+Loop jumps from the rooftop towards the intact section of road ahead of the approaching bus.
+
+8–9 seconds:
+While airborne, Loop extends both open palms. Glowing turquoise and golden energy ribbons emerge from his hands.
+
+The bus continues approaching on the road.
+
+9–11 seconds:
+The energy ribbons weave together into a large VERTICAL rescue net stretched across the road, anchored to two strong pillars BEFORE the broken bridge.
+
+The net is fully formed before the bus reaches it.
+
+11–12 seconds:
+The front of the bus makes contact with the glowing vertical net. The net stretches forward like an elastic safety barrier, gradually slowing the bus.
+
+12–13 seconds:
+The bus comes to a complete and gentle stop on the intact road, safely before the broken bridge. All four wheels remain on the road.
+
+13–14 seconds:
+Loop lands beside the stationary bus in a confident superhero pose and pushes his golden goggles back onto his forehead.
+
+14–15 seconds:
+Low-angle hero close-up. Loop smiles mischievously and says: "Not today, gravity!"
+
+STRICT CONTINUITY RULES
+
+The bus must continuously move downhill in the same direction until stopped by the net.
+
+The bus must never cross the broken section of the bridge.
+
+The bus must never fly, fall from the sky, teleport or leave the road.
+
+Loop must visibly eat chocolate before noticing the bus.
+
+The rescue net is a vertical elastic barrier, NOT a horizontal bridge.
+
+The rescue net must be fully formed before the bus touches it.
+
+The broken bridge remains broken throughout the entire video.
+
+Each action must logically lead to the next action.
+
+Do not repeat, reorder or skip events.
+
+CHARACTER CONSISTENCY
+
+Preserve Loop's exact face, messy dark brown hair, amber eyes, golden goggles, midnight-purple suit, turquoise accents, golden armour, knot emblem and youthful body proportions from the reference image.
+
+VISUAL STYLE
+
+Premium theatrical 3D animation, vibrant colours, fluid character movement, expressive facial animation, cinematic camera transitions and spectacular glowing energy effects.
+
+AUDIO
+
+Upbeat superhero orchestral music, city ambience, bus horn, shimmering energy sounds and elastic net stretching sounds. Youthful, playful male character voice with accurate lip-sync.
+
+Family-friendly adventure. Everyone remains safe. No subtitles or on-screen text.
+
+Duration: exactly 15 seconds.
+Aspect ratio: 16:9.
+
+What we are changing
+Previous prompt
+
+New prompt
+
+4 broad shots
+
+12 precisely timed events
+
+Bus approaching bridge
+
+Explicit bus position and progression
+
+Net across the gap
+
+Vertical net before the gap
+
+Implicit physics
+
+Explicit physical constraints
+
+General continuity
+
+Strict chronological sequence
+
+Chocolate mentioned
+
+Separate dedicated action
+
+This is worth another 60-credit experiment.
+
+My only concern is that too many instructions might overwhelm the model, particularly with 12 timed events in 15 seconds. Exact timestamps are guidance to a generative model, not deterministic execution commands.
+
+But that's precisely what we want to test. If this produces significantly better results, we can standardize a timestamp-based prompt format for future Loop episodes. If it still fails, we know that prompt engineering alone is insufficient and storyboard-driven generation is necessary.
+
+
+
+
+
+⋮⋮⋮⋮
+
