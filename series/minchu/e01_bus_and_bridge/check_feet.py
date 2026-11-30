@@ -35,6 +35,7 @@ for who, o in (("dog", pup), ("Kitti", g["kitti"]), ("Chukki", g["chukki"]), ("M
     prev, worst, when = None, 0.0, 0.0
     for f in range(1, g["NF"] + 1):
         t = (f - 1) / FPS; pose(t); a = o.rotation_euler.z
-        if prev is not None and abs(a - prev) > worst: worst, when = abs(a - prev), t
+        d = abs((a - prev + _m.pi) % (2 * _m.pi) - _m.pi) if prev is not None else 0.0   # a heading that wraps round (73 to -283 degrees) is a 3-degree turn
+        if d > worst: worst, when = d, t
         prev = a
     print("WORST turn in one frame, %s: %.1f degrees at %.2f s%s" % (who, _m.degrees(worst), when, "   <-- SNAP" if _m.degrees(worst) > 20 else ""))

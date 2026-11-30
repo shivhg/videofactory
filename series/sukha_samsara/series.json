@@ -1,0 +1,18 @@
+{
+ "_note": "Settings true of every episode of this series; tools/factory.py reads them (a series without this file is made the Minchu way: a wide film and a tall Short, for children). shapes: the films to make, the first is the main one. captions: Kannada captions burned into the picture. script_checklist: the heading in series/CORRECTIONS.md the cold script reader is given. template: the starter script that `factory.py new` copies. viewer: whom the cold picture review asks about. The settings every series shares (read_by_ear, max_pause, dots_pause, first_gap) are the defaults in tools/factory.py settings_of(); this file keeps only what makes the comedy differ.",
+ "title_kn": "ಸುಖ ಸಂಸಾರ ಅಪಾರ್ಟ್‌ಮೆಂಟ್ಸ್",
+ "title_en": "Sukha Samsara Apartments (Happy Family Apartments)",
+ "audience": "a Kannada comedy Reel of 40 to 60 seconds for adults in Karnataka, in everyday spoken Bengaluru Kannada mixed with common English words",
+ "viewer": "an adult in Karnataka scrolling Reels on a phone, often with the sound off",
+ "shapes": [
+  "tall"
+ ],
+ "captions": true,
+ "script_checklist": "The comedy script checklist",
+ "template": "templates/comedy_reel/script.json",
+ "max_line_seconds": 3.2,
+ "seconds": [
+  40,
+  60
+ ]
+}

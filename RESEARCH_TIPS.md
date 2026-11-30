@@ -173,6 +173,90 @@ Open skills found (not installed): `mromidev/claude-animated-shorts`,
 operates Google's Flow website and also offers local narration; its own README warns automated
 use may break Google's terms.
 
+## Open-source AI that could speed up the code-made films (researched 30 Nov 2026)
+
+The owner asked whether open-source AI could make the factory faster and smoother. The slow part is
+not rendering (about seven minutes a film at 480p). It is typing every gesture, pose and camera by
+hand and then finding the faults in review. This Mac is an M4 Pro with 24 GB of memory.
+
+- **Body motion from a sentence: NVIDIA Kimodo** (March 2026). The code is Apache-2.0. The SOMA
+  models are under the NVIDIA Open Model License, which allows commercial use; the SMPL-X model
+  is for research only. It was trained on 700 hours of motion capture licensed for commercial use.
+  It accepts constraints: a path on the ground, full-body keyframes, and hand or foot targets at
+  chosen frames. Those constraints are what pointing past someone or resting hands on hips needs.
+  Its text encoder is Meta's gated Llama 3 8B Instruct, 16 GB in memory; the README says the
+  whole thing needs about 17 GB of GPU memory. Moving the encoder to the CPU saves GPU memory on a
+  PC, but a Mac shares one pool between CPU and GPU, so it saves nothing here. The community guide
+  for Apple Silicon was tested only on an M5 Pro with 48 GB and recommends 32 GB or more. There
+  it took about 22 s for a 3 s take and 35 to 60 s for a 6 s take, and its clean-up step does not
+  run on a Mac. **Verdict (30 Nov 2026): not on this 24 GB Mac.** Look again on a Mac with 32 GB
+  or more, or a free GPU. Our figures have no elbows or knees, so the bent elbows and knees that
+  motion capture gives would not show anyway. A retarget of our own would turn shoulder-to-wrist
+  and hip-to-ankle directions into our arm and leg angles.
+- **Tencent HY-Motion 1.0** (December 2025, 1B and a 0.46B Lite) does the same job with the same
+  problem: its text encoder is also an 8B model (Qwen3-8B), and its own table lists 24 to 26 GB of
+  GPU memory. Sources disagree on its licence terms.
+- **Instead, for now:** a small set of reusable gestures written into the kit (point at a target,
+  wave, hands that stop at the body, worried hands to the face, breathing and weight shifts),
+  checked by `tools/blender/check_scene.py`. It costs no download and runs instantly.
+- **Lip sync: Rhubarb Lip Sync** (MIT, a small command-line program) makes mouth shapes from the
+  recorded voice. Its "phonetic" recognizer is meant for languages other than English and is less
+  precise than its English mode. It would replace mouths that open and close at a fixed rate.
+- **Open AI video models that claim consistency across shots:** LTX-2.5 (Lightricks, 22B, open
+  weights), Helios (Apache 2.0) and Wan 2.7. They are too big for this Mac, and nothing shows that
+  they keep physics across shots, which is why the owner stopped using AI video (attempt 9 in
+  `LEARNINGS.md`).
+- **Agent frameworks:** ViMax (HKUDS, MIT, June 2026) has agents for script, storyboard,
+  characters and video, with a vision-model check, but it depends on paid image and video
+  services. Research projects (AniMaker, FilmAgent, Cutscene Agent) each do part of what this
+  factory does.
+- **BlenderMCP** (`ahujasid/blender-mcp`, now published as `mcp-for-blender`) lets Claude drive
+  and see a live Blender. A third party made it, not Blender.
+
+## AI-drawn pictures, moved by our code (researched 30 Nov 2026)
+
+The owner asked for the richer look that AI pictures have ("more static photo like ai can do").
+Today no AI draws anything in the factory: Blender draws every picture from code. The idea: an open
+image model draws each character once in a set of poses and paints each place; our code cuts the
+characters out and moves them in Blender over the painted places, with the same one-clock physics;
+Rhubarb gives the mouths. Every shot reuses the same drawings, so a character cannot change its
+look between shots. Attempts 2 to 8 also began with AI stills, but there an AI video model made
+the movement too, and that is what broke the physics.
+
+- **FLUX.2 [klein] 4B** (Black Forest Labs, `black-forest-labs/FLUX.2-klein-4B`): Apache 2.0,
+  not gated, runs with diffusers. The download is about 16 GB (transformer 7.75 GB, text encoder
+  8.05 GB, VAE 0.17 GB). Its makers' guidance is about 13 GB of GPU memory (on NVIDIA). It
+  edits from several reference pictures, which keeps a character the same from picture to
+  picture. The 9B klein models are under a non-commercial licence. First choice, to be tested
+  on this 24 GB Mac.
+- **Z-Image-Turbo** (Tongyi-MAI, Apache 2.0, 6B, 16 GB guidance) and **ERNIE-Image Turbo**
+  (Baidu, Apache 2.0, reported at 80 s a picture on an M3 Ultra) are the next choices.
+- **Qwen-Image-2512** (Apache 2.0, 20B) and **Qwen-Image-Layered** (Apache 2.0, CVPR 2026, splits
+  one picture into transparent layers, which is what cut-out animation needs) are too big for 24 GB.
+  **FLUX.2 [dev]** is non-commercial.
+- **Picture to 3D model** (TRELLIS.2, Hunyuan3D 2.1, AniGen for rigged models) runs on a Mac only
+  through community ports, which the factory does not use.
+
+## A pasted list of Blender tools, checked (30 Nov 2026)
+
+The owner pasted a list of Blender libraries and tools from another chat app and asked whether
+any of it is useful. Two ideas are, and nothing needs installing for the first:
+
+- **Our own film commands on top of Blender.** The kit already is this. The next step is named
+  camera framings: `K.frame("two_shot", who, ...)` instead of camera numbers in each episode, with
+  the rule that the backdrop behind every head is sky, wall or grass built in (the scene check
+  found the trees and lamp posts behind heads by hand in draft 3, rows 45 and 65).
+- **Google's MediaPipe** (official, small, runs on the CPU) could turn a phone video of a person
+  acting into arm movement for a new gesture. It needs the owner's go-ahead, and is worth it only
+  if the named gestures still look stiff.
+- Already covered: Rhubarb (its macOS build needs Rosetta, so the mouths follow the recordings
+  with our own code instead) and FFmpeg.
+- Not for us: Rigify and Mixamo need characters with skeletons (Mixamo also needs an Adobe
+  sign-in); Blender MCP lets a chat app drive a live Blender window, but we already run Blender from
+  scripts, and it is community-made; Poly Haven's realistic textures clash with the blocky look;
+  OpenTimelineIO and BlenderProc are for editing apps and for training pictures. The five "AI film
+  studio" projects in the list have between 0 and 6 stars.
+
 ## Worth testing next
 
 **Seedance 2.5 on this key.** The price check on 28 Nov 2026 answered for
@@ -202,3 +286,14 @@ object size the same across cuts.
 - Seedance 2.5 guide (fal): https://fal.ai/learn/devs/how-to-use-seedance-2-5
 - QA method for 30-second drafts: https://viblo.asia/p/something-feels-off-a-practical-qa-method-for-30-second-ai-video-drafts-oW4oenkoLml
 - Sound workflow: https://www.screenweaver.ai/blog/sound-for-ai-films-workflow
+- Kimodo (NVIDIA): https://github.com/nv-tlabs/kimodo
+- Kimodo constraints: https://research.nvidia.com/labs/sil/projects/kimodo/docs/key_concepts/constraints.html
+- Kimodo on Apple Silicon (community guide, memory figures): https://github.com/anasabdullahysfzai/kimodo-mac
+- HY-Motion 1.0 (Tencent): https://arxiv.org/abs/2512.23464
+- Rhubarb Lip Sync: https://github.com/DanielSWolf/rhubarb-lip-sync
+- LTX-2.5 open weights: https://ltx.io/model/open-source
+- ViMax (HKUDS): https://github.com/HKUDS/ViMax
+- BlenderMCP: https://github.com/ahujasid/blender-mcp
+- FLUX.2 [klein] 4B: https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
+- Open image models ranked (2026): https://pinggy.io/blog/best_free_open_source_ai_image_generators_to_self_host/
+- Qwen-Image-Layered: https://github.com/QwenLM/Qwen-Image-Layered

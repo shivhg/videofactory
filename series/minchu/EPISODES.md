@@ -4,7 +4,7 @@ Read this before writing a new episode. It says what has happened and what must 
 
 | # | Folder | Title | State | What the world gained |
 |---|---|---|---|---|
-| 1 | `e01_bus_and_bridge` | ಬ್ರೇಕ್ ಫೇಲ್! ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ! (Brakes failed! No bridge!) | Draft 2 at 480p, 30 Nov 2026. Draft 1 (29 Nov): picture, voices, bus sound and concept approved, script not. Draft 2 has the script in the owner's shape; after it was reported the owner said "Awesome, this is great. So basically this is very good." Cold review of draft 2 (30 Nov): not fit to show yet, 15 faults logged as rows 38 to 53 of `series/CORRECTIONS.md`. Next: fix them, starting with the review's top three (the catch camera, rows 42 and 43; the children's scenes, rows 39, 40, 41 and 45; the bus seen while the friends speak of it, row 44), rebuild until `assessment/check_scene.txt` says 0 for pass-through, touching, heads and still, and send a new cold review; then the sharp render with `factory.py all series/minchu/e01_bus_and_bridge --scale 100 --samples 32`, then the owner listens and says yes to each upload. Not posted. | The river and the old stone bridge; the school bus and its driver; the bridge of light; the net of light |
+| 1 | `e01_bus_and_bridge` | ಬ್ರೇಕ್ ಫೇಲ್! ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ! (Brakes failed! No bridge!) | Final, 30 Nov 2026: draft 3 rendered sharp (1280 by 720, and the Short at 720 by 1280; `publish.md` names the files). The owner watched draft 3 and said "its looks acceptable so its good" and "dont make more iterations ... we can improve over course not all at 1 video so we finalise". Draft 3 rebuilt the scene on the kit's framework (kinds, characters, named gestures, the hand guard) and fixed the review of draft 2; the scene check then found 0 faults in the film and the Short. What is still open goes into the next episodes, not this one (rows 38 to 67 of `series/CORRECTIONS.md`). Next: the owner listens, picks the music version (`sound.json` or `sound_b.json`), and posts, or says yes to each upload. Not posted. | The river and the old stone bridge; the school bus and its driver; the bridge of light; the net of light |
 
 ## What is true after each episode
 
@@ -29,3 +29,5 @@ with its driver and four children, the river-and-bridge set, the sky and sun, ca
 light for beams, ribbons and nets. For movement it has `walk` (a planted foot stays on its spot),
 `trot` (the puppy's legs), `path` (a curve to run along, facing the way it goes) and `travel`
 (set off, cruise, slow down).
+
+Since draft 3 the kit is a framework (see "The framework" in `FACTORY.md`): kinds of body (child, adult, dog), the characters with what only they can do (only Minchu flies), 17 named gestures, the hand guard that stops every hand at every body, idle sway, the dog's pose, mouths that follow the recorded voices (`Voices`) and ripples on water (`water_ripples`). `factory.py kit` tests every gesture on every character.

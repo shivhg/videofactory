@@ -1,0 +1,149 @@
+{
+ "fps": 24,
+ "seconds": 47.125,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 3.6667
+  },
+  {
+   "id": "one_better",
+   "start": 3.6667,
+   "end": 14.5417
+  },
+  {
+   "id": "look",
+   "start": 14.5417,
+   "end": 18.4167
+  },
+  {
+   "id": "same_saree",
+   "start": 18.4167,
+   "end": 21.3333
+  },
+  {
+   "id": "shops",
+   "start": 21.3333,
+   "end": 31.125
+  },
+  {
+   "id": "shanta",
+   "start": 31.125,
+   "end": 37.0833
+  },
+  {
+   "id": "shh",
+   "start": 37.0833,
+   "end": 39.0
+  },
+  {
+   "id": "new_stock",
+   "start": 39.0,
+   "end": 43.875
+  },
+  {
+   "id": "one_piece",
+   "start": 43.875,
+   "end": 47.125
+  }
+ ],
+ "lines": {
+  "L1": {
+   "who": "padma",
+   "start": 0.2,
+   "end": 3.374,
+   "beat": "hook"
+  },
+  "L2": {
+   "who": "saroja",
+   "start": 4.117,
+   "end": 7.526,
+   "beat": "one_better"
+  },
+  "L3": {
+   "who": "vimala",
+   "start": 7.976,
+   "end": 10.196,
+   "beat": "one_better"
+  },
+  "L4": {
+   "who": "padma_saroja",
+   "start": 10.496,
+   "end": 11.555,
+   "beat": "one_better"
+  },
+  "L5": {
+   "who": "vimala",
+   "start": 12.255,
+   "end": 14.225,
+   "beat": "one_better"
+  },
+  "L6": {
+   "who": "saroja",
+   "start": 14.942,
+   "end": 18.109,
+   "beat": "look"
+  },
+  "L7": {
+   "who": "padma",
+   "start": 18.617,
+   "end": 20.634,
+   "beat": "same_saree"
+  },
+  "L8": {
+   "who": "saroja",
+   "start": 21.533,
+   "end": 24.208,
+   "beat": "shops"
+  },
+  "L9": {
+   "who": "padma",
+   "start": 24.508,
+   "end": 27.464,
+   "beat": "shops"
+  },
+  "L10": {
+   "who": "vimala",
+   "start": 27.914,
+   "end": 30.817,
+   "beat": "shops"
+  },
+  "L11": {
+   "who": "shanta",
+   "start": 32.025,
+   "end": 33.712,
+   "beat": "shanta"
+  },
+  "L12": {
+   "who": "shanta",
+   "start": 34.362,
+   "end": 36.801,
+   "beat": "shanta"
+  },
+  "L13": {
+   "who": "padma_saroja",
+   "start": 37.483,
+   "end": 38.696,
+   "beat": "shh"
+  },
+  "L14": {
+   "who": "shanta",
+   "start": 39.55,
+   "end": 41.979,
+   "beat": "new_stock"
+  },
+  "L15": {
+   "who": "aunties",
+   "start": 42.279,
+   "end": 43.59,
+   "beat": "new_stock"
+  },
+  "L16": {
+   "who": "shanta",
+   "start": 44.775,
+   "end": 45.811,
+   "beat": "one_piece"
+  }
+ }
+}

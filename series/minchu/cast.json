@@ -1,5 +1,5 @@
 {
-  "_note": "One voice per character. engine 'indicf5' copies the voice in ref (with its transcript ref_text); engine 'edge' is a Microsoft voice with pitch and rate. A list means several voices layered together. 'everyone' is the chorus for the closing chant: the friends' own fixed voices together. '_about' describes each character in one line; `factory.py review --script` gives it to the cold script reader.",
+  "_note": "One voice per character. engine 'indicf5' copies the voice in ref (with its transcript ref_text); engine 'edge' is a Microsoft voice with pitch and rate. A list means several voices layered together. 'everyone' is the chorus for the closing chant: the friends' own fixed voices together. '_about' describes each character in one line; `factory.py review --script` gives it to the cold script reader. '_groups' names who says a line spoken together; the kit reads it, so every one of those mouths moves (30 Nov 2026, learned on the comedy).",
   "_about": {
     "narrator": "a warm woman's voice; she only opens, joins and closes the story",
     "minchu": "the hero, a cheerful boy of eleven who flies and weaves things out of light; he needs his friends' light to do it",
@@ -9,6 +9,14 @@
     "kids": "the small children in the school bus, speaking together",
     "everyone": "the friends and the children together, for the closing chant",
     "biscuit": "Kitti's puppy; he does not speak, he barks"
+  },
+  "_groups": {
+    "everyone": [
+      "minchu",
+      "chukki",
+      "kitti",
+      "kids"
+    ]
   },
   "narrator": {
     "engine": "indicf5",

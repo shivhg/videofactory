@@ -1,0 +1,71 @@
+{
+  "_note": "One voice per character. engine 'indicf5' copies the voice in ref (with its transcript ref_text); engine 'edge' is a Microsoft voice with pitch and rate. A list means several voices layered together, for people speaking at once; '_groups' names who says those lines, so both mouths move. '_about' describes each character in one line; `factory.py review --script` gives it to the cold script reader. 30 Nov 2026: the owner heard Padma on the Microsoft voice (Sapna) and said it is not natural, and she speaks the most (row 85), so every aunty is now the IndicF5 Kannada woman the owner approved as Minchu's narrator: Padma as she is, Saroja raised (young), Shanta lowered (older). Vimala has no lines in episode 1; her voice (a different woman, the Punjabi reference that comes with IndicF5) is not heard yet. A ten-second recording of a real person, with their agreement, would give an aunty her own voice.",
+  "_about": {
+    "padma": "an aunty of about fifty at the apartment kitty party, who shows off everything she buys",
+    "saroja": "an aunty of about fifty who always has something better than Padma",
+    "vimala": "a cheerful aunty who says she is on a diet and is always eating",
+    "shanta": "a quiet, calm aunty from Hubballi who sells sarees and everything else on WhatsApp; she speaks North Karnataka Kannada",
+    "padma_saroja": "Padma and Saroja speaking together",
+    "aunties": "Padma, Saroja and Vimala speaking together"
+  },
+  "_groups": {
+    "padma_saroja": [
+      "padma",
+      "saroja"
+    ],
+    "aunties": [
+      "padma",
+      "saroja",
+      "vimala"
+    ]
+  },
+  "padma": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "saroja": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "vimala": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.wav",
+    "ref_text": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.txt"
+  },
+  "shanta": {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "padma_saroja": [
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    },
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    }
+  ],
+  "aunties": [
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    },
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+      "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+    },
+    {
+      "engine": "indicf5",
+      "ref": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.wav",
+      "ref_text": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.txt"
+    }
+  ]
+}

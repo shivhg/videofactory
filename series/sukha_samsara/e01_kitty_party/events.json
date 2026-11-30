@@ -1,0 +1,42 @@
+{
+ "seconds": 54.9583,
+ "cuts": [
+  4.9167,
+  9.4583,
+  11.0417,
+  12.875,
+  16.25,
+  19.1667,
+  21.2083,
+  24.9167,
+  26.3333,
+  28.0,
+  30.5,
+  35.2083,
+  38.9167,
+  42.1667,
+  45.125,
+  49.4583,
+  51.3333
+ ],
+ "shots": [
+  "padma_shows",
+  "shanta_how",
+  "padma_six",
+  "shanta_yavva",
+  "saroja_in",
+  "saroja_special",
+  "shanta_looks",
+  "padma_waves",
+  "borders",
+  "same_saree",
+  "shanta_sips",
+  "both_turn",
+  "shanta_900",
+  "saroja_cheated",
+  "shanta_topi",
+  "new_stock",
+  "rush",
+  "end"
+ ]
+}

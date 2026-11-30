@@ -24,11 +24,38 @@ in a chat. When you change how it works, change `FACTORY.md` and this file in th
 
 - Films are made in code (Blender scripts), not with AI video models. See attempt 9 in
   `LEARNINGS.md`. Everything is free and local except where noted.
+- Low resource, low cost (owner, 30 Nov 2026): only tools that are free and light on this Mac. A
+  model or tool that needs a big download, a large graphics card or a paid service is not used,
+  however good (FLUX.2 [klein] is held for this reason). Ask before adding anything new.
+- Build the framework, not the film (owner, 30 Nov 2026): whatever is true of more than one video
+  lives in the kit, at the lowest layer where it is true: kinds (child, adult, dog), then
+  characters, then named gestures. Characters take props, with their own as defaults (an aunty's
+  clothes); an episode only says who does what when, where they stand, what the cameras see, and
+  in its `script.json` "dress", what anyone wears differently. Never fix the same thing twice: fix it in the kit, so every character and
+  every later episode gets it, and run `factory.py kit`. See "The framework" in `FACTORY.md`. The
+  same holds across series (owner, 30 Nov 2026): what one series learns goes to every series, in
+  the factory's defaults (`settings_of()`), "The checklist for every script" in
+  `series/CORRECTIONS.md`, the voice tool and the kit. A `series.json` keeps only what makes its
+  series differ. The owner, again (30 Nov 2026): "its a video factory churns vides and improves
+  churning". Each video must need less hand work than the last: a scene's frame, gaze, walking and
+  measurements live in the kit and the shared tools, so an episode's `scene.py` is only its story.
 - Kannada only for now. Telugu, Tamil and Hindi come later, once a format has proved itself.
 - Everyday spoken Kannada mixed with the English words children use. The characters tell the story
   by talking to each other; one narrator (the IndicF5 Kannada woman) only opens, joins and closes.
   One fixed voice per character, in `series/minchu/cast.json`.
-- Two lines of videos: Minchu rescues for children, and short explainers for adults (not started).
+- Two lines of videos: Minchu rescues for children, and comedy shorts for adults (owner, 30 Nov
+  2026): 40 to 60 seconds, for Instagram Reels and YouTube Shorts (TikTok is blocked in India),
+  about groups such as an aunties' kitty party, the gym or a group of girls. The comedy is made
+  only in the Reels shape, tall 9:16 (1080 by 1920 final), with no wide film. Script first:
+  no video until the owner approves the script. The series is `series/sukha_samsara/` (Sukha
+  Samsara Apartments); its `series.json` makes the factory tall-only with captions (see "A series
+  of its own" in `FACTORY.md`). The owner judges a comedy script by ear: one joke, every step said
+  aloud (30 Nov 2026: "whats the comedy here whats the catch ... nothign is clear"). The adult
+  explainers in `series/CONCEPTS.md` are on hold.
+- Minchu episode 1 is final at draft 3 (owner, 30 Nov 2026: "its looks acceptable so its good";
+  "dont make more iterations ... we can improve over course not all at 1 video"). Improvements go
+  into later episodes through the kit and `series/CORRECTIONS.md`, not into a finished episode.
+  Its `FINAL.md` makes `factory.py` refuse to remake it.
 - Concepts may borrow the format of successful Hindi and English channels. Stories, scripts,
   characters and pictures must be our own.
 - Episode 1 shows the shape the owner wants: the one in danger speaks first; Kitti tells Chukki to
@@ -51,7 +78,10 @@ thin script, so the script gets a cold read before any voice is recorded.
 
 - Never call a film done from a few sampled frames. Run `factory.py check`, read the motion report
   and the measurements in `assessment/` (`check_scene.txt` measures parts passing through each
-  other, hands on other people, lamp posts behind heads, still figures and changes across cuts), look at every shot strip and every cut strip, read the
+  other, hands on other people, lamp posts behind heads, still figures, sliding feet, faces of
+  whoever speaks (turned away or in profile) and faces in shade, things held in front of someone else,
+  gestures out of the picture, hands with nobody they belong to, one-frame jerks, held things hidden behind
+  someone else's hand, and changes across cuts), look at every shot strip and every cut strip, read the
   sound report, and get a second opinion from a fresh review agent that has not seen your plan
   (`factory.py review` prints its brief). Say plainly which checks passed and which did not.
 - A doubt about a still picture is a stop sign. Fix the still before animating it.
@@ -93,12 +123,15 @@ thin script, so the script gets a cold read before any voice is recorded.
 | `series/CONCEPTS.md` | Borrowed formats and idea lists for every series |
 | `series/minchu/` | The Minchu series: `WORLD.md`, `cast.json`, `EPISODES.md` (ledger), `BACKLOG.md`, one folder per episode |
 | `series/minchu/e01_bus_and_bridge/` | Episode 1, the model for later episodes: `script.json`, `scene.py`, `check_feet.py`, `sound.json` |
-| `tools/factory.py` | One command per step: status, doctor, new, review, voices, look, film, mix, check, thumb, all |
-| `tools/blender/minchu_kit.py` | The kit: characters, the bus, the town and bridge set, sky, cameras, light, walking and trotting |
-| `tools/blender/check_scene.py` | Measures every frame of a scene: pass-through, touches, fast turns, jumps, lamp posts and trees behind heads, still figures, changes across cuts |
+| `series/sukha_samsara/` | The comedy Reels: `series.json` (tall only, captions, voice settings), `WORLD.md`, `cast.json`, `EPISODES.md`, `BACKLOG.md`, `e01_kitty_party/` |
+| `tools/factory.py` | One command per step: status, doctor, new, review, cast, voices, look, film, mix, check, thumb, all, kit |
+| `tools/blender/minchu_kit.py` | The framework: the Episode frame, kinds (child, adult, dog), characters (the Minchu friends and the comedy's four aunties), named gestures, gaze and cheating out, the hand guard and held things (each carried its own way), reaching for what she cannot get, lip sync and a speaking nod, walking and trotting, the bus, the town and bridge set, the clubhouse, sky, a room's stage light, cameras that frame a face with its gesture's hands |
+| `tools/blender/test_kit.py` | The kit's own test: every gesture on every character (`factory.py kit`, about 5 s) |
+| `tools/blender/cast_sheet.py` | Every character of a series, full length and face, for the owner to approve (`factory.py cast series/<name>`) |
+| `tools/blender/check_scene.py` | Measures every frame of a scene in about 20 s, before and after rendering: pass-through, touches, fast turns, jumps, lamp posts and trees behind heads, still figures, sliding feet, the speaker's face (turned away or in profile), faces in shade, held things seen against someone else, gestures out of the picture, loose hands, one-frame jerks, held things covered, changes across cuts |
 | `tools/voices.py`, `tools/mix_episode.py`, `tools/make_music.py`, `tools/assess_video.py` | Voices and timeline; sound mix; music; motion report and strips |
 | `tools/requirements/` | The exact Python packages of the two environments |
-| `templates/` | `code_episode/script.json` (starter script), `review_brief.md`, `script_review_brief.md` |
+| `templates/` | `code_episode/script.json` and `comedy_reel/script.json` (starter scripts), `review_brief.md`, `script_review_brief.md` |
 | `assets/` | Voice samples, recorded sounds (with `SOURCES.md`), reference pictures |
 | `LEARNINGS.md` | Rules (section 2), checking method (section 3) and the attempt log (section 5) |
 | `PLAYBOOK.md`, `episodes/`, `tools/hf.py`, `tools/film.py` | The older AI-video line, kept as history |

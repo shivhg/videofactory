@@ -53,13 +53,21 @@ def put(track, a, t):
 def level(a):
     return 20 * np.log10(np.sqrt((a ** 2).mean()) + 1e-9)
 
+def speech_level(a):
+    """A spoken line's loudness where the voice speaks (20 ms at a time, within 35 dB of its loudest), so that a pause
+    inside the line never makes it louder than the others (row 93)."""
+    n = SR // 50; p = (a[:len(a) // n * n].reshape(-1, n, *a.shape[1:]) ** 2).mean(axis=tuple(range(1, a.ndim + 1)))
+    talk = p[p > p.max() * 10 ** -3.5] if len(p) else np.ones(1)
+    return 10 * np.log10(talk.mean() + 1e-12)
+
 voice, music, bus, hits = (np.zeros((N, 2), np.float32) for _ in range(4))
 report = []
 # voices: narrator in the middle, characters a little to the side they stand on
 LINES = {k: v for k, v in TL["lines"].items() if v["end"] <= CUT}       # a line the Short would cut in half is left out
 if SHORT: LINES["SHORT"] = {"who": "narrator", "start": SHORT["outro_start"], "end": SHORT["outro_end"]}
 for lid, ln in LINES.items():
-    a = load(os.path.join("voice", lid + ".wav")); a *= 10 ** ((-20.0 - level(a)) / 20)      # every line at the same loudness
+    a = load(os.path.join("voice", lid + ".wav")); a *= 10 ** ((-20.0 - speech_level(a)) / 20)      # every line at the same loudness
+    n_in, n_out = min(len(a), SR // 100), min(len(a), SR // 20); a[:n_in] *= np.linspace(0, 1, n_in)[:, None]; a[len(a) - n_out:] *= np.linspace(1, 0, n_out)[:, None]   # no dead stops (row 94)
     put(voice, fade(a, 0.005, 0.02), ln["start"])
 # music
 tracks = [m for m in PLAN.get("music", []) if when(m["at"]) < CUT]

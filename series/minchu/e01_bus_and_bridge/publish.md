@@ -1,10 +1,10 @@
-# Episode 1: what to type when posting (draft, 29 Nov 2026)
+# Episode 1: what to type when posting (final films made 30 Nov 2026)
 
 Nothing here is posted. The owner posts, or says yes to each upload.
 
 ## The full video (wide)
 
-- **File:** the sharp render of `build/e01_bus_and_bridge_wide_*_sound.mp4` (the 480p draft is for checking only)
+- **File:** `build/e01_bus_and_bridge_wide_100_sound.mp4` (1280 by 720, 71.5 s), or `..._wide_100_sound_b.mp4` with the other music takes
 - **Title:** ಬ್ರೇಕ್ ಫೇಲ್! ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ! | ಮಿಂಚು ಬಂದ! | Minchu Kannada Cartoon | Episode 1
 - **Description:**
   ಹೊನ್ನೂರಿನ ಸ್ಕೂಲ್ ಬಸ್ ಬ್ರೇಕ್ ಫೇಲ್ ಆಗಿದೆ, ಮುಂದೆ ಬ್ರಿಡ್ಜ್ ಮುರಿದು ಹೋಗಿದೆ! ಡ್ರೈವರ್ ಅಂಕಲ್ "ಹೆದರಬೇಡಿ ಮಕ್ಕಳೇ!" ಅಂತಾರೆ.
@@ -20,7 +20,7 @@ Nothing here is posted. The owner posts, or says yes to each upload.
 
 ## The Short (tall)
 
-- **File:** the sharp render of `build/e01_bus_and_bridge_tall_*_sound.mp4`
+- **File:** `build/e01_bus_and_bridge_tall_100_sound.mp4` (720 by 1280, 49.5 s)
 - **Title:** ಬ್ರೇಕ್ ಫೇಲ್! ಮುಂದೆ ಬ್ರಿಡ್ಜ್ ಇಲ್ಲ! 😱 #shorts #kannada #minchu
 - **Related video:** set it to the full video, so the Short links to it.
 

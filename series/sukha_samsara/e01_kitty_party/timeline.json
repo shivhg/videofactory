@@ -1,0 +1,158 @@
+{
+ "fps": 24,
+ "seconds": 54.9583,
+ "beats": [
+  {
+   "id": "show_off",
+   "start": 0.0,
+   "end": 12.875
+  },
+  {
+   "id": "one_better",
+   "start": 12.875,
+   "end": 23.5833
+  },
+  {
+   "id": "same_saree",
+   "start": 23.5833,
+   "end": 28.4167
+  },
+  {
+   "id": "supplier",
+   "start": 28.4167,
+   "end": 45.125
+  },
+  {
+   "id": "new_stock",
+   "start": 45.125,
+   "end": 51.3333
+  },
+  {
+   "id": "hundred_more",
+   "start": 51.3333,
+   "end": 54.9583
+  }
+ ],
+ "lines": {
+  "L1": {
+   "who": "padma",
+   "start": 0.2,
+   "end": 3.567,
+   "beat": "show_off"
+  },
+  "L2": {
+   "who": "padma",
+   "start": 3.917,
+   "end": 6.237,
+   "beat": "show_off"
+  },
+  "L3": {
+   "who": "shanta",
+   "start": 7.037,
+   "end": 9.265,
+   "beat": "show_off"
+  },
+  "L4": {
+   "who": "padma",
+   "start": 9.615,
+   "end": 10.771,
+   "beat": "show_off"
+  },
+  "L4a": {
+   "who": "shanta",
+   "start": 11.221,
+   "end": 12.561,
+   "beat": "show_off"
+  },
+  "L5": {
+   "who": "saroja",
+   "start": 13.361,
+   "end": 16.053,
+   "beat": "one_better"
+  },
+  "L6": {
+   "who": "saroja",
+   "start": 16.453,
+   "end": 17.467,
+   "beat": "one_better"
+  },
+  "L6a": {
+   "who": "saroja",
+   "start": 17.767,
+   "end": 21.013,
+   "beat": "one_better"
+  },
+  "L6b": {
+   "who": "padma",
+   "start": 21.363,
+   "end": 23.279,
+   "beat": "one_better"
+  },
+  "L7": {
+   "who": "padma",
+   "start": 24.083,
+   "end": 26.015,
+   "beat": "same_saree"
+  },
+  "L8": {
+   "who": "padma_saroja",
+   "start": 26.465,
+   "end": 27.837,
+   "beat": "same_saree"
+  },
+  "L9": {
+   "who": "shanta",
+   "start": 29.017,
+   "end": 31.435,
+   "beat": "supplier"
+  },
+  "L10": {
+   "who": "padma",
+   "start": 31.885,
+   "end": 34.691,
+   "beat": "supplier"
+  },
+  "L11": {
+   "who": "shanta",
+   "start": 35.341,
+   "end": 38.725,
+   "beat": "supplier"
+  },
+  "L12": {
+   "who": "saroja",
+   "start": 39.025,
+   "end": 41.829,
+   "beat": "supplier"
+  },
+  "L12a": {
+   "who": "shanta",
+   "start": 42.329,
+   "end": 44.843,
+   "beat": "supplier"
+  },
+  "L13": {
+   "who": "shanta",
+   "start": 45.725,
+   "end": 47.845,
+   "beat": "new_stock"
+  },
+  "L14": {
+   "who": "shanta",
+   "start": 48.445,
+   "end": 49.4,
+   "beat": "new_stock"
+  },
+  "L15": {
+   "who": "padma_saroja",
+   "start": 49.65,
+   "end": 51.035,
+   "beat": "new_stock"
+  },
+  "L16": {
+   "who": "shanta",
+   "start": 52.233,
+   "end": 53.67,
+   "beat": "hundred_more"
+  }
+ }
+}

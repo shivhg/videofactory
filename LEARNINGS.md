@@ -951,3 +951,262 @@ files kept out by `.gitignore`, after a scan of every file for keys, tokens and 
     private email addresses, and push only when the owner asks.
 25. Every fault a reviewer finds that no tool caught is a gap in the tools. Measure it, so that the
     next film is checked for it before anyone watches.
+
+### Attempt 11: draft 3 of episode 1, and the framework (30 Nov 2026) — `series/minchu/e01_bus_and_bridge/`
+
+**What the owner asked.** Draft 3 with new gestures, using only things that are "low resource low
+cost". Then, while it was being fixed shot by shot: "all the fixes you make are generic ... we must
+build framework around each character and higher level framework around adults kids dogs and more
+and reuse when generating so we get better and better".
+
+**Lip sync with no new tool.** Rhubarb's macOS build is for Intel only and this Mac has no Rosetta
+(installing it is the owner's choice). The mouths now follow the recordings with our own code
+(`K.Voices`): loudness opens the mouth, brightness makes it wide or round.
+
+**The framework.** `tools/blender/minchu_kit.py` now has three layers: kinds of body (child, adult,
+dog), the characters (each one of a kind, with a seed so two never move as one, and what only they
+can do: only Minchu flies), and 17 named gestures written once. A scene blends gestures by name
+(`K.arms`), and the hand guard (`K.clear_all`) stops every hand at every body, its own or anyone's.
+Episode 1's scene lost all its hand-set arm angles but one (row 67). `tools/blender/test_kit.py`
+(`factory.py kit`, 5 seconds) puts every gesture on every character and measures: 585 poses with
+no hand in its own body, 992 changes of gesture with the guard adding at most 21 degrees in a
+frame, the puppy trotting under a hand and a friend stepping into an outstretched arm with no turn
+over 5 degrees a frame, and how far each gesture reaches.
+
+**What building the guard taught.** Each of these made a jerk worse than the touch it prevented,
+and the kit test caught every one: choosing the smallest of several escape turns (flips of up to
+142 degrees); blending arm angles by "the nearest way round" (turns of 338 degrees); `idle()`
+adding to itself on every call; an easing push that went into the own body; a push straight at a
+person that flipped sides on a tiny sideways part; a skirt that pushed an arm sideways. A fixed
+order of escape ways, plain blending of gestures written on the right side, and pushes that never
+point into the own body fixed them (rows 58 to 64).
+
+**The scene, draft 3.** New shots for the driver (the gap as he sees it, his foot on the dead
+pedal, turning to the children), the bus heading for the gap while the friends talk (bus_coming,
+bus_nearer, oncoming), the catch filmed from in front of the net, ripples on the river, Minchu
+landing beside the bus and staying for the thanks. Before any review the scene check found a tree
+behind Minchu's head in the catch, the last bridge lamp and park trees behind heads, and Kitti's arm
+turning 43 degrees in a frame; all fixed. Then: pass-through 0, touching 0, fast turns 0, jumps 0,
+heads 0, still 0, cuts to look at 0, in the wide film and in the Short.
+
+26. Fix at the lowest layer where it is true: kinds, then characters, then gestures. An episode
+    only stages: who does what when, where they stand, what the cameras see.
+27. After any change to the kit, run `factory.py kit`. A new gesture, kind or character is tested
+    there before a scene uses it.
+28. A safety net must not cause a worse fault than the one it catches. Test it on every pair of
+    gestures and with people walking into reach, not only on still poses.
+29. Run the scene check after every change to a scene, not only at the end: it is 25 seconds and
+    it finds what a reviewer would.
+30. Only free, light tools (the owner's rule). Our own code in the kit comes before a new model.
+
+**The owner's verdict (30 Nov 2026).** After watching draft 3 at 480p the owner said "its looks
+acceptable so its good", then "dont make more iterations on michu we can improve over course not
+all at 1 video so we finalise", and stopped the cold review of draft 3 while it ran. The sharp render
+(1280 by 720, and the Short at 720 by 1280) was made from the same scene that passed the scene check;
+`factory.py check` was not run again on it. Rows 38, 49 and 53 stay open for the next episode.
+
+31. A finished episode is not iterated. When the owner calls an episode final, what is still wrong
+    becomes a row for the next episode, fixed in the kit or the checks, not in the finished film.
+
+### Attempt 12: the comedy Reels, episode 1's script and voices (30 Nov 2026) — `series/sukha_samsara/e01_kitty_party/`
+
+**What the owner asked.** A new series for adults: Kannada comedy of 40 to 60 seconds about groups
+such as an aunties' kitty party or the gym, in the Reels shape only, script first, reusing what the
+Minchu factory already has ("you can reuse all intellegence for michu series").
+
+**What was built.** The factory learned series of their own (`series.json`: tall only, captions,
+the comedy checklist and template, voice settings). The kit got the four aunties on one `aunty()`
+builder, a smaller head for grown-ups, things held in a hand that the guard knows about, the
+clubhouse, and a camera helper that puts faces where Instagram's bars and the captions leave room.
+The kit test passes for eight people and 20 gestures.
+
+**Script draft 2 and its voices.** A cold reader checked draft 1 (rows 68 to 73), and draft 2 fixed
+what it found. The voices came to 47 seconds once the Microsoft voice's one-second pauses at full
+stops were cut short (row 76).
+
+**What the owner said.** After hearing the voices: "ondu nisha e barbell? e color? i got confused
+after this whats the comedy here whats the catch what is happening between ladied nothign is clear
+lets get script correct first". Draft 2 had two jokes, left steps to the picture, and line 6 was
+garbled (rows 74, 75). The cold reader had not noticed, because it was given the picture notes.
+
+**Draft 3.** One joke, written first as the script's `catch`: Padma mocks Shanta's WhatsApp
+sarees; her 40,000-rupee "only one piece" saree and Saroja's 60,000-rupee one turn out to be the
+same 900-rupee saree, which Shanta supplied to both shops; then both fall for "only one piece"
+again. Every step is said aloud, the aunties name each other, and Vimala has no lines, so there are
+three voices to tell apart.
+
+32. A comedy script must work with eyes closed. The picture adds to a joke; it never explains it.
+33. One joke per Reel, written first as the `catch`. A cold reader who gets the lines without the
+    picture notes must retell the same joke.
+34. Give the voice program whole phrases: no part of one or two words, no word cut short with ್,
+    English words only when everyday.
+
+**The cold read of draft 3.** The reader was given only the lines, with no picture notes and no
+catch, and retold the catch correctly in its first sentence. Its fixes went in (rows 81 to 84):
+one lakh instead of sixty thousand, because ನಲವತ್ತು and ಅರವತ್ತು sound alike; Saroja tops Padma in
+every line; line 7 names what matches (the peacock border, written ಅಂಚು); line 10 names Shanta;
+an exact beat before the price. The voices step now also writes the listening copy that the owner
+hears first.
+
+**The owner on the voices of draft 3.** "the first voice which talks who u used that is not natural
+and it has most time" (Padma, the Microsoft voice Sapna). Every aunty moved to the IndicF5 woman the
+owner approved for Minchu's narrator: Padma as she is, Saroja raised, Shanta lowered (row 85).
+
+35. The Microsoft Kannada woman (Sapna) is not natural to the owner's ear. Main characters use the
+    IndicF5 woman; the character who speaks most gets her unchanged.
+
+**The owner on draft 3 with the new voices.** "ok this is promising now"; "the first lady this
+opening is much better". Then, line by line: a pause after ಶಾಂತಾ; a drawn-out ಹೌದಾಆಆ before ಎಷ್ಟು
+ಕೊಟ್ರಿ; prices people meet in life (six and ten thousand); space before Saroja first speaks, and
+"ಅಷ್ಟೇನಾ... ಪದ್ಮಾ, ನಂದು... ಹತ್ತು ಸಾವಿರ" with pride on the number; Saroja's boast rewritten in the
+owner's words (a special piece for a regular customer); "ಬರೀ ಒಂಬೈನೂರು"; and Saroja's "ಅಯ್ಯೋ, ನಾನು
+ಹತ್ತು ಸಾವಿರ ಕೊಟ್ಟೆ! ಎಂಥಾ ಮೋಸ!" (rows 86 to 91). The voice tool learned to open a pause after a single
+word and to leave a beat before a new voice (`first_gap`). Draft 5 has all of it, plus the North
+Karnataka lines of draft 4, which a dialect check confirmed.
+
+36. The owner directs the delivery by ear: pauses, drawn-out words, a beat before a new voice. Each
+    becomes something the voice tool can do from the script ("...", a repeated vowel, `first_gap`),
+    so the next Reel gets it without asking.
+37. Comedy numbers must be ones the audience meets in life. Big numbers sound made up.
+38. What one series learns, every series gets (the owner, 30 Nov 2026: "all this learning which
+    stays for all the seriece anf future vides of michu and this series of apartment"). Rules 32,
+    34, 36 and 37 were learned on the comedy and hold for Minchu too. They live in the factory's
+    defaults, in "The checklist for every script", in the voice tool and in the kit; a series'
+    own files keep only what makes it differ. A finished episode is locked by its `FINAL.md`.
+
+**Pauses after one word, draft 5.** The first pause step put three of five pauses in the wrong
+place: inside the drawn-out ಹೌದಾಆಆ, on a hum inside ನಂದು, and after ನೋಡಿ! instead of after ಶಾಂತಾ.
+Measuring the sound on both sides of each pause found all three before the owner listened (row 92).
+With the fixed step, draft 5's voices run 53.4 s. All three pauses fall in a silence the voice made,
+with no retake needed. Lines 1 (3.32 s, with its pause) and 6a (3.24 s) are a little over the 3.2 s
+caption limit. The owner: "no not good this is even bad with pause it kind of jerks and stops
+uneven". Measuring showed every cut between words, yet the line still jerked: a line said in one go
+does not stop where it is cut. Each "..." is now a break between pieces said on their own.
+
+39. Never cut silence into a line the voice said in one go: the words before the cut were said
+    leading into the next word, so the pause jerks (the owner: "it kind of jerks and stops uneven",
+    row 93). A pause is a break between two pieces, each said on its own. Measure loudness only
+    where the voice speaks.
+40. IndicF5 talks right up to the end of the time it gives itself, and 12 of 31 recordings stopped
+    while the voice was still loud (row 94). More time (a lower speed) did not change that. Every line
+    and piece is faded in over 10 ms and out over 50 ms where it is joined or placed. A doubled vowel
+    (ಹೌದಾಆಆ) is said at speed 0.6, so it drags.
+
+**Draft 6.** The owner on draft 5 with the pieces and soft ends: "this is good"; and "north karnataka
+slang was good to hear but was not consistent throight for the character ... it feels 4 but i think
+3". Shanta's first line had the Bengaluru ಹೌದಾ that the owner dictated, so she sounded like two
+women. Every Shanta line is now North Karnataka (row 95). ಹೌದೇನ್ರೀಈಈ at speed 0.6 holds its ರೀಈಈ
+for about half a second. 55.0 s in all.
+
+41. One way of speaking per character, in every line. Write a line the owner dictates in the
+    speaker's own dialect, and say so.
+
+The owner on draft 6: "the audio is good we can move ahead first lets get how characters looks in
+image". The script and the voices are approved; the characters' look comes next, before any scene.
+
+**The aunties' cast sheet.** A new step, `factory.py cast`, draws every character of a series full
+length and face, each in her own pose, under one camera so sizes compare. Sheet 2 showed four toy
+faces (big square eyes, a grin, no forehead, the bindi between the eyes like a red nose), a saree
+that was a box skirt with a beauty-contest sash, gold that looked olive, and three aunties in one
+saree (rows 96 to 99). I asked whether to keep the blocky look and fix those; the owner answered
+about the clothes: "we can keep 2 ladies who bought saree with saree 1 selling saree with saree 1
+with other dress as it monotonous like chudi or dress". Made: a grown-up's face for grown-ups who
+are given one (Minchu's friends and the bus driver keep theirs), a saree with pleats and a real
+pallu, a non-metal gold, Vimala in a churidar, and clothes as props of each builder with the
+episode's `script.json` "dress" changing them (e01: Saroja in Padma's saree). The first churidar
+dupatta, a V across the chest, read as a collar badge; its two ends now hang down the front. The
+first grown-up mouth looked open at rest; it is now a line between closed lips. Kit test PASS
+with every piece of clothing counted as solid.
+
+42. What a character wears is a prop of the character, with their own as the default; an episode
+    changes it in one place (`script.json` "dress"), so the same joke costume is never copied into
+    the kit, and every series' characters keep their own look between episodes.
+43. Look at a still's face from the close-up, not the full shot: at Reel size a dark mouth line half
+    the lips' height reads as an open mouth.
+
+**Fingers.** The owner: "adding fingers is difficult?", then "at least 2-3 fingers make it better",
+still fingers being enough. The aunties' hands now have three still fingers and a thumb, the palm to
+the front where the kit's hands hold things. A hand that holds something grips it: its fingers fold
+away so none goes through the phone or the bonda. The first gripping thumb stuck out sideways like a
+thumbs-up; it now lies along what the hand holds. The hand guard tests the fingertips; kit test PASS
+(1,377 poses, nothing deeper than 0.000 m). Seen in close-ups of six hands, not only in the sheet.
+
+44. Check a small part (a hand, an earring) in a close-up render of its own; on the full sheet it is
+    a few pixels and its faults do not show.
+
+The owner on cast sheet 4 with the hand close-ups: "ok looks good lets keep this". The aunties'
+look is approved (CORRECTIONS.md "Keep").
+
+### Attempt 13: the comedy episode 1's picture, drafts 1 and 2 (30 Nov 2026) — `series/sukha_samsara/e01_kitty_party/`
+
+**The scene.** `scene.py` on the kit's `Episode` frame holds only the story: where the aunties stand, who does what on
+which line, and what the cameras see. The kit gained looks blended as angles (`gaze`), cheating out (`cheat`), walking
+from spot to spot (`walk_between`), the weight of a gesture (`on`) and framing faces and groups (`aim_face`,
+`aim_group`). `check_scene.py` measured the scene before any picture, in about 20 seconds, and found the physics faults
+before the look sheet: arms flipping, a head spinning through its own look, a window frame behind heads, collisions in
+the rush, a shock begun before its cut, backs to the camera, faces not seen (rows 101 to 108).
+
+**Draft 1.** 480p, tall, 55 seconds, the approved voices only (`sound.json`: no music until the owner has seen the
+picture), Kannada captions. The scene check: 0 in every count but one cut to look at (a continuing bite). Looking at
+every shot strip and cut strip still found four faults: Shanta's face grey-green in all her own shots, because the light
+came from the side she turned away from; her phone reading as Vimala's; Saroja hidden behind Padma in the rush; and a
+last shot without the two buyers in it (rows 109 to 111).
+
+**Draft 2.** Each fault went to the factory first. The kit lights a room as a stage, a key from each side of the
+cameras (`stage_light()`); it marks what a hand holds, and each prop says how it is carried (`hold()`, `arms()`). The
+scene check measures a face in shade as the camera sees it, and a held thing seen against someone else. Both new
+measures were run on draft 1's scene with the old light: they flag what was seen by eye (Shanta for 21.9 s, Vimala, the
+phone, the cup) and pass the faces that looked right. A first measure of the face's front alone flagged faces that
+looked right, and a first ray through the phone's middle saw Shanta's own arm and missed the fault; both were changed
+before they were trusted. A gesture to carry a cup close in front failed the kit's own test (row 112) and was not
+kept. Then the story: Vimala by the chairs, the rush in a line seen side by side, the last shot from the front. The scene
+check: 0 in every count.
+
+The owner, twice while this was being fixed: "hope all the fixes are generic we dont have to do it across series same
+fixes", then "all things should be fixed at factory if its factory specific or char like this like react components".
+
+45. Light a room as a stage or a sitcom set: a key from each side of the cameras. People who talk face each other,
+    sideways to the cameras: one key from the side leaves whoever faces away grey, and one from the front lights
+    neither face well.
+46. Measure what the camera sees, not a stand-in for it: a blocky head turned away shows its cheek more than its front;
+    a thing held out toward the camera has its holder's own arm right behind it and is read by what is round it.
+47. Before trusting a new measure, run it on the fault that called for it (the old scene, the old light). It must flag
+    what was seen by eye and pass what looked right.
+48. Looking at every strip still finds faults the measures miss. Each one found becomes a measure, so the next
+    episode's check finds it with nobody looking.
+
+**Draft 3 (the scene).** One full-size frame of draft 2 showed a fist beside Shanta's head: Padma's hand, still up from
+her shock across the cut, 0.8 m from the next camera. Three measures went into the factory (rows 113 to 115): a hand or
+arm in the picture with nothing else of its owner; a gesture made while the shot is on her, with the hand out of the
+picture (the kit's `arms()` now marks each arm's gesture); and a speaker in profile. On draft 2 they found 14 more
+stretches nobody had seen, most of them close shots framed on the face alone, which cut off the gesture that went with
+the line. The kit's `aim_group(also=...)` and `reach()` now frame a face with its gesture's hands, and a "stop" gesture
+stays in a two-shot. Each measure was first made to flag only what a look at the frames confirmed: a fingertip two
+pixels wide at the edge, and Vimala small in the background of a close shot, were taken out. A fix that moved one
+camera made a new fault elsewhere twice (a wider shot took in Shanta's phone; another angle put Padma in profile); the
+check after each change caught both before any render.
+
+49. In a tall frame a gesture needs room: a hand thrown up or out leaves a close shot. Frame the face and the hands
+    together (`aim_group(also=reach(...))`), or give the line a gesture that stays near the body.
+50. A speaker in profile is a face not seen: a blocky face at 80 degrees shows one eye and no mouth. Two who talk
+    cheat out, and the camera sits on the side they turn to. For a line said together, one face is enough.
+51. Every camera change is measured before the next: moving a camera to fix one thing moves everything else in it.
+
+**Draft 3 (the film) and the cold review of draft 2 (30 Nov 2026).** Draft 3 was rendered with the scene check at 0. The
+cold review of draft 2 (31 minutes) found three faults no measure had caught: Saroja's leg and hand jumping 21 cm in one
+frame where one walk gave way to the next, Shanta's head jumping at loud syllables, and the phone covered by Padma's
+fist for the last 3.7 s. All three were in the kit or in how every scene used it: the walk ended feet together only
+when the distance fitted its steps, and every scene nodded the head with the mouth's own opening. Fixed in the kit for
+every character (`steps()`, `Voices.nod()`, `reach_for()`), with two new measures (jerks, held things covered) that find
+all three in draft 2. Fixing the walk moved something else: Saroja now stands 3 cm taller after her walk, and the hand
+guard swings her resting arm in two frames (row 118, open). The owner, two hours into the picture: "does every video
+takes this long like 2 hours i can giveup if its getting this long its not feasible or all of this is 1 time?" Most of
+the two hours built things every later video reuses (the aunties, the clubhouse, gestures, carrying, the light, nine
+measures). What each episode still needs by hand is placing people, a gesture per line and a camera per shot; the
+camera was the biggest hand job. Next time: the kit chooses the camera from who speaks and her gesture; the fresh review
+only on the draft about to be approved (asked of the owner).
+
+52. Anything that moves a body from a value that can jump (a mouth's opening, a weight switched on) is smoothed over
+    0.3 s or more first, or it jerks.
+53. A move ends in the pose the next move starts from: a walk ends feet together, so nothing snaps when the next begins.
+54. The owner counts the hours per video. Every fix goes where the next video needs no hand work for it.

@@ -1,0 +1,5 @@
+{
+ "_note": "Draft 1 of the picture: the approved voices only, so the owner judges the picture and its timing by ear first. No music or recorded sounds yet; they are added once the owner has seen the picture (tools/make_music.py for a light kitty-party piece). Times are seconds, or a moment's name in events.json with an offset.",
+ "music": [],
+ "hits": []
+}

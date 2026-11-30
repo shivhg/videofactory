@@ -1,9 +1,9 @@
 music    0.00 to   3.88  sound/music_happy/take1.wav
 music    3.88 to  53.07  sound/music_chase/take2.wav
 music   52.87 to  71.58  sound/music_happy/take1.wav
-bus engine by shot: bus_races -2 dB, driver 0 dB, the_gap -23 dB, brake 0 dB, bus_kids 0 dB, driver_brave 0 dB, kitti_sees -20 dB, kitti_runs -19 dB, call -19 dB, chukki_calls -18 dB, call_back -17 dB, arrive -15 dB, chukki_aims -15 dB, mirror -12 dB, weave -9 dB, oncoming -8 dB, weave_done -5 dB, cross -8 dB, catch -6 dB, thanks -20 dB, kitti_hero -80 dB
+bus engine by shot: bus_races -2 dB, driver 0 dB, the_gap -23 dB, pedal 0 dB, brake 0 dB, bus_kids 0 dB, driver_brave 0 dB, kitti_sees -20 dB, bus_coming -20 dB, kitti_runs -19 dB, call -19 dB, chukki_calls -18 dB, bus_nearer -17 dB, call_back -17 dB, arrive -15 dB, chukki_aims -15 dB, mirror -12 dB, weave -9 dB, oncoming -8 dB, weave_done -5 dB, cross -8 dB, catch -4 dB, thanks -21 dB, kitti_hero -80 dB
 sound   24.87  dog_bark_twice.wav
-sound   25.27  dog_bark_twice.wav
+sound   25.09  dog_bark_twice.wav
 sound   27.26  dog_bark_twice.wav
 sound   33.01  dog_bark_twice.wav
 sound   53.37  dog_bark_twice.wav
@@ -15,10 +15,12 @@ sound   10.63  car_horn.wav
 sound   17.42  car_horn.wav
 sound   33.33  whoosh_fast.wav
 sound   47.39  whoosh_fast.wav
-sound   53.02  whoosh_fast.wav
+sound   53.17  whoosh_fast.wav
+sound   56.76  whoosh_fast.wav
+sound   70.43  whoosh_fast.wav
 sound   27.86  magic_sparkle.wav
 sound   31.92  magic_sparkle.wav
-sound   38.01  magic_sparkle.wav
+sound   37.46  magic_sparkle.wav
 sound   48.59  magic_sparkle.wav
 sound   42.91  magic_sparkle_whoosh.wav
 sound   44.91  magic_sparkle_whoosh.wav
@@ -37,19 +39,19 @@ voice against everything else, line by line (above about 8 dB the words should b
   L4   kitti      22.37- 24.85  voice is  14.2 dB above the rest
   L5k  kitti      25.62- 27.16  voice is  20.7 dB above the rest
   L5a  chukki     27.66- 30.14  voice is  12.4 dB above the rest
-  L5b  kitti      30.39- 31.52  voice is  32.2 dB above the rest
+  L5b  kitti      30.39- 31.52  voice is  32.4 dB above the rest
   L5m  minchu     31.92- 32.89  voice is  12.2 dB above the rest
   L6   minchu     34.33- 35.12  voice is  25.4 dB above the rest
-  L6b  chukki     35.98- 38.06  voice is  29.5 dB above the rest
+  L6b  chukki     35.98- 38.06  voice is  15.3 dB above the rest
   L6c  minchu     38.96- 41.99  voice is  20.6 dB above the rest
   L7   narrator   42.66- 45.45  voice is  14.2 dB above the rest
-  L8a  narrator   48.34- 49.91  voice is  13.9 dB above the rest
-  L8b  narrator   50.96- 53.51  voice is  14.9 dB above the rest
-  L9   kids       54.63- 57.36  voice is  13.6 dB above the rest
+  L8a  narrator   48.34- 49.91  voice is  13.8 dB above the rest
+  L8b  narrator   50.96- 53.51  voice is  15.0 dB above the rest
+  L9   kids       54.63- 57.36  voice is  13.1 dB above the rest
   L10  kitti      58.08- 61.45  voice is  12.1 dB above the rest
   L10b chukki     61.80- 63.30  voice is  12.6 dB above the rest
   L11  narrator   64.11- 66.99  voice is  11.4 dB above the rest
   L12  everyone   67.59- 70.28  voice is  15.1 dB above the rest
-loudness second by second (dB): -19 -18 -18 -19 -16 -19 -17 -18 -19 -17 -17 -17 -19 -20 -16 -23 -16 -20 -15 -22 -19 -18 -18 -20 -17 -21 -17 -20 -18 -17 -19 -20 -18 -25 -18 -37 -20 -16 -22 -18 -20 -16 -23 -16 -19 -21 -29 -29 -19 -18 -23 -18 -18 -18 -19 -19 -16 -23 -17 -18 -18 -19 -17 -19 -20 -19 -16 -19 -17 -19 -25
+loudness second by second (dB): -19 -18 -18 -19 -16 -19 -17 -18 -19 -17 -17 -17 -19 -20 -16 -23 -16 -20 -15 -22 -19 -18 -18 -20 -17 -21 -17 -20 -18 -17 -19 -20 -18 -25 -18 -37 -20 -16 -30 -18 -20 -16 -23 -16 -19 -21 -29 -29 -19 -18 -22 -18 -18 -18 -19 -19 -16 -21 -17 -18 -18 -19 -17 -19 -20 -19 -16 -19 -17 -19 -24
 silent seconds: none
-layers overall: voice -21.3 dB, music -27.3 dB, bus -31.5 dB, sounds -29.3 dB
+layers overall: voice -21.3 dB, music -27.3 dB, bus -31.4 dB, sounds -29.0 dB

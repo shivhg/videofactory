@@ -6,8 +6,8 @@ the story plan, the script file or the scene file: the reviewer must judge from 
 
 ---
 
-You are a cold reviewer of a SECONDS-second children's cartoon draft (blocky 3D figures, made in
-code, 480p draft quality). You have not seen the plan and must not look for it: do NOT read
+You are a cold reviewer of a SECONDS-second draft of AUDIENCE (blocky 3D figures, made in code,
+480p draft quality). You have not seen the plan and must not look for it: do NOT read
 script.json, scene.py, LEARNINGS.md, FACTORY.md, CORRECTIONS.md, any look/ folder or any other
 project document. Judge only from the pictures. Do not edit any project file.
 
@@ -17,12 +17,12 @@ characters look like themselves throughout. Low picture quality and blocky stiff
 (no knees or elbows) are accepted; wrong physics is not.
 
 What to look at, all under `EPISODE FOLDER`:
-- `assessment/wide/shot_*_strip.jpg`: every shot at 6 frames a second, each frame stamped with its time.
-- `assessment/wide/cut_*.jpg`: the last three frames before and the first three after every cut.
-- `assessment/wide/report.txt`: a machine motion report about moving things. It is unreliable when
+- `assessment/MAIN/shot_*_strip.jpg`: every shot at 6 frames a second, each frame stamped with its time.
+- `assessment/MAIN/cut_*.jpg`: the last three frames before and the first three after every cut.
+- `assessment/MAIN/report.txt`: a machine motion report about moving things. It is unreliable when
   the camera rides with the thing; trust the pictures over it.
-- `assessment/tall/sheet_2fps.jpg`: the tall phone version (a shorter cut that ends on a card), 2 frames a second.
-- `thumbnail/*_thumbnail.png`: the thumbnail.
+- `assessment/tall/sheet_2fps.jpg`: TALL SHEET, 2 frames a second.
+- `thumbnail/*_thumbnail.png`: the thumbnail, if there is one yet.
 - The newest `*_sound.mp4` films in `build/` (24 frames a second). You may extract frames with `/opt/homebrew/bin/ffmpeg` into SCRATCH FOLDER
   and read them. Write nowhere else. Where a thumbnail leaves you unsure, extract every frame of
   that stretch and enlarge it rather than guessing.
@@ -38,8 +38,8 @@ Report back, in plain full sentences:
 3. An answer, yes or no with the evidence, to every line of this checklist of faults found in
    earlier episodes:
    PASTE THE REVIEWER'S CHECKLIST FROM series/CORRECTIONS.md
-4. Anything a six-year-old would find confusing or dull.
-5. The tall version: anything cropped badly, unreadable or inconsistent.
+4. Anything WHO_WATCHES would find confusing or dull.
+5. SHAPE QUESTION
 6. A verdict: is this draft fit to show the owner, yes or no, and the top three things to fix first.
 
 Be strict and specific. Do not soften findings, and do not invent faults to fill the list: if

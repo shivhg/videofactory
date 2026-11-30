@@ -1,0 +1,101 @@
+{
+  "_note": [
+    "Starter script for a comedy Reel (a series whose series.json makes only the tall shape). Replace everything in CAPITALS. Read the series' WORLD.md and 'The comedy script checklist' in series/CORRECTIONS.md first.",
+    "'catch' is the whole joke in one or two sentences, for the writer only: the cold reader is never shown it and must retell the same joke from the lines alone. Every step of the catch is said aloud in some line; the picture may add, never explain.",
+    "A few funny Kannada exclamations (ಯವ್ವಾ, ಅಯ್ಯಯ್ಯೋ, ಪಾಪ) and one or two light scolds (ಫುಲ್ ಟೋಪಿ ಹಾಕಿಸ್ಕೊಂಡೀರಿ, ಬುರುಡೆ ಬಿಡಬೇಡ), some in North Karnataka Kannada, as the owner asked (30 Nov 2026). They flavour the one joke; they never start a second one.",
+    "The shape: a hook line in the first two seconds; a boast or a habit that rises in three steps, each topping the last; a reveal; a twist that was set up earlier; a last line that calls back to an earlier one, so the end sends the viewer back to the start.",
+    "40 to 60 seconds. A line every two to three seconds, none longer than about three. A 'gap' of 0.4 to 0.8 seconds before a punch line gives the pause that makes it land.",
+    "A beat is one moment; the voices decide how long it lasts: 'min' is its shortest length, 'pad' the quiet after its last line, 'lead' the quiet before its first. A line: 'id' (its sound file), 'who' (a name in the series' cast.json; a list there speaks several voices at once), 'text', 'meaning' (the sense, not the words), 'gap', or 'with' and 'offset' to start together with another line.",
+    "'shows' on a beat says in a few words what the picture shows, for whoever makes the picture. The cold script reader is not given it: the owner first hears the voices alone, so the words must tell the whole story (row 74).",
+    "There is no 'short' part: the whole Reel is the film. 'title_lines', 'badge', 'title_size', 'thumb_beat' and 'thumb_part' make the cover picture."
+  ],
+  "catch": "THE WHOLE JOKE IN ONE OR TWO SENTENCES",
+  "dress": {"_note": "What this episode changes in what the characters wear: {name: {prop: value}}, the props of the character's builder in the kit (an aunty: dress, saree, border, blouse, kurta, pants, dupatta). Leave empty to keep everyone's own. factory.py cast <episode> shows them so dressed."},
+  "title_kn": "KANNADA TITLE",
+  "title_en": "ENGLISH MEANING OF THE TITLE",
+  "title_lines": [
+    "FIRST LINE ON THE COVER",
+    "SECOND LINE"
+  ],
+  "badge": "A FEW WORDS",
+  "title_size": 96,
+  "thumb_beat": "reveal",
+  "thumb_part": 0.5,
+  "beats": [
+    {
+      "id": "hook",
+      "min": 2.0,
+      "shows": "THE GROUP, AND THE FIRST BOAST OR HABIT, AT ONCE",
+      "lines": [
+        {
+          "id": "L1",
+          "who": "WHO",
+          "text": "THE HOOK LINE",
+          "meaning": "..."
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "shows": "IT RISES: EACH LINE TOPS THE LAST",
+      "lines": [
+        {
+          "id": "L2",
+          "who": "WHO",
+          "text": "ONE BETTER",
+          "meaning": "...",
+          "gap": 0.25
+        },
+        {
+          "id": "L3",
+          "who": "WHO",
+          "text": "ONE BETTER STILL, WITH A TURN",
+          "meaning": "...",
+          "gap": 0.5
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "lead": 0.3,
+      "pad": 0.5,
+      "shows": "THE REVEAL",
+      "lines": [
+        {
+          "id": "L4",
+          "who": "WHO",
+          "text": "THE REVEAL",
+          "meaning": "..."
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "lead": 0.6,
+      "shows": "THE TWIST, SET UP EARLIER",
+      "lines": [
+        {
+          "id": "L5",
+          "who": "WHO",
+          "text": "THE TWIST",
+          "meaning": "..."
+        }
+      ]
+    },
+    {
+      "id": "callback",
+      "lead": 0.4,
+      "pad": 1.2,
+      "shows": "THE LAST LINE CALLS BACK TO AN EARLIER ONE",
+      "lines": [
+        {
+          "id": "L6",
+          "who": "WHO",
+          "text": "THE CALLBACK",
+          "meaning": "...",
+          "gap": 0.5
+        }
+      ]
+    }
+  ]
+}
