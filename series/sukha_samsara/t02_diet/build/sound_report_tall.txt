@@ -1,0 +1,12 @@
+music    0.00 to  17.29  music/kitty_party.wav
+
+voice against everything else, line by line (above about 8 dB the words should be clear):
+  L1   padma       0.20-  1.92  voice is  23.4 dB above the rest
+  L2   vimala      2.72-  6.33  voice is  19.0 dB above the rest
+  L3   padma       7.12-  9.23  voice is  18.2 dB above the rest
+  L4   vimala      9.68- 12.29  voice is  17.3 dB above the rest
+  L5   padma      12.74- 14.87  voice is  15.5 dB above the rest
+  L6   vimala     15.42- 16.98  voice is  21.7 dB above the rest
+loudness second by second (dB): -21 -17 -20 -19 -21 -21 -24 -21 -18 -23 -23 -16 -27 -20 -18 -24 -18
+silent seconds: none
+layers overall: voice -22.1 dB, music -30.8 dB, bus -180.0 dB, sounds -180.0 dB

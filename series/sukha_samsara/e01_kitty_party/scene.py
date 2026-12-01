@@ -117,7 +117,7 @@ def pose(t):
         (K.where(PHONE) + Vector((0.0, 0.0, -0.05)), read),                                       # reads her phone
         ((heads["padma"] + heads["saroja"]) / 2, S(t, L["L14"][0] - 0.2, L["L14"][0] + 0.2) * (1 - S(t, END0, END0 + 0.4))),
         (CAM_END, S(t, END0 + 0.2, END0 + 0.75))]                                                 # and at last, at us
-    shake = 0.16 * math.sin(2 * math.pi * 2.2 * t) * on(t, L["L12a"][0] + 0.35 * (L["L12a"][1] - L["L12a"][0]), L["L12a"][1] - 0.2)  # "ಫುಲ್ ಟೋಪಿ"
+    shake = K.shake_head(t, L["L12a"][0] + 0.3 * (L["L12a"][1] - L["L12a"][0]), L["L12a"][1])                  # "ಫುಲ್ ಟೋಪಿ"
     yavva = on(t, L["L4a"][0] - 0.1, L["L4a"][0] + 1.0, 0.4, 0.5)
     K.gaze(S_, looks, t, nod=VO.nod(t, "shanta"), turn=shake, wide=yavva)
     K.mouth(S_, o, w); K.smile(S_, t > END0 + 0.55)

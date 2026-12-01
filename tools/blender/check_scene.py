@@ -151,13 +151,16 @@ def depth(mover, solid):
     """How deep the mover's deepest point is inside the solid's surface (metres), where that point is, and how near the
     mover comes to the solid's surface from outside."""
     t, Mi, Ms, Mm = tree(solid), solid.matrix_world.inverted(), solid.matrix_world, mover.matrix_world
-    deep, at, near = 0.0, None, 1e9
+    deep, at, near = 0.0, None, 1e9; lo, hi = local_box(solid)
     for p in samples(mover):
         w = Mm @ p; q = Mi @ w
         loc, nor, _, _ = t.find_nearest(q)
         if loc is None: continue
         d = (Ms @ loc - w).length
-        if (loc - q).dot(nor) > 0.5 * (loc - q).length:       # the nearest surface faces away from the point, along the way
+        if all(lo[i] - 1e-4 <= q[i] <= hi[i] + 1e-4 for i in range(3)) and (loc - q).dot(nor) > 0.5 * (loc - q).length:
+                                                               # (nothing outside a thing's box is inside the thing: an open
+                                                               # drape's far side read an arm 0.7 m away as 0.54 m deep, row 122)
+                                                               # the nearest surface faces away from the point, along the way
                                                                # to it: inside. (A point in the plane of a face, beside its
                                                                # edge, gives a dot of about 0 either way: outside, not 0.7 m deep)
             if d > deep: deep, at = d, w

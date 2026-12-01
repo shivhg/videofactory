@@ -257,6 +257,54 @@ frame written out by hand; a new Minchu episode uses `K.Episode` too.)
   look sheet and the film, and fix what it finds; then the look sheet; then the film.
 - The kit's parts are listed at the top of `tools/blender/minchu_kit.py`.
 
+## The kit stages a scene: auto_stage.py
+
+A talk between characters needs no scene written by hand. `factory.py new` gives a new episode a `scene.py` of four
+lines (`templates/staged_scene.py`) that hands the work to `tools/blender/auto_stage.py`, which reads `script.json`:
+
+- `"stage"`: `"set"` (the place), `"cast"` (who stands where, left to right), `"places"` (a spot of her own for someone
+  outside the row), `"enter"` (who walks in, and on which line), `"holds"` (what someone carries), `"gap"`.
+- on a line: `"do"` (a gesture name from the kit, or several in turn), `"to"` (whom she says it to, or `"camera"`),
+  `"eyes": "wide"`, `"shock": true`, `"mood"`, and `"shot"` where the kit's own camera choice is not wanted.
+
+The kit decides the rest: the row, the bodies turned half to each other and half to us, heads and eyes on whoever
+speaks, lips and nods from the voices, the gesture hand, and every camera (everyone at the start and the end, the
+speaker alone, two together, never a stranger's hand at the edge, never the same picture twice running). A
+`stage.json` beside the script lays other staging over it without touching the script. `check_scene.py` measures the
+result like any scene; a fault it finds is fixed in `auto_stage.py`, for every episode (row 128 lists the first eight).
+Measured 30 Nov 2026: a new 17-second script became a film in 80 seconds (voices 55 s, check 4 s, film and mix 21 s),
+and episode 1's script, restaged from 12 lines of `stage.json`, measures 0. Since 1 Dec 2026 it also stages a simple Minchu rescue: `"set": "park"` (Honnooru's park, the river and the bridge behind the row),
+`"enter": {"minchu": {"line": "L7", "how": "fly"}}` (he flies down from our side and lands as his line starts),
+`"things"` (a `tree`, a `kite`: the kit's builders, placed where the script says), `"beams"` (light from a hand to someone
+or something; `"brings"` carries the thing down into a hand), and on a line `"see": "kite"`. It writes the moments
+`whoosh` and `sparkle` into `events.json` for the sound mix. Measured that day: a new comedy episode
+(`e02_morning_walk`, 55 s) took about 10 minutes from idea to film, of which the computer worked about 6 (voices twice,
+after the cold read changed lines, 5 minutes; film and mix 1); the owner: "this is fine it took 10 min". The first Minchu
+episode staged this way (`e02_kite_in_tree`) took about 17 more, most of it teaching the staging the things above, once (both episodes were films 26 minutes after the owner asked).
+What it cannot do yet: vehicles and chases, a walk or a run in the middle of a line, props other than a cup, and
+things of light other than a beam (a bridge, a net). Wide shots of three people are small on a phone. A child's
+raised arm can still jerk for a frame (row 130).
+
+## Speed: what a minute of film costs the computer
+
+Measured on this Mac (M4 Pro) on the comedy's 54-second film, 30 Nov 2026. The owner: "quality is fine the speed is
+required". Before: about 14 minutes. Now: about 4.
+
+| Step | Before | Now | How |
+|---|---|---|---|
+| Voices (26 pieces) | about 13 min (30 s a piece) | 176 s | `voices.py` puts IndicF5 on the Mac's graphics chip (its own code only looks for an Nvidia card: 30 s a piece becomes 12) and takes 16 refinement steps, not 32 (`"steps"` in `settings_of()`; a series may set its own): 6 s a piece |
+| Picture, 480p | 160 s | 65 s | `factory.py film`: 6 Blenders and 4 smoothing samples (3 and 16 before; `--jobs`, `--samples`); the kit renders each run of frames in one go (the same pictures, pixel for pixel); the captions are all drawn at once |
+| Mix | 4 s | 4 s | The series' music is made once and reused (`series.json` "music") |
+| The scene, by hand | hours for episode 1 | minutes | `auto_stage.py` stages a talk from the script (see above) |
+
+Tried and of no use: two or four voice processes at once, several lines in one pass of the model, half precision,
+more than 6 Blenders, a smaller picture, PNGs not compressed. One line of speech fills the graphics chip, and so do 6
+Blenders. Not yet the rule, because the owner has not heard it: each voice's sample cut to its first 5 seconds (its
+first clause) halves the voices again, to about 80 s, and makes the speech about a tenth faster; 12 or 8 steps cut
+more. `build/voice_speed_compare.wav` in the comedy's episode 1 holds four lines, each four ways, for the owner's ears.
+A Blender that dies as it starts has its part made again by the film step (row 126). The voices and the picture cannot run at once: the picture is built to the voices' timeline. What still costs most is
+the hand work of a scene (about an hour); the next step is a kit that stages a scene itself.
+
 ## The framework: kinds, characters, gestures
 
 Everything that is true of more than one film lives in the kit, `tools/blender/minchu_kit.py`, so

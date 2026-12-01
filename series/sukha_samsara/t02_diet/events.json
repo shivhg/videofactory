@@ -1,0 +1,18 @@
+{
+ "seconds": 17.2917,
+ "cuts": [
+  2.625,
+  7.0417,
+  9.5833,
+  12.625,
+  15.3333
+ ],
+ "shots": [
+  "01_padma_vimala_all",
+  "02_vimala_single",
+  "03_padma_close",
+  "04_vimala_single",
+  "05_padma_single",
+  "06_padma_vimala_all"
+ ]
+}

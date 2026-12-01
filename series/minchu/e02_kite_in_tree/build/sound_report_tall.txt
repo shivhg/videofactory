@@ -1,0 +1,22 @@
+music    0.00 to  33.68  series/minchu/e01_bus_and_bridge/sound/music_happy/take1.wav
+music   33.68 to  36.92  series/minchu/e01_bus_and_bridge/sound/music_happy/take1.wav
+sound   21.24  whoosh_fast.wav
+sound   24.39  magic_sparkle.wav
+sound   30.78  magic_sparkle_whoosh.wav
+
+voice against everything else, line by line (above about 8 dB the words should be clear):
+  L0   narrator    0.20-  3.04  voice is  15.3 dB above the rest
+  L1   kitti       3.84-  6.71  voice is  15.3 dB above the rest
+  L2   kitti       7.28-  8.83  voice is  15.0 dB above the rest
+  L3   chukki      9.63- 12.60  voice is  14.1 dB above the rest
+  L4   kitti      13.16- 15.49  voice is  19.6 dB above the rest
+  L5   chukki     15.99- 18.83  voice is  19.7 dB above the rest
+  L6   minchu     19.63- 20.59  voice is  14.1 dB above the rest
+  L7   minchu     22.24- 23.02  voice is  16.7 dB above the rest
+  L8   chukki     23.89- 25.70  voice is  10.6 dB above the rest
+  L9   minchu     26.45- 29.65  voice is  12.0 dB above the rest
+  L10a narrator   30.28- 32.42  voice is  12.1 dB above the rest
+  SHORT narrator   33.98- 36.04  voice is  13.0 dB above the rest
+loudness second by second (dB): -21 -19 -17 -22 -17 -18 -24 -18 -21 -21 -24 -16 -20 -22 -17 -22 -19 -17 -22 -20 -25 -22 -19 -25 -19 -20 -20 -20 -18 -21 -23 -17 -21 -31 -18 -19
+silent seconds: none
+layers overall: voice -22.4 dB, music -26.2 dB, bus -180.0 dB, sounds -33.9 dB

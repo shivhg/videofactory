@@ -1,0 +1,166 @@
+{
+ "fps": 24,
+ "seconds": 52.0833,
+ "beats": [
+  {
+   "id": "park",
+   "start": 0.0,
+   "end": 3.3333
+  },
+  {
+   "id": "kite_stuck",
+   "start": 3.3333,
+   "end": 7.0833
+  },
+  {
+   "id": "climb",
+   "start": 7.0833,
+   "end": 12.9583
+  },
+  {
+   "id": "call",
+   "start": 12.9583,
+   "end": 21.0417
+  },
+  {
+   "id": "arrive",
+   "start": 21.0417,
+   "end": 23.5417
+  },
+  {
+   "id": "mirror",
+   "start": 23.5417,
+   "end": 30.0833
+  },
+  {
+   "id": "weave",
+   "start": 30.0833,
+   "end": 36.5417
+  },
+  {
+   "id": "thanks",
+   "start": 36.5417,
+   "end": 39.7083
+  },
+  {
+   "id": "kitti_hero",
+   "start": 39.7083,
+   "end": 45.5
+  },
+  {
+   "id": "lesson",
+   "start": 45.5,
+   "end": 52.0833
+  }
+ ],
+ "lines": {
+  "L0": {
+   "who": "narrator",
+   "start": 0.2,
+   "end": 3.041,
+   "beat": "park"
+  },
+  "L1": {
+   "who": "kitti",
+   "start": 3.841,
+   "end": 6.713,
+   "beat": "kite_stuck"
+  },
+  "L2": {
+   "who": "kitti",
+   "start": 7.283,
+   "end": 8.828,
+   "beat": "climb"
+  },
+  "L3": {
+   "who": "chukki",
+   "start": 9.628,
+   "end": 12.598,
+   "beat": "climb"
+  },
+  "L4": {
+   "who": "kitti",
+   "start": 13.158,
+   "end": 15.491,
+   "beat": "call"
+  },
+  "L5": {
+   "who": "chukki",
+   "start": 15.991,
+   "end": 18.829,
+   "beat": "call"
+  },
+  "L6": {
+   "who": "minchu",
+   "start": 19.629,
+   "end": 20.595,
+   "beat": "call"
+  },
+  "L7": {
+   "who": "minchu",
+   "start": 22.242,
+   "end": 23.023,
+   "beat": "arrive"
+  },
+  "L8": {
+   "who": "chukki",
+   "start": 23.892,
+   "end": 25.696,
+   "beat": "mirror"
+  },
+  "L9": {
+   "who": "minchu",
+   "start": 26.446,
+   "end": 29.651,
+   "beat": "mirror"
+  },
+  "L10a": {
+   "who": "narrator",
+   "start": 30.283,
+   "end": 32.419,
+   "beat": "weave"
+  },
+  "L10b": {
+   "who": "kitti",
+   "start": 33.369,
+   "end": 36.058,
+   "beat": "weave"
+  },
+  "L11": {
+   "who": "kitti",
+   "start": 36.842,
+   "end": 39.314,
+   "beat": "thanks"
+  },
+  "L12": {
+   "who": "kitti",
+   "start": 39.908,
+   "end": 42.038,
+   "beat": "kitti_hero"
+  },
+  "L13": {
+   "who": "chukki",
+   "start": 42.388,
+   "end": 45.099,
+   "beat": "kitti_hero"
+  },
+  "L14": {
+   "who": "narrator",
+   "start": 45.9,
+   "end": 47.979,
+   "beat": "lesson"
+  },
+  "L15": {
+   "who": "everyone",
+   "start": 48.779,
+   "end": 50.802,
+   "beat": "lesson"
+  }
+ },
+ "short": {
+  "cut": 33.6833,
+  "outro_start": 33.983,
+  "outro_end": 36.037,
+  "seconds": 36.916666666666664
+ }
+}

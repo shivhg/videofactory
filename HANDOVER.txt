@@ -1,0 +1,214 @@
+HANDOVER: from the old laptop to the new one
+Written 1 Dec 2026 by Claude, in the last session on the old laptop, at the owner's request.
+
+For the Claude session on the new laptop: read this once, after CLAUDE.md. Move each item into the
+file where it belongs (named at each item), then delete this file. It holds no secret. The owner
+asked for it to be committed with the rest, so it is in the repository until it has been folded in.
+
+The owner works only on the new laptop from now on. The old laptop's folder was removed on 1 Dec
+2026 after this was pushed.
+
+Git on the new laptop: the folder there was copied before this commit, so it holds the same work
+as uncommitted changes. Do not pull over it. Run `git fetch`, then `git diff --stat
+origin/comedy-e01-picture` (it should show at most this file and files changed on the new laptop
+since the copy), then `git reset origin/comedy-e01-picture` (a plain reset, not --hard: it moves
+the branch and leaves every file in the folder as it is).
+
+
+1. FIRST STEPS ON THE NEW LAPTOP
+--------------------------------
+1. Read CLAUDE.md and follow "Start here, every session".
+2. Run: tools/.venv/bin/python tools/factory.py doctor
+   If the Python environments do not start (they are tied to the old laptop's folder path), rebuild
+   them as "Setting up a Mac" in FACTORY.md says, from tools/requirements/.
+3. These live outside the folder and did not travel:
+   - Blender 5.3 (/Applications/Blender.app), ffmpeg (Homebrew), Google Chrome (draws the captions).
+   - The IndicF5 voice model, in the Hugging Face cache in the home folder. The owner signs in to
+     Hugging Face in their own Terminal for the download. Voice and music runs are then done with
+     HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1, so nothing is sent out.
+   - The SSH key and SSH settings that let this folder push to GitHub as the owner. Pushing will
+     not work until the owner sets that up on the new laptop.
+   - Claude's memory notes (section 6 below repeats what they held).
+4. Ask before any download. Never use a token or password from a chat.
+5. Tell the owner in a few plain sentences where both series stand and what is pending.
+
+
+2. WHERE THINGS STAND (1 Dec 2026)
+----------------------------------
+Minchu
+- e01_bus_and_bridge: FINAL. Not posted. The owner has not yet picked its music (sound.json or
+  sound_b.json).
+- e02_kite_in_tree: draft 1, staged by the kit alone. Wide film and tall Short are in its build/.
+  Script written by Claude, NOT approved by the owner. Open faults: row 130 of series/CORRECTIONS.md.
+
+Sukha Samsara Apartments (the comedy)
+- e01_kitty_party: script and voices approved; draft 4 of the picture is rendered and measures 0.
+  The owner has not said anything about draft 4 yet. Open look faults: row 125.
+- e02_morning_walk: draft 1, staged by the kit alone, measures 0 on every count.
+  Script written by Claude, NOT approved by the owner.
+- t01_auto_kitty and t02_diet are trials of the automatic staging, not episodes. t01's script.json,
+  timeline.json and voice are links to e01's. Check that they survived the copy; if not, t01 can be
+  deleted, it has done its job.
+
+Git
+- Branch comedy-e01-picture. The night of 30 Nov and the morning of 1 Dec were committed and pushed
+  in one commit on 1 Dec, at the owner's request, after a scan for secrets. The repo is public:
+  commit and push only when the owner asks, and scan for secrets first. key.txt is a secret.
+- Not in git, so only in the copied folder: key.txt, the two Python environments, tools/ext (the
+  music model and its weights, about 11 GB), build frames and silent films, and assessment/.
+- Asked of the owner and not answered: merge comedy-e01-picture into main?
+
+
+3. WAITING ON THE OWNER
+-----------------------
+- Watch and listen to: comedy e02, Minchu e02 (wide and Short), comedy e01 draft 4.
+- Hear the comedy's series music (series/sukha_samsara/music/kitty_party.wav). It was made while
+  the owner slept and has never been judged. Claude cannot hear.
+- Hear the faster voices: series/sukha_samsara/e01_kitty_party/build/voice_speed_compare.wav has
+  four lines, each four ways (approved; 16 steps; 5-second sample at 16 steps; 5-second sample at
+  32 steps). The factory now uses 16 steps by default. Nobody has confirmed by ear that 16 steps
+  sounds as good as the approved 32.
+- Say which Minchu music to keep, so it can become the series' music (see 4.3).
+- Older questions never answered: the config-inheritance design, textures, elbows (row 79), and
+  whether the fresh picture review runs only on a draft about to be approved (Claude has been
+  working that way since 30 Nov; it is an assumption, not an approval).
+
+
+4. NOT YET IN THE RECORDS, OR NOT YET DONE
+------------------------------------------
+Each item says where it should go.
+
+4.1 Both BACKLOG.md files are stale.
+    Comedy e02 (the 5 a.m. walk) was a new idea, not a backlog row. Minchu e02 (kite in a tree) is a
+    variant of Minchu backlog row 5 (kite on an electric pole). Update both files.
+
+4.2 CLAUDE.md, "Where things are".
+    The kit's row does not name the new builders tree() and kite(). The auto_stage row still says
+    it stages "a talk"; it now also does the park, flying in, things and beams of light.
+    The docstring at the top of tools/blender/auto_stage.py still says "a row curved open to us";
+    the row has been straight since 30 Nov.
+
+4.3 Minchu has no series music setting.
+    Minchu e02's sound.json names episode 1's music by its path. The comedy does this properly:
+    series.json "music", laid under every episode by mix_episode.py. Once the owner picks the
+    Minchu music, give series/minchu a series.json with only "music" (settings_of() in factory.py
+    merges it over the defaults) and take the music out of e02's sound.json.
+
+4.4 `factory.py new` copies the last episode's sound.json.
+    For Minchu that copied episode 1's bus, horn and chase music into e02; Claude rewrote the file
+    by hand. Fix in the factory: a new staged episode should start with a sound.json holding only
+    the hits the staging can produce. auto_stage.py writes two moments into events.json: "whoosh"
+    (a flier coming down) and "sparkle" (each beam). Better still, name the default hits for those
+    two moments once per series, as the music is.
+
+4.5 The 5-second voice samples were lost with the old laptop's temp folder.
+    Measured on 30 Nov: cutting each IndicF5 voice sample to its first 5 seconds halves the voice
+    time again (about 80 s instead of about 176 s for a 54-second film). Not made the rule, because
+    the owner has not heard it. To remake: cut the first 5.02 s of each of
+    assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav, indicf5_KAN_F_HAPPY_young.wav and
+    indicf5_KAN_F_HAPPY_older.wav. The words spoken in those 5 seconds, the same for all three:
+        ನಮ್‌ ಫ್ರಿಜ್ಜಲ್ಲಿ  ಕೂಲಿಂಗ್‌ ಸಮಸ್ಯೆ ಆಗಿ ನಾನ್‌ ಭಾಳ ದಿನದಿಂದ ಒದ್ದಾಡ್ತಿದ್ದೆ,
+    Keep them in assets/voices/samples/ next time, not in a temp folder.
+
+4.6 Things the stage places are not kept clear of hands, and are not measured.
+    In Minchu e02 Chukki's arm reaches into the tree trunk at 10 s. The hand guard and
+    check_scene.py know only people and the dog. A tree, a table or a post placed by "things"
+    should be a solid for both.
+
+4.7 The hand guard flips on children.
+    A child's raised arm can turn 34 to 63 degrees in one frame (row 130). The guard chooses
+    between two ways round a big head or plaits, and the choice changes from frame to frame.
+    It needs to hold its choice. Until then, "cheer" on Chukki jerks; "hold_high" does not.
+
+4.8 The scene check counts far lamp posts.
+    A bridge lamp post 50 m away, three pixels wide, counts as "growing out of a head". Claude's
+    view: it should count only when the post is wide enough on screen to be seen. This is a change
+    to a check, so ask the owner or at least log it before changing.
+
+4.9 Small things known and not fixed.
+    - Wide shots of three people are small on a phone (automatic staging).
+    - In a very close shot the caption can sit over a chin. Planned and not done: the close-up
+      distance in auto_stage.py single(), 1.4 m, to 1.7 m.
+    - The wide film of Minchu e02 opens too close: the kite is out of the first shot. The staging's
+      framing was tuned for the tall shape only.
+    - Chukki's mirror is at Minchu's face while her beam points at him (26.7 s).
+    - Comedy e02: lines L3, L8, L12 and L13 are 3.4 s; the caption limit is 3.2 s.
+    - Trial t02: line L2 is 3.6 s.
+    - Comedy e01's sound report lists second 28 as silent. Never looked into.
+    - The automatic staging cannot yet do: vehicles, chases, a walk in the middle of a line, props
+      other than a cup, things of light other than a beam (a bridge, a net).
+
+
+5. HOW TO MAKE A VIDEO FAST (what worked on 1 Dec)
+--------------------------------------------------
+The owner accepted about 10 minutes for a new video: "this is fine it took 10 min we are good with
+this". The comedy episode took: idea and script 2 min, voices 3, cold-read fixes and re-recording 2,
+check, film, mix and check 2.5.
+
+1. factory.py new <series> eNN_name. The scene.py it gives is the automatic staging; do not write
+   a scene by hand for a talk or a simple rescue.
+2. Write script.json with its "stage" and a "do" (and "to") on each line. FACTORY.md, "The kit
+   stages a scene", lists the words. Keep every line under 3.2 s when spoken: about 8 words.
+3. Start the voices and the cold script read at the same moment. The read takes a minute, the
+   voices three. Apply the reader's fixes, run voices again: only changed lines are re-recorded.
+4. Run check_scene.py before rendering (15 to 20 s). Fix what it finds by changing a stage word or
+   a rule in auto_stage.py, and measure again. Render only when it reads 0, or when what is left
+   is logged.
+5. factory.py film, mix, check. Then look at a sheet of frames yourself before telling the owner.
+6. Show the owner the video the moment it exists, before starting anything else. On 1 Dec the
+   owner asked "where are we again this too long" when the second video ran 15 minutes longer
+   with nothing new to watch.
+7. If a script needs something the staging cannot do yet, say so first and say what it will cost
+   in time. Teaching the staging to fly, place a tree and draw light took about 15 minutes, once.
+
+Traps met on 1 Dec:
+- Do not edit auto_stage.py or minchu_kit.py while a film is rendering. The six Blenders read the
+  code when they start, and a crashed part starts again later with whatever is on disk.
+- A change to a staging rule changes every staged episode. After any change to auto_stage.py, run
+  check_scene.py on every staged episode again (comedy e02, Minchu e02, t01, t02), and render again
+  any whose shot list changed. The staging prints its shot list as a line starting "STAGED shots:".
+  Claude did not re-check t01 and t02 after the 1 Dec changes; they may no longer read 0.
+- Gestures in FAST (flap, wave, fist_pump, arms_up, scared) are played at 0.7 strength; arms_up at
+  0.7 is an arm out sideways, which needs a wider picture.
+- To find out why the check flags something, load the scene in Blender from a small script (import
+  the scene.py with importlib, with "--" and "--tall" on the command line), call set_frame(f), and
+  project the parts with world_to_camera_view. Two such scripts found three faults in minutes.
+
+
+6. WHAT CLAUDE'S MEMORY HELD (it did not travel)
+------------------------------------------------
+Most of this is already in CLAUDE.md, FACTORY.md and under "Keep" in series/CORRECTIONS.md. It is
+here so the new session can check that nothing is missing, and save its own memory notes.
+
+- The owner counts the hours each video costs, and once said they might give up if a video takes
+  two hours. Report progress in time. Say early what is one-time and what is per video.
+- Build the framework, not the film. Every fix goes into the lowest shared layer where it is true
+  (factory defaults, then the kit: kinds, characters, gestures; then the series; then the episode).
+  Nothing is copied from one episode or series to another. The owner has had to repeat this many
+  times and is tired of repeating it: do it by default, and say in one line which layer each fix
+  went into.
+- Track corrections every generation: every fault from anyone gets a row and a guard in
+  series/CORRECTIONS.md; the scoreboard shows whether each episode is better than the last.
+- Low resource only: free tools that are light on a 24 GB Mac. Give the download size and ask
+  before adding anything. FLUX.2 [klein], Kimodo and HY-Motion were ruled out for size.
+- The owner's taste in a Minchu script: dialogue-led, the one in danger speaks first, Kitti says
+  to call, Chukki calls through her magic mirror, punch lines, the chant. The owner judges a film
+  first by what the characters say, and reacts best to a finished draft.
+- Voices the owner chose: Microsoft's Gagan for the boys and the driver (made with edge-tts, which
+  sends the line's text to Microsoft), the IndicF5 Kannada woman for the narrator and the women.
+  The owner dislikes the Mac's Soumya voice, Microsoft's Sapna, and the Indic Parler-TTS voice from
+  their older project.
+- Script language: everyday spoken Bengaluru Kannada with the English words people really use
+  (bus, brake, bridge), never book Kannada. Shanta alone speaks North Karnataka Kannada.
+- The older AI-video line (Higgsfield, Wan, Seedance) is history. Paid services are not used.
+- How the owner likes answers: the answer first, short full sentences, plain words, at most one
+  question, a recommendation.
+
+Security, all still in force:
+- key.txt is the Higgsfield API key: never print it, copy it or commit it.
+- Never use a token or password pasted into a chat. The owner signs in to every service themselves.
+- The owner's email and personal details are private: never put them in requests to outside
+  services. Commits in this repo use the owner's GitHub no-reply address (set in .git/config);
+  leave the global git and SSH settings alone.
+- Posting to YouTube or Instagram needs the owner's yes each time, and the owner signs in.
+- A real person's voice recording is used only with that person's agreement.

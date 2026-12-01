@@ -1,0 +1,62 @@
+{
+ "L1": {
+  "text": "ವಿಮಲಾ, ಡಯಟ್ ಶುರು ಮಾಡಿದ್ಯಾ?",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L2": {
+  "text": "ಹೌದು ಪದ್ಮಾ! ಡಾಕ್ಟರ್ ಹೇಳಿದ್ರು, ಎಣ್ಣೆ ತಿಂಡಿ ಬಿಡಿ ಅಂತ.",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L3": {
+  "text": "ಮತ್ತೆ... ಕೈಯಲ್ಲಿ ಬೋಂಡಾ ಯಾಕೆ?",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L4": {
+  "text": "ಇದಾ? ಇದು ನಂದಲ್ಲ, ಡಾಕ್ಟರ್‌ಗೆ ಪಾರ್ಸಲ್!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L5": {
+  "text": "ಡಾಕ್ಟರ್‌ಗಾ? ಅರ್ಧ ತಿಂದಿದ್ಯಲ್ಲಾ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L6": {
+  "text": "ಟೇಸ್ಟ್ ಚೆಕ್ ಮಾಡ್ದೆ ಅಷ್ಟೇ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_bundled_PAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ }
+}

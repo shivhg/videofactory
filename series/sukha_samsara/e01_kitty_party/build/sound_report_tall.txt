@@ -1,25 +1,26 @@
+music    0.00 to  54.96  music/kitty_party.wav
 
 voice against everything else, line by line (above about 8 dB the words should be clear):
-  L1   padma       0.20-  3.57  voice is 160.9 dB above the rest
-  L2   padma       3.92-  6.24  voice is 162.4 dB above the rest
-  L3   shanta      7.04-  9.27  voice is 161.0 dB above the rest
-  L4   padma       9.62- 10.77  voice is 161.8 dB above the rest
-  L4a  shanta     11.22- 12.56  voice is 162.1 dB above the rest
-  L5   saroja     13.36- 16.05  voice is 160.7 dB above the rest
-  L6   saroja     16.45- 17.47  voice is 161.8 dB above the rest
-  L6a  saroja     17.77- 21.01  voice is 161.7 dB above the rest
-  L6b  padma      21.36- 23.28  voice is 162.2 dB above the rest
-  L7   padma      24.08- 26.02  voice is 162.0 dB above the rest
-  L8   padma_saroja  26.46- 27.84  voice is 162.1 dB above the rest
-  L9   shanta     29.02- 31.43  voice is 162.3 dB above the rest
-  L10  padma      31.89- 34.69  voice is 161.6 dB above the rest
-  L11  shanta     35.34- 38.73  voice is 161.7 dB above the rest
-  L12  saroja     39.02- 41.83  voice is 161.1 dB above the rest
-  L12a shanta     42.33- 44.84  voice is 160.8 dB above the rest
-  L13  shanta     45.73- 47.84  voice is 161.6 dB above the rest
-  L14  shanta     48.45- 49.40  voice is 161.9 dB above the rest
-  L15  padma_saroja  49.65- 51.03  voice is 162.0 dB above the rest
-  L16  shanta     52.23- 53.67  voice is 162.1 dB above the rest
-loudness second by second (dB): -22 -21 -20 -18 -19 -17 -24 -18 -22 -21 -19 -19 -21 -20 -29 -17 -22 -18 -17 -18 -23 -24 -17 -24 -20 -17 -21 -19 -180 -20 -18 -19 -20 -18 -20 -22 -19 -17 -20 -20 -20 -18 -20 -21 -20 -24 -22 -17 -23 -18 -18 -37 -19 -20
+  L1   padma       0.20-  3.57  voice is  18.0 dB above the rest
+  L2   padma       3.92-  6.24  voice is  22.7 dB above the rest
+  L3   shanta      7.04-  9.27  voice is  18.7 dB above the rest
+  L4   padma       9.62- 10.77  voice is  17.9 dB above the rest
+  L4a  shanta     11.22- 12.56  voice is  21.2 dB above the rest
+  L5   saroja     13.36- 16.05  voice is  13.8 dB above the rest
+  L6   saroja     16.45- 17.47  voice is  19.2 dB above the rest
+  L6a  saroja     17.77- 21.01  voice is  19.0 dB above the rest
+  L6b  padma      21.36- 23.28  voice is  20.2 dB above the rest
+  L7   padma      24.08- 26.02  voice is  19.0 dB above the rest
+  L8   padma_saroja  26.46- 27.84  voice is  65.6 dB above the rest
+  L9   shanta     29.02- 31.43  voice is  24.6 dB above the rest
+  L10  padma      31.89- 34.69  voice is  18.3 dB above the rest
+  L11  shanta     35.34- 38.73  voice is  19.0 dB above the rest
+  L12  saroja     39.02- 41.83  voice is  15.9 dB above the rest
+  L12a shanta     42.33- 44.84  voice is  16.8 dB above the rest
+  L13  shanta     45.73- 47.84  voice is  20.1 dB above the rest
+  L14  shanta     48.45- 49.40  voice is  19.3 dB above the rest
+  L15  padma_saroja  49.65- 51.03  voice is  19.4 dB above the rest
+  L16  shanta     52.23- 53.67  voice is  19.2 dB above the rest
+loudness second by second (dB): -22 -21 -20 -18 -19 -17 -23 -18 -22 -21 -19 -19 -21 -20 -26 -17 -22 -18 -17 -18 -23 -23 -17 -23 -20 -17 -21 -19 -76 -20 -18 -19 -20 -18 -19 -22 -19 -17 -20 -20 -20 -18 -20 -21 -20 -23 -22 -17 -23 -18 -18 -29 -19 -20
 silent seconds: [28]
-layers overall: voice -22.1 dB, music -180.0 dB, bus -180.0 dB, sounds -180.0 dB
+layers overall: voice -22.1 dB, music -30.5 dB, bus -180.0 dB, sounds -180.0 dB

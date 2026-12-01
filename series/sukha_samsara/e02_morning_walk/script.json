@@ -1,0 +1,223 @@
+{
+ "_note": [
+  "Written by Claude on 1 Dec 2026 at the owner's request ('do 1 new concept for both the series see how long it takes'). NOT yet approved by the owner: the joke and the Kannada need the owner's ears. Staged by the kit (auto_stage.py) from 'stage' and each line's 'do'.",
+  "Cold read (1 Dec 2026): the reader retold the joke correctly; its fixes are in (Shanta's North Karnataka forms, her name said in L7, L12 given to Padma alone, L15a added so 'only one piece' pays off)."
+ ],
+ "catch": "Padma and Saroja boast about the gear they bought for a 5 a.m. walk (shoes, then a smart watch), both from Shanta; neither has used it, and neither will wake up. Shanta sells them an alarm clock too ('only one piece'), then tells us nobody will walk, but her business is doing very well.",
+ "dress": {},
+ "title_kn": "ಐದು ಗಂಟೆ ವಾಕಿಂಗ್",
+ "title_en": "The 5 a.m. walk",
+ "title_lines": [
+  "ಐದು ಗಂಟೆ",
+  "ವಾಕಿಂಗ್"
+ ],
+ "badge": "ಒಂದೇ ಪೀಸ್!",
+ "title_size": 96,
+ "thumb_beat": "alarm",
+ "thumb_part": 0.5,
+ "stage": {
+  "set": "clubhouse",
+  "cast": [
+   "shanta",
+   "padma",
+   "saroja"
+  ]
+ },
+ "beats": [
+  {
+   "id": "gear",
+   "min": 2.0,
+   "shows": "THE THREE AT THE KITTY PARTY: PADMA SHOWS OFF, SAROJA TOPS HER, SHANTA WATCHES CALMLY",
+   "lines": [
+    {
+     "id": "L1",
+     "who": "padma",
+     "text": "ಸರೋಜಾ... ನಾಳೆಯಿಂದ ಬೆಳಿಗ್ಗೆ ಐದಕ್ಕೆ ವಾಕಿಂಗ್!",
+     "meaning": "Saroja... from tomorrow, walking at five in the morning!",
+     "do": "present",
+     "to": "saroja"
+    },
+    {
+     "id": "L2",
+     "who": "padma",
+     "text": "ಶಾಂತಾ ಹತ್ರ ಹೊಸ ಶೂಸ್ ತಗೊಂಡೆ! ನಾಲ್ಕು ಸಾವಿರ!",
+     "meaning": "I bought new shoes from Shanta! Four thousand!",
+     "gap": 0.25,
+     "do": "explain",
+     "to": "saroja"
+    },
+    {
+     "id": "L3",
+     "who": "saroja",
+     "text": "ಅಷ್ಟೇನಾ?... ನಾನು ಶಾಂತಾ ಹತ್ರ ಸ್ಮಾರ್ಟ್ ವಾಚ್ ತಗೊಂಡೆ!",
+     "meaning": "That's all?... I too bought a smart watch, from Shanta herself!",
+     "gap": 0.3,
+     "do": "flap",
+     "to": "padma"
+    },
+    {
+     "id": "L4",
+     "who": "saroja",
+     "text": "ಎಂಟು ಸಾವಿರ! ಹೆಜ್ಜೆ ಎಣಿಸುತ್ತೆ!",
+     "meaning": "Eight thousand! It counts steps!",
+     "gap": 0.2,
+     "do": "present",
+     "to": "padma"
+    }
+   ]
+  },
+  {
+   "id": "unused",
+   "lead": 0.3,
+   "min": 2.0,
+   "shows": "SHANTA ASKS HER QUIET QUESTION; THE TWO OWN UP",
+   "lines": [
+    {
+     "id": "L5",
+     "who": "shanta",
+     "text": "ಯವ್ವಾ! ಭಾಳ ಛಲೋ ಆತು ರೀ!",
+     "meaning": "Oh my! That's very good!",
+     "eyes": "wide"
+    },
+    {
+     "id": "L6",
+     "who": "shanta",
+     "text": "ಈತನಕ ಎಷ್ಟ ಹೆಜ್ಜಿ ನಡದೀರಿ ರೀ?",
+     "meaning": "How many steps have you walked so far?",
+     "gap": 0.3,
+     "do": "explain",
+     "to": "saroja"
+    },
+    {
+     "id": "L7",
+     "who": "saroja",
+     "text": "ಅಯ್ಯೋ ಶಾಂತಾ... ಇನ್ನೂ ಬಾಕ್ಸೇ ಓಪನ್ ಮಾಡಿಲ್ಲ!",
+     "meaning": "Oh Shanta... I haven't even opened the box yet!",
+     "gap": 0.4,
+     "do": "shrug",
+     "to": "shanta"
+    },
+    {
+     "id": "L8",
+     "who": "padma",
+     "text": "ನನ್ನ ಶೂಸ್ ಕೂಡ ಹಾಕಿಲ್ಲ... ಹಾಕಿದ್ರೆ ಕೊಳೆ ಆಗುತ್ತಲ್ಲಾ!",
+     "meaning": "I haven't worn my shoes either... if I wear them they'll get dirty!",
+     "gap": 0.25,
+     "do": "stop",
+     "to": "shanta"
+    }
+   ]
+  },
+  {
+   "id": "who_wakes",
+   "lead": 0.4,
+   "min": 2.0,
+   "shows": "SHANTA ASKS WHO WILL WAKE THEM; EACH POINTS AT THE OTHER",
+   "lines": [
+    {
+     "id": "L9",
+     "who": "shanta",
+     "text": "ಅಲ್ರೀ... ನಾಳಿ ಐದಕ್ಕ ನಿಮ್ಮನ್ನ ಯಾರ ಎಬ್ಬಸ್ತಾರ?",
+     "meaning": "But tell me... who will wake you at five tomorrow?",
+     "do": "explain",
+     "to": "padma"
+    },
+    {
+     "id": "L10",
+     "who": "padma",
+     "text": "ಸರೋಜಾ ಫೋನ್ ಮಾಡ್ತಾಳೆ!",
+     "meaning": "Saroja will phone me!",
+     "gap": 0.25,
+     "do": "present",
+     "to": "shanta"
+    },
+    {
+     "id": "L11",
+     "who": "saroja",
+     "text": "ನಾನಾ? ನಾನು ಏಳೋದೇ ಎಂಟು ಗಂಟೆಗೆ!",
+     "meaning": "Me? I only get up at eight!",
+     "gap": 0.2,
+     "do": "flap",
+     "mood": "cross",
+     "to": "padma",
+     "eyes": "wide"
+    },
+    {
+     "id": "L12",
+     "who": "padma",
+     "text": "ಅಯ್ಯಯ್ಯೋ ಸರೋಜಾ... ಹಾಗಾದ್ರೆ ನಮ್ಮನ್ನ ಎಬ್ಬಿಸೋರು ಯಾರು?",
+     "meaning": "Oh no, Saroja... then who will wake us?",
+     "gap": 0.3,
+     "do": "shrug",
+     "shock": true,
+     "to": "saroja"
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "lead": 0.6,
+   "min": 2.0,
+   "shows": "SHANTA, CALM, OFFERS AN ALARM CLOCK; THE TWO REACH FOR HER",
+   "lines": [
+    {
+     "id": "L13",
+     "who": "shanta",
+     "text": "ಚಿಂತಿ ಮಾಡಬ್ಯಾಡ ರೀ... ನನ್ನ ಕಡೆ ಅಲಾರಂ ಗಡಿಯಾರ ಐತಿ ರೀ.",
+     "meaning": "Don't worry... I have an alarm clock.",
+     "do": "calm_down"
+    },
+    {
+     "id": "L14",
+     "who": "shanta",
+     "text": "ಬರೀ ಐನೂರು ರೂಪಾಯಿ... ಒಂದೇ ಪೀಸ್ ಐತಿ!",
+     "meaning": "Just five hundred rupees... there is only one piece!",
+     "gap": 0.45,
+     "do": "hold_up"
+    },
+    {
+     "id": "L15",
+     "who": "padma_saroja",
+     "text": "ನಂಗೆ ಕೊಡಿ! ನಂಗೆ ಕೊಡಿ!",
+     "meaning": "Give it to me! Give it to me!",
+     "gap": 0.1,
+     "do": "reach_out",
+     "to": "shanta"
+    },
+    {
+     "id": "L15a",
+     "who": "shanta",
+     "text": "ಹಂಗಾರ ಇನ್ನೊಂದ ತರಸ್ತೀನಿ ರೀ... ಅದಕ್ಕ ಸಾವಿರ!",
+     "meaning": "Then I'll get one more... that one is a thousand!",
+     "gap": 0.3,
+     "do": "explain",
+     "to": "padma"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "lead": 0.9,
+   "pad": 1.2,
+   "shows": "SHANTA TURNS TO THE CAMERA AND SMILES",
+   "lines": [
+    {
+     "id": "L16",
+     "who": "shanta",
+     "text": "ವಾಕಿಂಗ್ ಯಾರೂ ಮಾಡಂಗಿಲ್ಲ ರೀ...",
+     "meaning": "Nobody is going to walk, you know...",
+     "to": "camera"
+    },
+    {
+     "id": "L17",
+     "who": "shanta",
+     "text": "ನನ್ನ ವ್ಯಾಪಾರ ಮಾತ್ರ ಭಾಳ ಛಲೋ ನಡದೈತಿ!",
+     "meaning": "Only my business is running very well!",
+     "gap": 0.5,
+     "to": "camera",
+     "do": "explain"
+    }
+   ]
+  }
+ ]
+}

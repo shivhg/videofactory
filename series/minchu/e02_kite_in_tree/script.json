@@ -1,0 +1,310 @@
+{
+ "_note": [
+  "Written by Claude on 1 Dec 2026 at the owner's request ('do 1 new concept for both the series see how long it takes'). NOT yet approved by the owner. Staged by the kit (auto_stage.py): 'stage' names the park, who stands where, Minchu flying in, the tree and the kite, and the two beams of light; each line has its 'do'.",
+  "Cold read (1 Dec 2026): the reader retold the story and lesson correctly; its fixes are in (the mirror named in L4, the light hand named by Minchu in L9, Kitti says the kite comes down, the lesson matches the story, the narrator opens)."
+ ],
+ "catch": "Kitti's kite is stuck high in a tree and he wants to climb for it; Chukki stops him because he would fall, and calls Minchu, who takes the light of her mirror, makes a long hand of light and brings the kite down. The lesson: do not climb high places, ask for help.",
+ "dress": {},
+ "title_kn": "ಗಾಳಿಪಟ ಮರದಲ್ಲಿ!",
+ "title_en": "The kite in the tree!",
+ "title_lines": [
+  "ಗಾಳಿಪಟ",
+  "ಮರದಲ್ಲಿ!"
+ ],
+ "badge": "ಮಿಂಚು ಬಂದ!",
+ "title_size": 84,
+ "thumb_beat": "weave",
+ "thumb_part": 0.6,
+ "short": {
+  "cut_after": "mirror",
+  "extra": 3.6,
+  "card": [
+   "ಮುಂದೆ ಏನಾಯ್ತು?",
+   "ಫುಲ್ ವಿಡಿಯೋ ನೋಡಿ!"
+  ],
+  "outro": {
+   "who": "narrator",
+   "text": "ಮುಂದೆ ಏನಾಯ್ತು? ಫುಲ್ ವಿಡಿಯೋ ನೋಡಿ!",
+   "meaning": "What happened next? Watch the full video!"
+  }
+ },
+ "stage": {
+  "set": "park",
+  "cast": [
+   "minchu",
+   "chukki",
+   "kitti"
+  ],
+  "places": {
+   "biscuit": [
+    -0.75,
+    -0.1
+   ]
+  },
+  "enter": {
+   "minchu": {
+    "line": "L7",
+    "how": "fly"
+   }
+  },
+  "things": {
+   "tree": {
+    "at": [
+     0.75,
+     1.6
+    ],
+    "height": 3.1
+   },
+   "kite": {
+    "at": [
+     0.62,
+     0.72,
+     3.05
+    ]
+   }
+  },
+  "beams": [
+   {
+    "from": "chukki",
+    "to": "minchu",
+    "at": "L8",
+    "until": "L10b",
+    "colour": "sunbeam"
+   },
+   {
+    "from": "minchu",
+    "to": "kite",
+    "at": "L10a",
+    "until": "L10b",
+    "brings": "kitti"
+   }
+  ],
+  "gap": 1.5
+ },
+ "beats": [
+  {
+   "id": "park",
+   "min": 2.4,
+   "pad": 0.3,
+   "shows": "THE PARK, EVERYONE",
+   "lines": [
+    {
+     "id": "L0",
+     "who": "narrator",
+     "text": "ಹೊನ್ನೂರಿನ ಪಾರ್ಕಲ್ಲಿ ಕಿಟ್ಟಿ ಗಾಳಿಪಟ ಹಾರಿಸ್ತಿದ್ದ!",
+     "meaning": "In Honnooru's park, Kitti was flying his kite!"
+    }
+   ]
+  },
+  {
+   "id": "kite_stuck",
+   "min": 2.4,
+   "pad": 0.35,
+   "shows": "THE PARK: KITTI AND CHUKKI UNDER A TREE, THE RED KITE CAUGHT IN ITS LEAVES; BISCUIT BESIDE THEM",
+   "lines": [
+    {
+     "id": "L1",
+     "who": "kitti",
+     "text": "ಅಯ್ಯೋ! ನನ್ನ ಗಾಳಿಪಟ ಮರದಲ್ಲಿ ಸಿಕ್ಕಿಕೊಂಡಿದೆ!",
+     "meaning": "Oh no! My kite is stuck in the tree!",
+     "do": "arms_up",
+     "to": "kite",
+     "see": "kite"
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "min": 2.4,
+   "pad": 0.35,
+   "shows": "KITTI WANTS TO CLIMB; CHUKKI STOPS HIM",
+   "lines": [
+    {
+     "id": "L2",
+     "who": "kitti",
+     "text": "ನಾನೇ ಮರ ಹತ್ತಿ ತಗೋತೀನಿ!",
+     "meaning": "I'll climb the tree and get it myself!",
+     "do": "fist_up",
+     "to": "chukki"
+    },
+    {
+     "id": "L3",
+     "who": "chukki",
+     "text": "ಬೇಡ ಕಿಟ್ಟಿ! ಮರ ತುಂಬಾ ಎತ್ತರ, ಬಿದ್ದುಬಿಡ್ತೀಯ!",
+     "meaning": "No, Kitti! The tree is very high, you will fall!",
+     "gap": 0.25,
+     "do": "stop",
+     "to": "kitti",
+     "mood": "cross"
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "min": 2.0,
+   "pad": 0.45,
+   "shows": "KITTI TELLS CHUKKI TO CALL; SHE HOLDS UP HER MIRROR; MINCHU ANSWERS FROM THE SKY",
+   "lines": [
+    {
+     "id": "L4",
+     "who": "kitti",
+     "text": "ಚುಕ್ಕಿ, ಮ್ಯಾಜಿಕ್ ಮಿರರ್ ತಗೊಂಡು ಮಿಂಚುನ ಕರಿ!",
+     "meaning": "Chukki, take your magic mirror and call Minchu!",
+     "do": "explain",
+     "to": "chukki"
+    },
+    {
+     "id": "L5",
+     "who": "chukki",
+     "text": "ಮಿಂಚೂ! ಬೇಗ ಬಾ! ಗಾಳಿಪಟ ಮರದಲ್ಲಿ ಸಿಕ್ಕಿಕೊಂಡಿದೆ!",
+     "meaning": "Minchu! Come quickly! The kite is stuck in the tree!",
+     "gap": 0.35,
+     "do": "hold_high",
+     "hand": -1,
+     "to": "camera"
+    },
+    {
+     "id": "L6",
+     "who": "minchu",
+     "text": "ಬಂದೆ ಚುಕ್ಕಿ!",
+     "meaning": "Coming, Chukki!",
+     "gap": 0.25,
+     "to": "chukki"
+    }
+   ]
+  },
+  {
+   "id": "arrive",
+   "min": 2.2,
+   "pad": 0.5,
+   "lead": 1.2,
+   "shows": "MINCHU FLIES DOWN AND LANDS BESIDE CHUKKI",
+   "lines": [
+    {
+     "id": "L7",
+     "who": "minchu",
+     "text": "ಮಿಂಚು ಬಂದ!",
+     "meaning": "Minchu is here!",
+     "do": "fist_up",
+     "to": "chukki"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "min": 3.2,
+   "pad": 0.45,
+   "lead": 0.35,
+   "shows": "CHUKKI SENDS HER MIRROR'S LIGHT TO MINCHU",
+   "lines": [
+    {
+     "id": "L8",
+     "who": "chukki",
+     "text": "ಮಿಂಚು, ನನ್ನ ಮಿರರ್ ಲೈಟ್ ಹಿಡ್ಕೋ!",
+     "meaning": "Minchu, catch the light from my mirror!",
+     "to": "minchu"
+    },
+    {
+     "id": "L9",
+     "who": "minchu",
+     "text": "ಸೂಪರ್ ಚುಕ್ಕಿ! ಈಗ ನೋಡಿ, ಬೆಳಕಿನ ಉದ್ದ ಕೈ!",
+     "meaning": "Super, Chukki! Now watch: a long hand of light!",
+     "gap": 0.6,
+     "to": "chukki"
+    }
+   ]
+  },
+  {
+   "id": "weave",
+   "min": 4.6,
+   "pad": 0.5,
+   "shows": "A LONG HAND OF LIGHT GROWS FROM MINCHU TO THE KITE AND BRINGS IT DOWN INTO KITTI'S HAND",
+   "lines": [
+    {
+     "id": "L10a",
+     "who": "narrator",
+     "text": "ಮಿಂಚು ಬೆಳಕಿನಿಂದ ಉದ್ದ ಕೈ ಮಾಡಿಬಿಟ್ಟ!",
+     "meaning": "Minchu made a long hand out of light!",
+     "see": "kite"
+    },
+    {
+     "id": "L10b",
+     "who": "kitti",
+     "text": "ನೋಡು ನೋಡು! ಗಾಳಿಪಟ ಕೆಳಗೆ ಬರ್ತಿದೆ!",
+     "meaning": "Look, look! The kite is coming down!",
+     "gap": 0.8,
+     "see": "kite",
+     "to": "kite"
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "min": 2.6,
+   "pad": 0.4,
+   "lead": 0.3,
+   "shows": "KITTI HOLDS UP HIS KITE",
+   "lines": [
+    {
+     "id": "L11",
+     "who": "kitti",
+     "text": "ಥ್ಯಾಂಕ್ ಯೂ ಮಿಂಚು! ನನ್ನ ಗಾಳಿಪಟ ಸಿಕ್ತು!",
+     "meaning": "Thank you, Minchu! I got my kite back!",
+     "do": "hold_up",
+     "hand": 1,
+     "to": "minchu"
+    }
+   ]
+  },
+  {
+   "id": "kitti_hero",
+   "min": 2.6,
+   "pad": 0.4,
+   "shows": "KITTI BOASTS; CHUKKI GIGGLES",
+   "lines": [
+    {
+     "id": "L12",
+     "who": "kitti",
+     "text": "ನಾನು ಹತ್ತಿದ್ದಿದ್ರೆ ಇನ್ನೂ ಬೇಗ ತರ್ತಿದ್ದೆ!",
+     "meaning": "If I had climbed, I would have got it even faster!",
+     "do": "fist_up",
+     "hand": -1,
+     "to": "chukki"
+    },
+    {
+     "id": "L13",
+     "who": "chukki",
+     "text": "ಹೌದು ಹೌದು! ಬಿದ್ದು ಅಳ್ತಾ ಕೂತಿರ್ತಿದ್ದೆ ನೀನು!",
+     "meaning": "Yes, yes! You would have fallen and sat there crying!",
+     "gap": 0.2,
+     "do": "hand_to_mouth",
+     "to": "kitti"
+    }
+   ]
+  },
+  {
+   "id": "lesson",
+   "min": 4.0,
+   "pad": 1.3,
+   "lead": 0.4,
+   "shows": "ALL THE FRIENDS TOGETHER, CHEERING",
+   "lines": [
+    {
+     "id": "L14",
+     "who": "narrator",
+     "text": "ಎತ್ತರದ ಮರ ಹತ್ತಬೇಡಿ, ಸಹಾಯ ಕೇಳಿ!",
+     "meaning": "Do not climb tall trees; ask for help!"
+    },
+    {
+     "id": "L15",
+     "who": "everyone",
+     "text": "ಮಿಂಚು ಬಂದ! ಖುಷಿ ತಂದ!",
+     "meaning": "Minchu came! He brought joy!",
+     "gap": 0.45,
+     "do": "hold_high",
+     "to": "camera"
+    }
+   ]
+  }
+ ]
+}

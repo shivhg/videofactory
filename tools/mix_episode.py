@@ -19,13 +19,17 @@ FF, SR = "/opt/homebrew/bin/ffmpeg", 48000
 ep, shape = os.path.abspath(sys.argv[1]), (sys.argv[2] if len(sys.argv) > 2 else "wide")
 TL = json.load(open(os.path.join(ep, "timeline.json"), encoding="utf-8")); EV = json.load(open(os.path.join(ep, "events.json")))
 PLAN_FILE = sys.argv[3] if len(sys.argv) > 3 else "sound.json"; TAG = os.path.splitext(PLAN_FILE)[0]
-PLAN = json.load(open(os.path.join(ep, PLAN_FILE), encoding="utf-8"))
+PLAN = json.load(open(os.path.join(ep, PLAN_FILE), encoding="utf-8")) if os.path.exists(os.path.join(ep, PLAN_FILE)) else {}
+SERIES_DIR = os.path.dirname(ep); SERIES = os.path.join(SERIES_DIR, "series.json")
+SERIES = json.load(open(SERIES, encoding="utf-8")) if os.path.exists(SERIES) else {}
+if "music" not in PLAN: PLAN["music"] = SERIES.get("music", [])   # a series' music is made once (series.json "music", files in
+                                                            # series/<name>/music/); an episode names music only to differ
 SHORT = TL.get("short") if shape == "tall" else None        # the tall Short stops at a cliffhanger, then a card with one line
 END = SHORT["seconds"] if SHORT else TL["seconds"]; CUT = SHORT["cut"] if SHORT else END; N = int(END * SR)
 beat_start = {b["id"]: b["start"] for b in TL["beats"]}
 
 def load(path, skip=0.0, length=None):
-    p = path if os.path.isabs(path) else (os.path.join(ep, path) if os.path.exists(os.path.join(ep, path)) else os.path.join(ROOT, path))
+    p = path if os.path.isabs(path) else next((q for q in (os.path.join(ep, path), os.path.join(SERIES_DIR, path)) if os.path.exists(q)), os.path.join(ROOT, path))
     assert os.path.exists(p), f"missing sound file: {path}"
     cmd = [FF, "-loglevel", "error", "-ss", str(skip)] + (["-t", str(length)] if length else []) + ["-i", p, "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"]
     return np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32).reshape(-1, 2).copy()
@@ -74,7 +78,11 @@ tracks = [m for m in PLAN.get("music", []) if when(m["at"]) < CUT]
 if SHORT: tracks.append({**PLAN["music"][-1], "at": CUT, "until": END, "fade_in": 0.1, "fade_out": 0.9})
 for m in tracks:
     t0, t1 = when(m["at"]), min(when(m.get("until", "end")), END if m["at"] == CUT else CUT)
-    a = load(m["file"], 0.0, t1 - t0); a *= 10 ** ((-20.0 - level(a)) / 20) * m.get("gain", 0.5)
+    a = load(m["file"], 0.0, t1 - t0); want, x = int((t1 - t0) * SR), SR // 20
+    while x < len(a) < want:                                 # a piece shorter than its stretch plays round again, the join
+        b = a[:want - len(a) + x].copy(); k = np.linspace(0, 1, x)[:, None]   # cross-faded over 50 ms
+        a = np.concatenate([a[:-x], a[-x:] * (1 - k) + b[:x] * k, b[x:]])
+    a *= 10 ** ((-20.0 - level(a)) / 20) * m.get("gain", 0.5)
     put(music, fade(a, m.get("fade_in", 0.02), m.get("fade_out", 0.3)), t0)
     report.append(f"music  {t0:6.2f} to {t1:6.2f}  {m['file']}")
 # the bus engine: a steady stretch of the recording, looped, as loud as the bus is near and fast

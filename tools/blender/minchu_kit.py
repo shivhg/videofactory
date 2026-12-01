@@ -418,6 +418,8 @@ def _saree(name, root, P, saree, border, blouse, **_):
                         + [(sx * 0.366, y, 0.09, "x") for sx in (-1, 1) for y in (-0.15, -0.05, 0.05, 0.15)]
                         + [(x, 0.203, 0.67, "y") for x in (0.10, 0.18, 0.26)], root)
     for sx in (-1, 1): box(f"{name}_sleeve{sx}", (0.22, 0.24, 0.20), (0, 0, -0.10), blouse, P[f"arm{sx}"], 0.04)
+    P["stride"] = 0.30                                        # short steps under a long skirt: at 0.55 m a leg and a bare
+                                                              # foot came out through the front of it at every step (row 124)
     return cloth, SAREE + [PLEATS, DRAPE]
 
 def _churidar(name, root, P, kurta, trim, pants, dupatta, **_):
@@ -583,6 +585,26 @@ def flask(name, loc, parent=None):
     tube(f"{name}_cap", 0.055, 0.06, (0, 0, 0.18), "dark", f)
     return f
 
+def tree(name, loc, height=2.3, parent=None):
+    """A small park tree standing at loc: a trunk and three balls of leaves, low enough to share a picture with
+    children. Returns its root."""
+    root = empty(name, loc, parent)
+    tube(f"{name}_trunk", 0.2, height, (0, 0, height / 2), "trunk", root)
+    for j, (dx, dy, dz, r) in enumerate(((0.0, 0.0, 0.75, 1.0), (-0.55, 0.1, 0.35, 0.8), (0.55, -0.05, 0.4, 0.85))):
+        ball(f"{name}_leaf{j}", r, (dx, dy, height + dz), ("tree", "tree2")[j % 2], root)
+    return root
+
+def kite(name, loc, parent=None, size=0.5):
+    """A paper kite, its middle at loc: a red diamond standing up, flat toward the cameras (-Y), a gold cross of sticks
+    and a short tail. Returns its root."""
+    root = empty(name, loc, parent)
+    box(f"{name}_paper", (size, 0.02, size), (0, 0, 0), "red", root).rotation_euler = (0, math.pi / 4, 0)
+    d = size * 2 ** 0.5
+    box(f"{name}_stick", (0.03, 0.03, d), (0, -0.015, 0), "gold", root)
+    box(f"{name}_bow", (d, 0.03, 0.03), (0, -0.015, 0), "gold", root)
+    for k in range(3): box(f"{name}_tail{k}", (0.07, 0.02, 0.07), (0, 0, -d / 2 - 0.09 - 0.13 * k), ("gold", "red")[k % 2], root)
+    return root
+
 # ---- sky, sun, camera ----------------------------------------------------------------------------------------
 def sky_and_sun(samples=16):
     """A weak blue sky as fill light, a bright sky colour for the camera, a strong sun, and the Eevee settings. The sun
@@ -595,8 +617,11 @@ def sky_and_sun(samples=16):
         aim_sun(sun, -spread, up); sun.data.energy = energy
         other = bpy.data.objects.new("sun_right", bpy.data.lights.new("sun_right", "SUN")); sc.collection.objects.link(other)
         other.data.energy = energy; other.data.angle = sun.data.angle; aim_sun(other, spread, up)
-        try: other.data.use_shadow = False                  # one shadow under each figure, not two
-        except Exception: pass
+        floor = bpy.data.objects.new("floor_bounce", bpy.data.lights.new("floor_bounce", "SUN")); sc.collection.objects.link(floor)
+        floor.data.energy = 0.3 * energy; aim_sun(floor, 0.0, -25.0)    # a room's floor throws light back up: without it the
+        for lamp in (other, floor):                         # underside of a raised arm, which neither key reaches, was flat
+            try: lamp.data.use_shadow = False               # charcoal grey from the blue sky alone (rows 120, 125)
+            except Exception: pass                          # (and one shadow under each figure, not two)
     w = bpy.data.worlds.new("sky"); sc.world = w
     try: w.use_nodes = True
     except Exception: pass
@@ -809,7 +834,7 @@ def _window(wall_y, wx, wz, ww, wh, t):
     for sx in (-1, 1): box(f"curtain{sx}", (0.42, 0.07, wh + 0.55), (wx + sx * (ww / 2 + 0.30), wall_y - 0.09, wz + 0.12), "curtain", bevel=0.03)
     return (wx, wz, ww, wh)
 
-def clubhouse_set(wall_y=4.0, table=(0.6, 2.7), window_x=-2.8, balloons=((-5.4, 2.9), (5.0, 2.8)), light=(50.0, 32.0, 2.0)):
+def clubhouse_set(wall_y=4.0, table=(0.6, 2.7), window_x=-2.8, balloons=((-5.4, 2.9), (5.0, 2.8)), light=(50.0, 32.0, 2.0), clock_x=3.4):
     """The clubhouse of Sukha Samsara Apartments: a tiled floor with a rug, a peach back wall with a window onto the
     garden, bunting, balloons and a clock, side walls, white plastic chairs, and a long table in a white cloth with a
     tea flask, cups, a cake and plates of bondas. The walls and the ceiling cast no shadow, so the sun (sky_and_sun())
@@ -845,7 +870,7 @@ def clubhouse_set(wall_y=4.0, table=(0.6, 2.7), window_x=-2.8, balloons=((-5.4, 
         for i, (dx, dz, c) in enumerate(((-0.22, 0.0, "flag_red"), (0.22, 0.05, "flag_blue"), (0.0, 0.36, "flag_yellow"))):
             ball(f"balloon{j}_{i}", 0.22, (bx + dx, wall_y - 0.30, bz + dz), c, squash=(1, 0.9, 1.18))["against_heads"] = "balloon"
             box(f"balloon_string{j}_{i}", (0.01, 0.01, 0.75), (bx + dx * 0.5, wall_y - 0.30, bz + dz - 0.62), "dark")
-    cx, cz = 3.4, 3.05                                                     # the clock, high up: ten past two
+    cx, cz = clock_x, 3.05                                                 # the clock, high up: ten past two
     for o in (tube("clock", 0.26, 0.05, (cx, wall_y - 0.03, cz), "white", axis="Y"), tube("clock_rim", 0.29, 0.04, (cx, wall_y - 0.015, cz), "dark", axis="Y")):
         o["against_heads"] = "clock"
     box("clock_minute", (0.02, 0.02, 0.20), (cx + 0.10 * math.sin(1.05), wall_y - 0.07, cz + 0.10 * math.cos(1.05)), "dark").rotation_euler = (0, 1.05, 0)
@@ -974,6 +999,14 @@ def eyes(parts, t, look=(0.0, 0.0), wide=0.0, blink=True):
         kaj.location = r[kaj.name] + Vector((0.0, 0.0, 0.012 * wide - 0.046 * shut))            # the lid line comes down to blink
         for b in e["brows"]: b.location = r[b.name] + Vector((0.0, 0.0, 0.025 * wide))
 
+def shake_head(t, a, b, amount=0.16, rate=1.6):
+    """A shake of the head from a to b seconds ("no", "what a cheat"), for gaze()'s turn: whole swings that grow from
+    still and die away to still. Slow enough for 24 pictures a second: at 2.2 swings a second, cut off by a fade, the
+    head moved in one frame three times as far as in the frames round it (check_scene.py's jerks, row 123)."""
+    if not a < t < b: return 0.0
+    u = (t - a) / (b - a)
+    return amount * math.sin(2 * math.pi * max(1, round((b - a) * rate)) * u) * math.sin(math.pi * u) ** 2
+
 def gaze(parts, p, t, nod=0.0, turn=0.0, wide=0.0, w=1.0, blink=True, head=0.55):
     """Look at point p (in the root's parent frame: the world for anyone standing on the floor), or along a chain of
     looks [p0, (p1, w1), (p2, w2), ...]: each later look takes over by its weight 0..1, and the change from one look to
@@ -1071,11 +1104,11 @@ class Voices:
     def during(self, t, who, ease=0.15):
         return max([smooth(t, v["start"] - ease, v["start"] + ease) * (1 - smooth(t, v["end"] - ease, v["end"] + ease))
                     for v in self.lines.values() if self.says(v["who"], who)] or [0.0])
-    def _floor(self, t, ease=0.3):
+    def _floor(self, t, ease=0.3, lag=0.0):
         order = sorted(self.lines.values(), key=lambda v: v["start"]); w = {}
         for i, v in enumerate(order):
             nxt = order[i + 1]["start"] if i + 1 < len(order) else 1e9
-            on = smooth(t, v["start"] - ease, v["start"]) * (1 - smooth(t, nxt - ease, nxt))
+            on = smooth(t, v["start"] - ease + lag, v["start"] + lag) * (1 - smooth(t, nxt - ease + lag, nxt + lag))
             for n in (self.groups.get(v["who"]) or [v["who"]]) if on > 0 else ():
                 if on > w.get(n, (0.0, 0.0))[0]: w[n] = (on, v["start"])
         return w
@@ -1083,12 +1116,14 @@ class Voices:
         """Who holds the floor at time t: {name: 0..1}, whoever is speaking or spoke last, until the next line starts (so
         nobody looks away in a pause), each change eased over `ease` seconds; a line said together counts for each."""
         return {n: x for n, (x, _) in self._floor(t, ease).items()}
-    def listen(self, t, me, heads, default):
+    def listen(self, t, me, heads, default, lag=0.0):
         """Where `me` looks while others talk, as a chain of looks for gaze(): at whoever holds the floor (speakers()),
         never at herself, and at `default` (a point: whom she is talking to) while she speaks or nobody else does. Whoever
         took the floor last comes last, so the look passes from one to the next. Add later looks to the chain:
-        listen(...) + [(point, weight), ...]. heads: {name: head point}."""
-        w = sorted(((s, n, x) for n, (x, s) in self._floor(t).items() if n != me and n in heads))
+        listen(...) + [(point, weight), ...]. heads: {name: head point}. lag: seconds after a line starts that heads
+        turn to it (0: they have turned as it starts; 0.35 with a cut just before each line, so no head is turning
+        across the cut)."""
+        w = sorted(((s, n, x) for n, (x, s) in self._floor(t, lag=lag).items() if n != me and n in heads))
         return [Vector(default)] + [(Vector(heads[n]), x) for s, n, x in w]
     def pieces(self, lid):
         import os, wave
@@ -1185,11 +1220,16 @@ def _free(sx, R, boxes, balls, pts, parts_=()):
     d0 = R @ Vector((0.0, 0.0, -1.0))
     for way in (push, Vector((sx * 0.55, -0.8, 0.2)).normalized(), Vector((0.0, -0.6, 0.8))):   # away, outward, upward
         turned = lambda k, way=way: d0.rotation_difference((d0 + way * k).normalized()).to_matrix() @ R
-        if _blocked(sx, turned(3.0), boxes, balls, pts, parts_) is not None: continue
+        free = lambda k: _blocked(sx, turned(k), boxes, balls, pts, parts_) is None
         lo, hi = 0.0, 3.0
+        if not free(3.0):                # only someone else stands at the far end of this way: a small turn along it may
+            if _blocked(sx, turned(3.0), boxes, [], pts, parts_) is not None: continue   # still free the arm, and beats the
+            hi = next((k for k in (0.125 * i for i in range(1, 9)) if free(k)), None)   # next way's big swing (a resting arm
+            if hi is None: continue                                                     # swung right forward for two frames,
+            lo = hi - 0.125                                                             # row 118)
         for _ in range(12):
             mid = (lo + hi) / 2
-            if _blocked(sx, turned(mid), boxes, balls, pts, parts_) is None: hi = mid
+            if free(mid): hi = mid
             else: lo = mid
         return turned(hi)              # the first way that works, in a fixed order, so the arm does not hop between ways
     return None
@@ -1381,7 +1421,7 @@ def walk_between(parts, a, b, t, t0, t1, step=0.55, ground=0.0, ease=(0.35, 0.4)
     with travel() (it sets off and slows down, never stops dead), the legs step with walk() so each planted foot stays
     on its spot, and the root is lowered as walk() says. Before t0 she stands at a, after t1 at b. The scene turns her
     (rotation_euler.z, usually turn_to(a, b) on the way). Returns (feet, speed 0..1 of her top speed) for swing_arms()."""
-    D = math.dist(a, b); u = travel(t, t0, t1, *ease)
+    D = math.dist(a, b); u = travel(t, t0, t1, *ease); step = min(step, parts.get("stride", step))   # (a saree's is short)
     drop, feet = walk(parts, D * u, D, step)
     parts["root"].location = (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, ground - drop)
     du = (travel(t + 0.02, t0, t1, *ease) - travel(t - 0.02, t0, t1, *ease)) / 0.04
@@ -1462,9 +1502,10 @@ def reach(parts, spot, heading, *layers):
     at their weights (as arms() takes them), for the hands those layers move: what a camera must show of her gesture
     (aim_group(also=...)). It poses her there; a scene's pose(t) puts everyone back each frame."""
     r = parts["root"]; r.location.x, r.location.y = spot[0], spot[1]; r.rotation_euler.z = heading
-    arms(parts, 0.0, *layers)
-    sides = {sx for l in layers for sx in (-1, 1) if l[1] > 0 and (len(l) < 3 or l[2] in (0, sx))}
-    return [where(parts[f"hand{sx}"]) for sx in sorted(sides)]
+    sides = {sx for l in layers for sx in (-1, 1) if l[1] > 0 and (len(l) < 3 or l[2] in (0, sx))}; out = []
+    for tt in (0.0, 0.25, 0.5, 0.75, 1.0, 1.3):                # a gesture moves (a shrug's hands go up and down): everywhere
+        arms(parts, tt, *layers); out += [where(parts[f"hand{sx}"]) for sx in sorted(sides)]   # the hand goes, not only
+    return out                                                  # where it starts (its top went out of a close shot)
 
 def look(cam, loc, target, lens=None):
     cam.location = loc; cam.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
@@ -1544,7 +1585,13 @@ class Episode:
                 print("STILL %.2f %s" % (t, render(f, os.path.join(self.stills, "t%06.2f.png" % t))), flush=True)
         elif self.frames:
             os.makedirs(self.frames, exist_ok=True)
-            for f in range(int(self.opt("--from", "1")), int(self.opt("--to", str(self.nf))) + 1):
-                render(f, os.path.join(self.frames, "f_%04d.png" % f))
+            # One run of frames, each posed as Blender steps to it: the very same pictures as a render call for every
+            # frame (compared pixel for pixel), in two thirds of the time (0.07 s a frame against 0.10; 30 Nov 2026).
+            def pose_now(scene, *_): set_frame(scene.frame_current)
+            bpy.app.handlers.frame_change_pre.append(pose_now)
+            self.sc.frame_start, self.sc.frame_end = int(self.opt("--from", "1")), int(self.opt("--to", str(self.nf)))
+            self.sc.render.filepath = os.path.join(self.frames, "f_"); self.sc.render.image_settings.compression = int(self.opt("--png", "15"))
+            bpy.ops.render.render(animation=True)
+            bpy.app.handlers.frame_change_pre.remove(pose_now)
             print("frames written:", self.frames)
         return ev

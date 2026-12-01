@@ -1,0 +1,38 @@
+{
+ "seconds": 54.9583,
+ "cuts": [
+  3.8333,
+  6.9167,
+  9.5,
+  11.125,
+  13.25,
+  16.3333,
+  17.6667,
+  28.9167,
+  31.7917,
+  35.25,
+  38.9167,
+  42.2083,
+  45.625,
+  48.3333,
+  49.5417
+ ],
+ "shots": [
+  "01_all_all",
+  "02_shanta_padma_two",
+  "03_shanta_single",
+  "04_shanta_padma_two",
+  "05_shanta_single",
+  "06_padma_saroja_two",
+  "07_saroja_close",
+  "08_all_all",
+  "09_shanta_single",
+  "10_all_all",
+  "11_shanta_single",
+  "12_saroja_close",
+  "13_shanta_single",
+  "14_all_all",
+  "15_shanta_single",
+  "16_all_all"
+ ]
+}

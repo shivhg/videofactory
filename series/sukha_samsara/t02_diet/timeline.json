@@ -1,0 +1,54 @@
+{
+ "fps": 24,
+ "seconds": 17.2917,
+ "beats": [
+  {
+   "id": "diet",
+   "start": 0.0,
+   "end": 6.625
+  },
+  {
+   "id": "parcel",
+   "start": 6.625,
+   "end": 17.2917
+  }
+ ],
+ "lines": {
+  "L1": {
+   "who": "padma",
+   "start": 0.2,
+   "end": 1.916,
+   "beat": "diet"
+  },
+  "L2": {
+   "who": "vimala",
+   "start": 2.716,
+   "end": 6.33,
+   "beat": "diet"
+  },
+  "L3": {
+   "who": "padma",
+   "start": 7.125,
+   "end": 9.226,
+   "beat": "parcel"
+  },
+  "L4": {
+   "who": "vimala",
+   "start": 9.676,
+   "end": 12.289,
+   "beat": "parcel"
+  },
+  "L5": {
+   "who": "padma",
+   "start": 12.739,
+   "end": 14.871,
+   "beat": "parcel"
+  },
+  "L6": {
+   "who": "vimala",
+   "start": 15.421,
+   "end": 16.98,
+   "beat": "parcel"
+  }
+ }
+}

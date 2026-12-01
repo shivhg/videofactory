@@ -1,0 +1,189 @@
+{
+ "L1": {
+  "text": "ಸರೋಜಾ... ನಾಳೆಯಿಂದ ಬೆಳಿಗ್ಗೆ ಐದಕ್ಕೆ ವಾಕಿಂಗ್!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L2": {
+  "text": "ಶಾಂತಾ ಹತ್ರ ಹೊಸ ಶೂಸ್ ತಗೊಂಡೆ! ನಾಲ್ಕು ಸಾವಿರ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L3": {
+  "text": "ಅಷ್ಟೇನಾ?... ನಾನು ಶಾಂತಾ ಹತ್ರ ಸ್ಮಾರ್ಟ್ ವಾಚ್ ತಗೊಂಡೆ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L4": {
+  "text": "ಎಂಟು ಸಾವಿರ! ಹೆಜ್ಜೆ ಎಣಿಸುತ್ತೆ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L5": {
+  "text": "ಯವ್ವಾ! ಭಾಳ ಛಲೋ ಆತು ರೀ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L6": {
+  "text": "ಈತನಕ ಎಷ್ಟ ಹೆಜ್ಜಿ ನಡದೀರಿ ರೀ?",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L7": {
+  "text": "ಅಯ್ಯೋ ಶಾಂತಾ... ಇನ್ನೂ ಬಾಕ್ಸೇ ಓಪನ್ ಮಾಡಿಲ್ಲ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L8": {
+  "text": "ನನ್ನ ಶೂಸ್ ಕೂಡ ಹಾಕಿಲ್ಲ... ಹಾಕಿದ್ರೆ ಕೊಳೆ ಆಗುತ್ತಲ್ಲಾ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L9": {
+  "text": "ಅಲ್ರೀ... ನಾಳಿ ಐದಕ್ಕ ನಿಮ್ಮನ್ನ ಯಾರ ಎಬ್ಬಸ್ತಾರ?",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L10": {
+  "text": "ಸರೋಜಾ ಫೋನ್ ಮಾಡ್ತಾಳೆ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L11": {
+  "text": "ನಾನಾ? ನಾನು ಏಳೋದೇ ಎಂಟು ಗಂಟೆಗೆ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L12": {
+  "text": "ಅಯ್ಯಯ್ಯೋ ಸರೋಜಾ... ಹಾಗಾದ್ರೆ ನಮ್ಮನ್ನ ಎಬ್ಬಿಸೋರು ಯಾರು?",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L13": {
+  "text": "ಚಿಂತಿ ಮಾಡಬ್ಯಾಡ ರೀ... ನನ್ನ ಕಡೆ ಅಲಾರಂ ಗಡಿಯಾರ ಐತಿ ರೀ.",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L14": {
+  "text": "ಬರೀ ಐನೂರು ರೂಪಾಯಿ... ಒಂದೇ ಪೀಸ್ ಐತಿ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L15": {
+  "text": "ನಂಗೆ ಕೊಡಿ! ನಂಗೆ ಕೊಡಿ!",
+  "spec": [
+   {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+   },
+   {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_young.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+   }
+  ],
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L16": {
+  "text": "ವಾಕಿಂಗ್ ಯಾರೂ ಮಾಡಂಗಿಲ್ಲ ರೀ...",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L17": {
+  "text": "ನನ್ನ ವ್ಯಾಪಾರ ಮಾತ್ರ ಭಾಳ ಛಲೋ ನಡದೈತಿ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L15a": {
+  "text": "ಹಂಗಾರ ಇನ್ನೊಂದ ತರಸ್ತೀನಿ ರೀ... ಅದಕ್ಕ ಸಾವಿರ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_older.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ }
+}

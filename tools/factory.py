@@ -20,7 +20,7 @@
 An episode folder holds: script.json (the lines), scene.py (the picture), sound.json (which music and sounds),
 and what the steps make: voice/, timeline.json, events.json, look/, build/ (films), assessment/.
 """
-import glob, json, os, re, shutil, subprocess, sys, time
+import glob, json, os, re, shutil, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BLENDER, FF = "/Applications/Blender.app/Contents/MacOS/Blender", "/opt/homebrew/bin/ffmpeg"
@@ -55,7 +55,8 @@ def settings_of(series_dir):
          # learned on the comedy and true of every series (the owner, 30 Nov 2026: the learning stays for all series): the cold
          # reader hears the lines without the picture notes; no long pause inside a line; an exact pause at every written
          # "...", even after one word; a beat before a new voice's first line
-         "read_by_ear": True, "max_pause": 0.35, "dots_pause": 0.45, "first_gap": 0.8}
+         "read_by_ear": True, "max_pause": 0.35, "dots_pause": 0.45, "first_gap": 0.8,
+         "steps": 16}                                       # the voice model's refinement steps: half its default 32, half the time
     f = os.path.join(series_dir, "series.json")
     return {**d, **(json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {})}
 
@@ -80,22 +81,25 @@ def captions(ep, tl, frame):
     cdir = os.path.join(ep, "build", f"captions_{w}"); os.makedirs(cdir, exist_ok=True)
     sc = json.load(open(os.path.join(ep, "script.json"), encoding="utf-8"))
     said = sorted(((tl["lines"][l["id"]]["start"], tl["lines"][l["id"]]["end"], l) for b in sc["beats"] for l in b["lines"]), key=lambda x: x[0])
-    out = []
+    out, pages = [], []
     for i, (a, b, line) in enumerate(said):
         png = os.path.join(cdir, line["id"] + ".png"); nxt = said[i + 1][0] if i + 1 < len(said) else b + 1.0
-        page_to_png(f'<!doctype html><html lang="kn"><meta charset="utf-8"><body style="margin:0;width:{w}px;height:{h}px;position:relative">'
+        pages.append((f'<!doctype html><html lang="kn"><meta charset="utf-8"><body style="margin:0;width:{w}px;height:{h}px;position:relative">'
                     f'<div style="position:absolute;left:8%;right:18%;bottom:41%;text-align:center;font-family:{FONT};font-weight:800;'
                     f'font-size:{round(w * 0.068)}px;line-height:1.25;color:#fff;-webkit-text-stroke:{max(2, round(w * 0.009))}px #1b0b3a;'
                     f'paint-order:stroke fill;text-shadow:0 {round(w * 0.006)}px {round(w * 0.012)}px rgba(0,0,0,.55)">{H.escape(line["text"])}</div>'
-                    f'</body></html>', png, w, h)
+                    f'</body></html>', png, w, h))
         out.append((png, a, min(b + 0.12, nxt)))
+    from concurrent.futures import ThreadPoolExecutor         # all the captions at once: one Chrome each took a second a line
+    with ThreadPoolExecutor(8) as pool: list(pool.map(lambda p: page_to_png(*p), pages))
     return out
 
 def page_to_png(html, out, w, h):
     """Kannada lettering is drawn by Chrome (ffmpeg here cannot draw text). The page background stays see-through."""
     page = out[:-4] + ".html"; open(page, "w", encoding="utf-8").write(html)
-    run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--default-background-color=00000000",
-         f"--window-size={w},{h}", f"--screenshot={out}", "file://" + page], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    with tempfile.TemporaryDirectory() as profile:         # its own profile, so several can draw at once
+        run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--default-background-color=00000000", f"--user-data-dir={profile}",
+             f"--window-size={w},{h}", f"--screenshot={out}", "file://" + page], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 if step == "status":
     for series in sorted(glob.glob(os.path.join(ROOT, "series", "*", ""))):
@@ -119,7 +123,7 @@ elif step == "voices":
     ep = episode()
     cfg = settings_of(os.path.dirname(ep))                  # how the series speaks: the longest pause in a line, a "..." pause
     run([PY_VOICE, os.path.join(ROOT, "tools/voices.py"), os.path.join(os.path.dirname(ep), "cast.json"), os.path.join(ep, "script.json")]
-        + [a for a in args[2:] if a != "--tall"] + [x for k in ("max_pause", "dots_pause", "first_gap") if cfg.get(k) for x in ("--" + k.replace("_", "-"), str(cfg[k]))], cwd=ROOT)
+        + [a for a in args[2:] if a != "--tall"] + [x for k in ("max_pause", "dots_pause", "first_gap", "steps") if cfg.get(k) for x in ("--" + k.replace("_", "-"), str(cfg[k]))], cwd=ROOT)
     tl = json.load(open(os.path.join(ep, "timeline.json"), encoding="utf-8"))
     if cfg.get("max_line_seconds"):                         # a caption has to be read while its line is spoken
         long = [f"{k} {v['end'] - v['start']:.2f} s" for k, v in tl["lines"].items() if v["end"] - v["start"] > cfg["max_line_seconds"]]
@@ -154,17 +158,22 @@ elif step == "film":
     ep = episode(); tl = json.load(open(os.path.join(ep, "timeline.json"))); nf = int(tl["fps"] * tl["seconds"])
     short = tl.get("short") if flag("--tall") else None
     if short: nf = int(round(tl["fps"] * short["cut"]))     # the Short stops at its cliffhanger; a card follows
-    jobs, scale, samples = int(opt("--jobs", "3")), opt("--scale", "67"), opt("--samples", "16")
+    jobs, scale, samples = int(opt("--jobs", "6")), opt("--scale", "67"), opt("--samples", "4")   # measured 30 Nov 2026: a minute
+                                                            # of film in 50 s (3 jobs and 16 samples took 160 s)
     frames = os.path.join(ep, "build", f"frames_{shape()}_{scale}"); os.makedirs(frames, exist_ok=True)
     t0 = time.time(); procs = []
     if not flag("--join"):                                  # --join: the frames are already there, only make the film
         for old in glob.glob(os.path.join(frames, "*.png")): os.remove(old)
-    for j in range(0 if flag("--join") else jobs):                                   # several Blenders at once, each making its own run of frames
+    def part(j, n=""):
         a, b = 1 + j * nf // jobs, (j + 1) * nf // jobs
         cmd = [BLENDER, "-b", "-P", os.path.join(ep, "scene.py"), "--", "--frames", frames, "--from", str(a), "--to", str(b),
                "--scale", scale, "--samples", samples] + (["--tall"] if flag("--tall") else [])
-        procs.append(subprocess.Popen(cmd, stdout=open(os.path.join(frames, f"log{j}.txt"), "w"), stderr=subprocess.STDOUT))
+        return subprocess.Popen(cmd, stdout=open(os.path.join(frames, f"log{j}{n}.txt"), "w"), stderr=subprocess.STDOUT)
+    procs = [part(j) for j in range(0 if flag("--join") else jobs)]     # several Blenders at once, each making its own run of frames
     bad = [p.wait() for p in procs]
+    again = [j for j, code in enumerate(bad) if code]         # a Blender now and then dies as it starts beside five others
+    for j, p in [(j, part(j, "_again")) for j in again]: bad[j] = p.wait()   # (exit -10, an empty log): its run is made once more
+    if again: print(f"  made again after a crash: part(s) {again}")
     made = len(glob.glob(os.path.join(frames, "f_*.png")))
     assert not any(bad) and made == nf, f"render failed: {made} of {nf} frames, exit codes {bad}; see {frames}/log*.txt"
     out = os.path.join(ep, "build", f"{os.path.basename(ep)}_{shape()}_{scale}_silent.mp4")
@@ -323,13 +332,14 @@ elif step == "new":
     ep = os.path.join(series, name); assert not os.path.exists(ep), f"{ep} already exists"
     before = sorted(glob.glob(os.path.join(series, "e[0-9]*", "")))
     os.makedirs(ep); shutil.copy(os.path.join(ROOT, settings_of(series)["template"]), os.path.join(ep, "script.json"))
-    if before:                                              # the sound choices the owner approved carry over; the music is made anew
+    shutil.copy(os.path.join(ROOT, "templates", "staged_scene.py"), os.path.join(ep, "scene.py"))   # the kit stages it from the script
+    if before and os.path.exists(os.path.join(before[-1], "sound.json")):   # the sound choices the owner approved carry over
         shutil.copy(os.path.join(before[-1], "sound.json"), ep)
     rel = lambda p: os.path.relpath(p, ROOT) if p.startswith(ROOT + os.sep) else p
     print(f"made {rel(ep)} with a starter script.json" + (" and the last episode's sound.json" if before else ""))
     print("next: read series/CORRECTIONS.md, the series' WORLD.md, EPISODES.md and BACKLOG.md; write script.json; then\n"
           f"  factory.py review {rel(ep)} --script   (cold script read, before any voice is recorded)\n"
-          + (f"start scene.py and check_feet.py from the ones in {rel(before[-1].rstrip(os.sep))}" if before else ""))
+          "scene.py is the kit's own staging (tools/blender/auto_stage.py): give script.json a \"stage\" and its lines a \"do\"")
 elif step == "review":
     ep = episode(); sc = json.load(open(os.path.join(ep, "script.json"), encoding="utf-8")); cfg = settings_of(os.path.dirname(ep))
     notes = open(os.path.join(ROOT, "series", "CORRECTIONS.md"), encoding="utf-8").read()

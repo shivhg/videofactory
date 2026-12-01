@@ -1,0 +1,31 @@
+{
+ "seconds": 52.0833,
+ "whoosh": [
+  21.242
+ ],
+ "sparkle": [
+  24.392,
+  30.783
+ ],
+ "cuts": [
+  3.75,
+  7.1667,
+  15.875,
+  20.8333,
+  23.7917,
+  30.1667,
+  36.75,
+  39.7917
+ ],
+ "shots": [
+  "01_chukki_kitti_all",
+  "02_chukki_kitti_all",
+  "03_chukki_kitti_all",
+  "04_chukki_single",
+  "05_all_all",
+  "06_all_all",
+  "07_all_all",
+  "08_kitti_single",
+  "09_all_all"
+ ]
+}

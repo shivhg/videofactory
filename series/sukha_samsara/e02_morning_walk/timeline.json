@@ -1,0 +1,141 @@
+{
+ "fps": 24,
+ "seconds": 55.1667,
+ "beats": [
+  {
+   "id": "gear",
+   "start": 0.0,
+   "end": 13.1667
+  },
+  {
+   "id": "unused",
+   "start": 13.1667,
+   "end": 24.75
+  },
+  {
+   "id": "who_wakes",
+   "start": 24.75,
+   "end": 36.0417
+  },
+  {
+   "id": "alarm",
+   "start": 36.0417,
+   "end": 48.5
+  },
+  {
+   "id": "business",
+   "start": 48.5,
+   "end": 55.1667
+  }
+ ],
+ "lines": {
+  "L1": {
+   "who": "padma",
+   "start": 0.2,
+   "end": 3.143,
+   "beat": "gear"
+  },
+  "L2": {
+   "who": "padma",
+   "start": 3.543,
+   "end": 6.376,
+   "beat": "gear"
+  },
+  "L3": {
+   "who": "saroja",
+   "start": 7.176,
+   "end": 10.563,
+   "beat": "gear"
+  },
+  "L4": {
+   "who": "saroja",
+   "start": 10.913,
+   "end": 12.861,
+   "beat": "gear"
+  },
+  "L5": {
+   "who": "shanta",
+   "start": 13.661,
+   "end": 14.93,
+   "beat": "unused"
+  },
+  "L6": {
+   "who": "shanta",
+   "start": 15.38,
+   "end": 17.266,
+   "beat": "unused"
+  },
+  "L7": {
+   "who": "saroja",
+   "start": 17.816,
+   "end": 20.71,
+   "beat": "unused"
+  },
+  "L8": {
+   "who": "padma",
+   "start": 21.11,
+   "end": 24.468,
+   "beat": "unused"
+  },
+  "L9": {
+   "who": "shanta",
+   "start": 25.15,
+   "end": 28.162,
+   "beat": "who_wakes"
+  },
+  "L10": {
+   "who": "padma",
+   "start": 28.562,
+   "end": 29.902,
+   "beat": "who_wakes"
+  },
+  "L11": {
+   "who": "saroja",
+   "start": 30.252,
+   "end": 31.876,
+   "beat": "who_wakes"
+  },
+  "L12": {
+   "who": "padma",
+   "start": 32.326,
+   "end": 35.743,
+   "beat": "who_wakes"
+  },
+  "L13": {
+   "who": "shanta",
+   "start": 36.642,
+   "end": 40.09,
+   "beat": "alarm"
+  },
+  "L14": {
+   "who": "shanta",
+   "start": 40.69,
+   "end": 43.223,
+   "beat": "alarm"
+  },
+  "L15": {
+   "who": "padma_saroja",
+   "start": 43.473,
+   "end": 44.866,
+   "beat": "alarm"
+  },
+  "L15a": {
+   "who": "shanta",
+   "start": 45.316,
+   "end": 48.192,
+   "beat": "alarm"
+  },
+  "L16": {
+   "who": "shanta",
+   "start": 49.4,
+   "end": 51.138,
+   "beat": "business"
+  },
+  "L17": {
+   "who": "shanta",
+   "start": 51.788,
+   "end": 53.967,
+   "beat": "business"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "_note": "Times are seconds, or the name of a moment in events.json with an offset. The kit's own staging writes 'whoosh' (a flier coming down) and 'sparkle' (each beam of light) into events.json.",
+ "music": [
+  {"file": "series/minchu/e01_bus_and_bridge/sound/music_happy/take1.wav", "at": 0, "until": "end", "gain": 0.5, "fade_in": 0.2, "fade_out": 1.6}
+ ],
+ "hits": [
+  {"at": "whoosh[0]", "file": "assets/sounds/mixkit/whoosh_fast.wav", "lead": 0.35, "gain": 0.6},
+  {"at": "sparkle[0]", "file": "assets/sounds/mixkit/magic_sparkle.wav", "gain": 0.6},
+  {"at": "sparkle[1]", "file": "assets/sounds/mixkit/magic_sparkle_whoosh.wav", "gain": 0.49}
+ ]
+}

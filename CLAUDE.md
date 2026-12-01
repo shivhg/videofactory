@@ -39,6 +39,16 @@ in a chat. When you change how it works, change `FACTORY.md` and this file in th
   series differ. The owner, again (30 Nov 2026): "its a video factory churns vides and improves
   churning". Each video must need less hand work than the last: a scene's frame, gaze, walking and
   measurements live in the kit and the shared tools, so an episode's `scene.py` is only its story.
+- Reuse what is settled (owner, 30 Nov 2026): "we have voice and music and the characters now fixed for both series so
+  resuse all". Each character keeps her voice sample and her look; a series' music is made once and used in every
+  episode (`series/<name>/music/`, named in `series.json`). Only a new script's lines are spoken anew.
+- Speed comes first now (owner, 30 Nov 2026): "quality is fine the speed is required"; the aim is a one-minute video in
+  about five minutes of computer time. It stands at about four for the voices, picture and mix (see "Speed" in
+  `FACTORY.md`); the hand work of a scene is cut by the kit's own staging (`auto_stage.py`): a new 17-second script became
+  a film in 80 seconds on 30 Nov 2026, and a new 55-second comedy episode took about 10 minutes from idea to film on
+  1 Dec 2026 (the owner: "this is fine it took 10 min we are good with this"). The staging now does a simple Minchu
+  rescue too (the park, flying in, things, beams of light); the bus, chases and woven bridges or nets still need a written scene. When time cannot fall further,
+  improve quality at the same time.
 - Kannada only for now. Telugu, Tamil and Hindi come later, once a format has proved itself.
 - Everyday spoken Kannada mixed with the English words children use. The characters tell the story
   by talking to each other; one narrator (the IndicF5 Kannada woman) only opens, joins and closes.
@@ -126,6 +136,7 @@ thin script, so the script gets a cold read before any voice is recorded.
 | `series/sukha_samsara/` | The comedy Reels: `series.json` (tall only, captions, voice settings), `WORLD.md`, `cast.json`, `EPISODES.md`, `BACKLOG.md`, `e01_kitty_party/` |
 | `tools/factory.py` | One command per step: status, doctor, new, review, cast, voices, look, film, mix, check, thumb, all, kit |
 | `tools/blender/minchu_kit.py` | The framework: the Episode frame, kinds (child, adult, dog), characters (the Minchu friends and the comedy's four aunties), named gestures, gaze and cheating out, the hand guard and held things (each carried its own way), reaching for what she cannot get, lip sync and a speaking nod, walking and trotting, the bus, the town and bridge set, the clubhouse, sky, a room's stage light, cameras that frame a face with its gesture's hands |
+| `tools/blender/auto_stage.py`, `templates/staged_scene.py` | The kit stages a talk by itself from `script.json` ("stage", and each line's "do", "to"): places, looks, gestures and every camera; `factory.py new` gives each new episode this as its `scene.py` (FACTORY.md, "The kit stages a scene") |
 | `tools/blender/test_kit.py` | The kit's own test: every gesture on every character (`factory.py kit`, about 5 s) |
 | `tools/blender/cast_sheet.py` | Every character of a series, full length and face, for the owner to approve (`factory.py cast series/<name>`) |
 | `tools/blender/check_scene.py` | Measures every frame of a scene in about 20 s, before and after rendering: pass-through, touches, fast turns, jumps, lamp posts and trees behind heads, still figures, sliding feet, the speaker's face (turned away or in profile), faces in shade, held things seen against someone else, gestures out of the picture, loose hands, one-frame jerks, held things covered, changes across cuts |

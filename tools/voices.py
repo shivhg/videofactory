@@ -1,7 +1,7 @@
 """Speak every line of an episode with the right character voice, then work out the episode's timeline.
 
   tools/.venv-indicf5/bin/python tools/voices.py series/minchu/cast.json series/minchu/eNN_name/script.json [--only L3,L7]
-        [--max-pause 0.35] [--dots-pause 0.45]          (factory.py passes these from the series' series.json)
+        [--max-pause 0.35] [--dots-pause 0.45] [--steps 16]   (factory.py passes these from the series' series.json)
 
 Reads:  cast.json (who speaks with which voice) and script.json (beats, each with its lines).
 Writes: eNN_name/voice/<line id>.wav (48 kHz mono, silence trimmed), and eNN_name/timeline.json with the start
@@ -22,6 +22,8 @@ cast_path, script_path = sys.argv[1:3]
 only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
 arg = lambda name: float(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else None
 MAX_PAUSE, DOTS_PAUSE, FIRST_GAP = arg("--max-pause"), arg("--dots-pause"), arg("--first-gap")
+STEPS = int(arg("--steps") or 32)                            # IndicF5's refinement steps: 32 is its own default; 16 takes half
+                                                             # the time (measured 30 Nov 2026: 6 s a line against 12)
 ep = os.path.dirname(os.path.abspath(script_path)); vdir = os.path.join(ep, "voice"); os.makedirs(vdir, exist_ok=True)
 cast = json.load(open(cast_path, encoding="utf-8")); script = json.load(open(script_path, encoding="utf-8"))
 FF = "/opt/homebrew/bin/ffmpeg"
@@ -132,12 +134,34 @@ for lid, text, spec, out in edge:
         finish(mp3, out)
     print(f"  {lid:5s} {spec['voice']} {spec.get('pitch', '')}: {seconds(out):.2f} s")
 if f5:
-    import numpy as np, soundfile as sf
+    os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
+    import numpy as np, soundfile as sf, torch
     from transformers import AutoModel
     model = AutoModel.from_pretrained("ai4bharat/IndicF5", trust_remote_code=True)
+    if torch.backends.mps.is_available(): model.to("mps")      # the Mac's graphics chip: the model's own code looks only for
+                                                                # an Nvidia card and else uses the processor (30 s a line; 12 here)
+    refs = {}
+    def speak(text, spec):
+        """One line in one voice. With 32 steps, the model's own call; with fewer, the same things that call does
+        (f5_tts infer_process; long silences taken out if the model's settings say so; made -20 dBFS loud), told how
+        many steps to use."""
+        ref_text = open(spec["ref_text"], encoding="utf-8").read().strip()
+        if STEPS == 32: return np.asarray(model(text, ref_audio_path=spec["ref"], ref_text=ref_text))
+        import io
+        from pydub import AudioSegment, silence
+        from f5_tts.infer.utils_infer import infer_process, preprocess_ref_audio_text
+        if spec["ref"] not in refs: refs[spec["ref"]] = preprocess_ref_audio_text(spec["ref"], ref_text)
+        model.ema_model.to(model.device); model.vocoder.to(model.device)
+        a, _, _ = infer_process(*refs[spec["ref"]], text, model.ema_model, model.vocoder, mel_spec_type="vocos",
+                                speed=model.config.speed, device=model.device, nfe_step=STEPS)
+        buf = io.BytesIO(); sf.write(buf, a, samplerate=24000, format="WAV"); buf.seek(0); seg = AudioSegment.from_file(buf, format="wav")
+        if model.config.remove_sil:
+            seg = sum(silence.split_on_silence(seg, min_silence_len=1000, silence_thresh=-50, keep_silence=500, seek_step=10),
+                      AudioSegment.silent(duration=0))
+        return np.array(seg.apply_gain(-20.0 - seg.dBFS).get_array_of_samples())
     for lid, text, spec, out in f5:
         model.config.speed = speed_for(text, "indicf5")         # the official model's own speed setting
-        audio = np.asarray(model(text, ref_audio_path=spec["ref"], ref_text=open(spec["ref_text"], encoding="utf-8").read().strip()))
+        audio = speak(text, spec)
         if audio.dtype == np.int16: audio = audio.astype(np.float32) / 32768.0
         with tempfile.TemporaryDirectory() as td:
             raw = os.path.join(td, "a.wav"); sf.write(raw, audio.astype(np.float32), 24000); finish(raw, out)

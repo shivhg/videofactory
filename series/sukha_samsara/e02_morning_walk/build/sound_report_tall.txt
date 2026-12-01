@@ -1,0 +1,24 @@
+music    0.00 to  55.17  music/kitty_party.wav
+
+voice against everything else, line by line (above about 8 dB the words should be clear):
+  L1   padma       0.20-  3.14  voice is  19.1 dB above the rest
+  L2   padma       3.54-  6.38  voice is  19.5 dB above the rest
+  L3   saroja      7.18- 10.56  voice is  18.7 dB above the rest
+  L4   saroja     10.91- 12.86  voice is  17.5 dB above the rest
+  L5   shanta     13.66- 14.93  voice is  17.8 dB above the rest
+  L6   shanta     15.38- 17.27  voice is  20.2 dB above the rest
+  L7   saroja     17.82- 20.71  voice is  18.3 dB above the rest
+  L8   padma      21.11- 24.47  voice is  16.2 dB above the rest
+  L9   shanta     25.15- 28.16  voice is  19.1 dB above the rest
+  L10  padma      28.56- 29.90  voice is  65.9 dB above the rest
+  L11  saroja     30.25- 31.88  voice is  22.9 dB above the rest
+  L12  padma      32.33- 35.74  voice is  19.2 dB above the rest
+  L13  shanta     36.64- 40.09  voice is  19.2 dB above the rest
+  L14  shanta     40.69- 43.22  voice is  17.3 dB above the rest
+  L15  padma_saroja  43.47- 44.87  voice is  13.7 dB above the rest
+  L15a shanta     45.32- 48.19  voice is  16.6 dB above the rest
+  L16  shanta     49.40- 51.14  voice is  19.7 dB above the rest
+  L17  shanta     51.79- 53.97  voice is  19.8 dB above the rest
+loudness second by second (dB): -22 -18 -18 -24 -19 -22 -18 -21 -18 -18 -23 -19 -20 -29 -17 -20 -18 -21 -20 -18 -19 -22 -18 -18 -22 -21 -20 -17 -21 -17 -17 -21 -21 -20 -17 -18 -26 -18 -20 -17 -22 -18 -19 -21 -19 -19 -18 -20 -25 -22 -17 -23 -17 -19 -35
+silent seconds: none
+layers overall: voice -21.9 dB, music -30.6 dB, bus -180.0 dB, sounds -180.0 dB

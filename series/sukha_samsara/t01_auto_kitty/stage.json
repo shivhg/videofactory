@@ -1,0 +1,12 @@
+{
+ "_note": "All the hand work of this trial: who stands where, who walks in, and one gesture word on some lines.",
+ "stage": {"set": "clubhouse", "cast": ["shanta", "padma", "saroja"], "places": {"vimala": [-3.75, 2.15]},
+           "enter": {"saroja": "L5"}, "holds": {"shanta": {"cup": -1}}},
+ "lines": {
+  "L1": {"do": "present"}, "L2": {"do": "flap"}, "L4": {"do": "present"}, "L4a": {"eyes": "wide"},
+  "L5": {"do": ["flap", "present"], "to": "padma"}, "L6a": {"do": "explain"}, "L6b": {"do": "flap", "mood": "cross", "to": "saroja"},
+  "L7": {"do": "stop", "to": "saroja"}, "L8": {"do": "hands_by_face", "shock": true}, "L10": {"do": "explain", "eyes": "wide"},
+  "L11": {"do": "hold_up", "hand": 1}, "L12": {"do": "shrug", "eyes": "wide", "mood": "cross"}, "L14": {"do": "hold_up", "hand": 1},
+  "L15": {"do": "reach_out", "to": "shanta"}, "L16": {"to": "camera"}
+ }
+}

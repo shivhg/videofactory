@@ -1,0 +1,89 @@
+{
+ "_note": [
+  "A TRIAL of the factory's speed, written by Claude on 30 Nov 2026 while the owner slept: not an approved script. It tests one flow from a new script to a film with the kit's own staging."
+ ],
+ "catch": "Vimala says her doctor told her to give up fried snacks; the bonda in her hand is 'a parcel for the doctor', half eaten because she 'only checked the taste'.",
+ "dress": {},
+ "title_kn": "ಡಯಟ್",
+ "title_en": "Diet",
+ "title_lines": [
+  "ಡಯಟ್"
+ ],
+ "badge": "ಟೇಸ್ಟ್ ಚೆಕ್!",
+ "title_size": 96,
+ "thumb_beat": "parcel",
+ "thumb_part": 0.5,
+ "stage": {
+  "set": "clubhouse",
+  "cast": [
+   "padma",
+   "vimala"
+  ]
+ },
+ "beats": [
+  {
+   "id": "diet",
+   "min": 2.0,
+   "shows": "PADMA AND VIMALA AT THE KITTY PARTY",
+   "lines": [
+    {
+     "id": "L1",
+     "who": "padma",
+     "text": "ವಿಮಲಾ, ಡಯಟ್ ಶುರು ಮಾಡಿದ್ಯಾ?",
+     "meaning": "Vimala, have you started your diet?",
+     "do": "explain"
+    },
+    {
+     "id": "L2",
+     "who": "vimala",
+     "text": "ಹೌದು ಪದ್ಮಾ! ಡಾಕ್ಟರ್ ಹೇಳಿದ್ರು, ಎಣ್ಣೆ ತಿಂಡಿ ಬಿಡಿ ಅಂತ.",
+     "meaning": "Yes Padma! The doctor told me to give up fried snacks.",
+     "gap": 0.3,
+     "do": "explain"
+    }
+   ]
+  },
+  {
+   "id": "parcel",
+   "min": 2.0,
+   "shows": "PADMA POINTS AT THE BONDA",
+   "lines": [
+    {
+     "id": "L3",
+     "who": "padma",
+     "text": "ಮತ್ತೆ... ಕೈಯಲ್ಲಿ ಬೋಂಡಾ ಯಾಕೆ?",
+     "meaning": "Then... why the bonda in your hand?",
+     "gap": 0.3,
+     "do": "stop",
+     "eyes": "wide"
+    },
+    {
+     "id": "L4",
+     "who": "vimala",
+     "text": "ಇದಾ? ಇದು ನಂದಲ್ಲ, ಡಾಕ್ಟರ್‌ಗೆ ಪಾರ್ಸಲ್!",
+     "meaning": "This? It isn't mine, it's a parcel for the doctor!",
+     "gap": 0.3,
+     "do": "hold_up"
+    },
+    {
+     "id": "L5",
+     "who": "padma",
+     "text": "ಡಾಕ್ಟರ್‌ಗಾ? ಅರ್ಧ ತಿಂದಿದ್ಯಲ್ಲಾ!",
+     "meaning": "For the doctor? You've eaten half of it!",
+     "gap": 0.3,
+     "do": "shrug",
+     "mood": "cross"
+    },
+    {
+     "id": "L6",
+     "who": "vimala",
+     "text": "ಟೇಸ್ಟ್ ಚೆಕ್ ಮಾಡ್ದೆ ಅಷ್ಟೇ!",
+     "meaning": "I only checked the taste!",
+     "gap": 0.4,
+     "do": "hand_to_mouth",
+     "to": "camera"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "L0": {
+  "text": "ಹೊನ್ನೂರಿನ ಪಾರ್ಕಲ್ಲಿ ಕಿಟ್ಟಿ ಗಾಳಿಪಟ ಹಾರಿಸ್ತಿದ್ದ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L1": {
+  "text": "ಅಯ್ಯೋ! ನನ್ನ ಗಾಳಿಪಟ ಮರದಲ್ಲಿ ಸಿಕ್ಕಿಕೊಂಡಿದೆ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L2": {
+  "text": "ನಾನೇ ಮರ ಹತ್ತಿ ತಗೋತೀನಿ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L3": {
+  "text": "ಬೇಡ ಕಿಟ್ಟಿ! ಮರ ತುಂಬಾ ಎತ್ತರ, ಬಿದ್ದುಬಿಡ್ತೀಯ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L4": {
+  "text": "ಚುಕ್ಕಿ, ಮ್ಯಾಜಿಕ್ ಮಿರರ್ ತಗೊಂಡು ಮಿಂಚುನ ಕರಿ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L5": {
+  "text": "ಮಿಂಚೂ! ಬೇಗ ಬಾ! ಗಾಳಿಪಟ ಮರದಲ್ಲಿ ಸಿಕ್ಕಿಕೊಂಡಿದೆ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L6": {
+  "text": "ಬಂದೆ ಚುಕ್ಕಿ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+18Hz",
+   "rate": "+4%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L7": {
+  "text": "ಮಿಂಚು ಬಂದ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+18Hz",
+   "rate": "+4%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L8": {
+  "text": "ಮಿಂಚು, ನನ್ನ ಮಿರರ್ ಲೈಟ್ ಹಿಡ್ಕೋ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L9": {
+  "text": "ಸೂಪರ್ ಚುಕ್ಕಿ! ಈಗ ನೋಡಿ, ಬೆಳಕಿನ ಉದ್ದ ಕೈ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+18Hz",
+   "rate": "+4%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L10a": {
+  "text": "ಮಿಂಚು ಬೆಳಕಿನಿಂದ ಉದ್ದ ಕೈ ಮಾಡಿಬಿಟ್ಟ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L10b": {
+  "text": "ನೋಡು ನೋಡು! ಗಾಳಿಪಟ ಕೆಳಗೆ ಬರ್ತಿದೆ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L11": {
+  "text": "ಥ್ಯಾಂಕ್ ಯೂ ಮಿಂಚು! ನನ್ನ ಗಾಳಿಪಟ ಸಿಕ್ತು!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L12": {
+  "text": "ನಾನು ಹತ್ತಿದ್ದಿದ್ರೆ ಇನ್ನೂ ಬೇಗ ತರ್ತಿದ್ದೆ!",
+  "spec": {
+   "engine": "edge",
+   "voice": "kn-IN-GaganNeural",
+   "pitch": "+45Hz",
+   "rate": "+10%"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L13": {
+  "text": "ಹೌದು ಹೌದು! ಬಿದ್ದು ಅಳ್ತಾ ಕೂತಿರ್ತಿದ್ದೆ ನೀನು!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L14": {
+  "text": "ಎತ್ತರದ ಮರ ಹತ್ತಬೇಡಿ, ಸಹಾಯ ಕೇಳಿ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "L15": {
+  "text": "ಮಿಂಚು ಬಂದ! ಖುಷಿ ತಂದ!",
+  "spec": [
+   {
+    "engine": "indicf5",
+    "ref": "assets/voices/samples/indicf5_KAN_F_HAPPY_younger.wav",
+    "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+   },
+   {
+    "engine": "edge",
+    "voice": "kn-IN-GaganNeural",
+    "pitch": "+45Hz",
+    "rate": "+10%"
+   },
+   {
+    "engine": "edge",
+    "voice": "kn-IN-GaganNeural",
+    "pitch": "+18Hz",
+    "rate": "+4%"
+   },
+   {
+    "engine": "edge",
+    "voice": "kn-IN-SapnaNeural",
+    "pitch": "+55Hz",
+    "rate": "+6%"
+   }
+  ],
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ },
+ "SHORT": {
+  "text": "ಮುಂದೆ ಏನಾಯ್ತು? ಫುಲ್ ವಿಡಿಯೋ ನೋಡಿ!",
+  "spec": {
+   "engine": "indicf5",
+   "ref": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.wav",
+   "ref_text": "assets/voices/samples/indicf5_official_KAN_F_HAPPY.txt"
+  },
+  "max_pause": 0.35,
+  "dots_pause": 0.45
+ }
+}

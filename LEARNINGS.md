@@ -1210,3 +1210,42 @@ only on the draft about to be approved (asked of the owner).
     0.3 s or more first, or it jerks.
 53. A move ends in the pose the next move starts from: a walk ends feet together, so nothing snaps when the next begins.
 54. The owner counts the hours per video. Every fix goes where the next video needs no hand work for it.
+
+**The speed trial (30 Nov 2026).** The owner asked for a one-minute video in five minutes and left for an hour: "get time
+down as much as possible". Measured on the 54-second film: voices from about 13 minutes to 176 s, picture from 160 s to
+65 s, mix 4 s: about 14 minutes down to about 4 (the table is in FACTORY.md, "Speed"). What worked: the voice model on
+the Mac's graphics chip, half its refinement steps, fewer smoothing samples with more Blenders, rendering runs of
+frames, captions drawn at once. What did nothing: more processes or bigger batches on a graphics chip that one job
+already fills. A scratch file named `profile.py` beside a test script broke Python's own `profile` module for torch.
+
+55. Before making anything parallel, find what is full. Here it was the graphics chip, so doing less per item (steps,
+    samples, a shorter voice sample) paid and doing more at once did not.
+**The night of 30 Nov 2026: draft 4, and the kit stages a scene.** The owner watched the fast trial ("this is good
+almost same quality"), said "experiment with different kidn sof videso ... experiment and finalise", and slept.
+Done: draft 4 of the comedy's episode 1 measures 0 (the hand guard's arm swing, a head shake that jerked, a false
+pass-through in the check, short steps under a saree); the series got its music, made once; the film step renders a
+crashed part again. Then `tools/blender/auto_stage.py`: a talk staged from the script alone. Its first try had 8 kinds
+of fault, every one found by `check_scene.py` and turned into a rule of the staging in four rounds (row 128). Episode
+1 restaged from 12 lines of stage.json measures 0, and a new 17-second script became a film in 80 seconds. The cold
+review of draft 4 found look faults the measures do not see: grey forearms (the same at 32 samples, so not the speed
+settings), legs through sarees (fixed), a sip that misses the mouth. Not done: a Minchu trial (its rescues need
+flying and light, which the staging cannot do yet); the grey forearm's cause. The owner has not yet seen or heard any
+of this: draft 4, the two trials, the music, the faster voices.
+
+**1 Dec 2026: one new concept for each series, timed.** The owner: "can you do 1 new concept for both the series see how long
+it takes". Comedy `e02_morning_walk`: idea and script 2 minutes, voices 3 (while a cold reader read the script, 1 minute),
+its fixes and the changed lines' voices 2, scene check, film, mix and check 2.5: about 10 minutes, and the owner said
+"this is fine it took 10 min we are good with this". Then the generic rules the two scripts taught changed the staging, so
+the comedy was rendered twice more (a minute each). Minchu `e02_kite_in_tree`: script and voices as fast, but the staging
+could not fly anyone in, place a tree or draw light; teaching it took about 15 minutes and five rounds of the scene check
+(row 129), and the owner asked "where are we again this too long" before it was done. What changes next time: show the
+first video the moment it exists, before starting the second; and when a script needs something the staging cannot do,
+say so and give the time it will cost before starting.
+
+57. The measures are what made automatic staging possible: each fault the check found became a rule in one place,
+    and the next script got it free. Build the check first, then the generator.
+58. A rule that fixes one scene must pass the kit's own test before it stays: two of three tries at the hand guard
+    fixed the arm swing and broke twenty gesture changes.
+
+56. Time a step with its real tool, not only the trial script: the factory's voice tool at first took the slow road
+    (a setting of the model sent it back to 32 steps), which only timing the tool itself showed.
